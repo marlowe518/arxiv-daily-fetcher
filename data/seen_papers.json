@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-11-29T16:33:05.234593",
+  "last_updated": "2026-11-30T20:32:49.025456",
   "papers": {
     "2603.05343": {
       "arxiv_id": "2603.05343",
@@ -89202,6 +89202,519 @@
       "categories": [
         "cs.IR",
         "cs.CY",
+        "cs.LG"
+      ]
+    },
+    "2611.37840": {
+      "arxiv_id": "2611.37840",
+      "title": "Learning Privately from Graphs: Privacy Amplification via Structured Subsampling",
+      "authors": [
+        "Amit Saha",
+        "Kevin Jacob",
+        "Pan Li",
+        "Jan Schuchardt"
+      ],
+      "published": "2026-11-27T18:02:54+00:00",
+      "first_seen": "2026-11-30T20:32:25.065635",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.CR"
+      ]
+    },
+    "2611.37801": {
+      "arxiv_id": "2611.37801",
+      "title": "Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching",
+      "authors": [
+        "Jonas Teufel",
+        "Clemens Binz",
+        "Pascal Friederich"
+      ],
+      "published": "2026-11-27T17:34:22+00:00",
+      "first_seen": "2026-11-30T20:32:25.065642",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2611.37684": {
+      "arxiv_id": "2611.37684",
+      "title": "Uncovering the Electronic and Structural Origins of Oxygen-Vacancy Formation Energies through Data-Driven Learning",
+      "authors": [
+        "Zhenhao Zhou",
+        "Yi Li",
+        "Yang Cao",
+        "Zhenpeng Yao"
+      ],
+      "published": "2026-11-27T16:15:16+00:00",
+      "first_seen": "2026-11-30T20:32:25.065646",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "cs.LG"
+      ]
+    },
+    "2611.37669": {
+      "arxiv_id": "2611.37669",
+      "title": "BRACE: Calibrated Multi-View Tabular Ensembles for Interbank Credit Rating and Graph Anomaly Detection",
+      "authors": [
+        "Zihe Wei",
+        "Zilong Yang",
+        "Sheng Xiang"
+      ],
+      "published": "2026-11-27T16:06:34+00:00",
+      "first_seen": "2026-11-30T20:32:25.065650",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.SI"
+      ]
+    },
+    "2611.37252": {
+      "arxiv_id": "2611.37252",
+      "title": "Interface-Conditioned Message Passing for Polymer Property Prediction",
+      "authors": [
+        "Varun Ajith",
+        "Rocío Mercado"
+      ],
+      "published": "2026-11-27T10:59:47+00:00",
+      "first_seen": "2026-11-30T20:32:25.065653",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.36651": {
+      "arxiv_id": "2611.36651",
+      "title": "Multifidelity Graph Neural Networks for 3D Flow Prediction in Aircraft Design Optimization",
+      "authors": [
+        "Mark Sperry",
+        "Dean E. Bryson",
+        "John T. Hwang"
+      ],
+      "published": "2026-11-26T21:14:31+00:00",
+      "first_seen": "2026-11-30T20:32:25.065656",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.CE",
+        "cs.LG"
+      ]
+    },
+    "2611.36137": {
+      "arxiv_id": "2611.36137",
+      "title": "Beyond Graph Information Bottleneck: Creating Bimodal Edge Score Distributions for GNN Explanation",
+      "authors": [
+        "Taewook Ham",
+        "Cheonwoo Lee",
+        "Myeong Kong",
+        "Jaemin Yoo"
+      ],
+      "published": "2026-11-26T14:13:56+00:00",
+      "first_seen": "2026-11-30T20:32:25.065659",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.35991": {
+      "arxiv_id": "2611.35991",
+      "title": "Structure Meets Attributes: A Sparse Graph Kernel Built from Neighborhood Pairs and Paths",
+      "authors": [
+        "Cosmina Simionescu",
+        "Fabrizio Costa"
+      ],
+      "published": "2026-11-26T12:14:47+00:00",
+      "first_seen": "2026-11-30T20:32:25.065667",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.35822": {
+      "arxiv_id": "2611.35822",
+      "title": "Multimodal Generative Quantum Circuit Optimization with Verifier-Guided Reinforcement Learning",
+      "authors": [
+        "Xiaodi Li",
+        "Linghui Chen",
+        "Tao Zhang"
+      ],
+      "published": "2026-11-26T09:42:03+00:00",
+      "first_seen": "2026-11-30T20:32:25.065671",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "quant-ph",
+        "cs.AI"
+      ]
+    },
+    "2611.35566": {
+      "arxiv_id": "2611.35566",
+      "title": "A Graph Learning Approach for Network-Wide Real-Time Traffic Flow Prediction During Wildfire Evacuations",
+      "authors": [
+        "Md Nafees Fuad Rafi",
+        "Samiul Hasan"
+      ],
+      "published": "2026-11-26T05:22:40+00:00",
+      "first_seen": "2026-11-30T20:32:25.065674",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2611.36253": {
+      "arxiv_id": "2611.36253",
+      "title": "DyGDi: Diffusion Model for Continuous-Time Dynamic Graph Generation",
+      "authors": [
+        "Tsiry Mayet",
+        "Noé Gille",
+        "Simon Bernard",
+        "Maxime Berar",
+        "Clément Chatelain",
+        "Sébastien Adam"
+      ],
+      "published": "2026-11-26T15:32:30+00:00",
+      "first_seen": "2026-11-30T20:32:28.078785",
+      "topic": "Graph Generation",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    "2611.37850": {
+      "arxiv_id": "2611.37850",
+      "title": "Privacy Amplification by Shuffling via Random Allocation among Clones",
+      "authors": [
+        "Vitaly Feldman",
+        "Moshe Shenfeld"
+      ],
+      "published": "2026-11-27T18:10:14+00:00",
+      "first_seen": "2026-11-30T20:32:34.248238",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.37057": {
+      "arxiv_id": "2611.37057",
+      "title": "Pub2FedIE: Public biomedical adapter preparation for efficient federated clinical information extraction with large language models",
+      "authors": [
+        "Tianle Cao",
+        "Anran Li",
+        "Hua Xu",
+        "Qingyu Chen"
+      ],
+      "published": "2026-11-27T08:17:41+00:00",
+      "first_seen": "2026-11-30T20:32:39.966852",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2611.36249": {
+      "arxiv_id": "2611.36249",
+      "title": "Partition-Invariant Federated Class-Incremental Learning via Closed-Form Aggregation of Sufficient Statistics",
+      "authors": [
+        "Alejandro Dopico-Castro",
+        "Oscar Fontenla-Romero",
+        "Bertha Guijarro-Berdiñas",
+        "Amparo Alonso-Betanzos"
+      ],
+      "published": "2026-11-26T15:31:00+00:00",
+      "first_seen": "2026-11-30T20:32:39.966858",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ]
+    },
+    "2611.35695": {
+      "arxiv_id": "2611.35695",
+      "title": "EngressionTS: Turning Deep Time Series Models into Probabilistic Forecasters",
+      "authors": [
+        "Anusha Tomar",
+        "Rajdeep Pathak",
+        "Tanujit Chakraborty"
+      ],
+      "published": "2026-11-26T07:40:32+00:00",
+      "first_seen": "2026-11-30T20:32:39.966862",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ]
+    },
+    "2611.35495": {
+      "arxiv_id": "2611.35495",
+      "title": "Device-Tier Heterogeneity in Federated Health-Risk Scoring: A Measured Study on Consumer Edge Nodes",
+      "authors": [
+        "Eli Yune",
+        "Umer Majeed",
+        "Mahesh Balan"
+      ],
+      "published": "2026-11-26T03:57:25+00:00",
+      "first_seen": "2026-11-30T20:32:39.966865",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.DC",
+        "cs.LG"
+      ]
+    },
+    "2611.37484": {
+      "arxiv_id": "2611.37484",
+      "title": "Comparing Dialogue Management Strategies with a Modular Platform for Conversational Agent Voting Advice Applications",
+      "authors": [
+        "Selene Báez Santamaría",
+        "Patric Salvisberg",
+        "Fynn Bachmann"
+      ],
+      "published": "2026-11-27T14:01:53+00:00",
+      "first_seen": "2026-11-30T20:32:42.959841",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.HC",
+        "cs.CL"
+      ]
+    },
+    "2611.37460": {
+      "arxiv_id": "2611.37460",
+      "title": "Nonstationary Multi-Armed Bandits with Heterogeneous Arm Classes",
+      "authors": [
+        "Orin Levy",
+        "Noam Touitou",
+        "Aviv Rosenberg"
+      ],
+      "published": "2026-11-27T13:45:18+00:00",
+      "first_seen": "2026-11-30T20:32:42.959848",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.37335": {
+      "arxiv_id": "2611.37335",
+      "title": "Constraint-Aware Decision Support for Tactical Air Mission Planning",
+      "authors": [
+        "Hasan Taha Bagci",
+        "Fatma Elif Yalcindag",
+        "Emre Koyuncu",
+        "Nazim Kemal Ure"
+      ],
+      "published": "2026-11-27T12:12:47+00:00",
+      "first_seen": "2026-11-30T20:32:42.959851",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.AI",
+        "cs.HC",
+        "cs.LG"
+      ]
+    },
+    "2611.36984": {
+      "arxiv_id": "2611.36984",
+      "title": "When Models Disagree with the Majority: Human-Supported Errors in Dynamic Facial Expression Recognition",
+      "authors": [
+        "Yash Pandey",
+        "Mahsa Baktashmotlagh",
+        "Marius Portmann",
+        "Sara Dolnicar",
+        "Siamak Layeghy"
+      ],
+      "published": "2026-11-27T06:47:32+00:00",
+      "first_seen": "2026-11-30T20:32:42.959855",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    "2611.36946": {
+      "arxiv_id": "2611.36946",
+      "title": "MT-STAR: Spatio-Temporally Aware Generative Recommendation for Meituan's Local-Life Services",
+      "authors": [
+        "Yingbin Mo",
+        "Wenjia Yi",
+        "Qihang Li",
+        "Peng Zhang",
+        "Xiuqi Zheng",
+        "Jialu Wang",
+        "Tao Feng",
+        "Qingsong Hua",
+        "Wei Lin"
+      ],
+      "published": "2026-11-27T06:00:17+00:00",
+      "first_seen": "2026-11-30T20:32:42.959858",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2611.36639": {
+      "arxiv_id": "2611.36639",
+      "title": "What Survives Composition? A Survey of Hyperbolic Neural Networks, Dynamics, and Evidence",
+      "authors": [
+        "Nico Alvarado"
+      ],
+      "published": "2026-11-26T20:57:04+00:00",
+      "first_seen": "2026-11-30T20:32:42.959861",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.36599": {
+      "arxiv_id": "2611.36599",
+      "title": "Unpacking Provider Exposure Unfairness: A Diagnostic Framework Based on the Generalized Entropy Index",
+      "authors": [
+        "Jingzhi Li",
+        "Weijie Feng",
+        "Ting Ran",
+        "Zhiyong Cheng",
+        "Richang Hong"
+      ],
+      "published": "2026-11-26T19:25:13+00:00",
+      "first_seen": "2026-11-30T20:32:42.959864",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2611.36398": {
+      "arxiv_id": "2611.36398",
+      "title": "WeightRec: Evolving Sequential Recommenders with LLM-Guided Weight Edits",
+      "authors": [
+        "Xu Huang",
+        "Jiawei Feng",
+        "Hongzheng Qin",
+        "Jiancan Wu"
+      ],
+      "published": "2026-11-26T17:05:01+00:00",
+      "first_seen": "2026-11-30T20:32:42.959866",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2611.36031": {
+      "arxiv_id": "2611.36031",
+      "title": "Beyond Post-hoc Rationales: Improving Reasoning SFT for LLM-based Recommendation",
+      "authors": [
+        "Yufei Ye",
+        "Jiaxin Deng",
+        "Xingmei Wang",
+        "Yingzhi He",
+        "Jian Liang",
+        "Ruiming Tang",
+        "Cheng Luo",
+        "Hao Wang",
+        "Defu Lian",
+        "Enhong Chen"
+      ],
+      "published": "2026-11-26T12:51:42+00:00",
+      "first_seen": "2026-11-30T20:32:42.959869",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2611.36021": {
+      "arxiv_id": "2611.36021",
+      "title": "Error-Guided Bellman Calibration for Semi-Offline Value Estimation",
+      "authors": [
+        "Tetsuro Morimura"
+      ],
+      "published": "2026-11-26T12:44:00+00:00",
+      "first_seen": "2026-11-30T20:32:42.959872",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2611.36017": {
+      "arxiv_id": "2611.36017",
+      "title": "Auditable Machine: AI Auditing for Pre-teens",
+      "authors": [
+        "Luis Morales-Navarro",
+        "Luke Connelly",
+        "Yasmin B. Kafai",
+        "Marianne Graves Petersen",
+        "Ole Sejer Iversen",
+        "Karl-Emil K. Bilstrup",
+        "Danaé Metaxa"
+      ],
+      "published": "2026-11-26T12:40:24+00:00",
+      "first_seen": "2026-11-30T20:32:42.959874",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2611.36008": {
+      "arxiv_id": "2611.36008",
+      "title": "Experience-Driven Online Learning for Agentic Recommender Systems",
+      "authors": [
+        "Xin Xia",
+        "Junliang Yu",
+        "Min Gao",
+        "Hongzhi Yin",
+        "Shane Culpepper"
+      ],
+      "published": "2026-11-26T12:33:41+00:00",
+      "first_seen": "2026-11-30T20:32:42.959877",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2611.35573": {
+      "arxiv_id": "2611.35573",
+      "title": "When Popularity Fails: Fair and Equitable Long-Tail Recommendation with Fairness-Constrained Learning",
+      "authors": [
+        "Subham Raj",
+        "Prateek",
+        "Sriparna Saha",
+        "Brijraj Singh",
+        "Niranjan Pedanekar"
+      ],
+      "published": "2026-11-26T05:29:18+00:00",
+      "first_seen": "2026-11-30T20:32:42.959880",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2611.35395": {
+      "arxiv_id": "2611.35395",
+      "title": "DuoFormer: Parallel Shared and Task-Specific Modeling for Industrial Multi-Task Recommendation",
+      "authors": [
+        "Xiangming Li",
+        "Shijie Zhu",
+        "Kai Zhang",
+        "Bencheng Yan",
+        "Chuan Yu",
+        "Jian Xu"
+      ],
+      "published": "2026-11-26T01:31:31+00:00",
+      "first_seen": "2026-11-30T20:32:42.959883",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2611.35330": {
+      "arxiv_id": "2611.35330",
+      "title": "Diagnosing source-nested label confounding in pooled biological data",
+      "authors": [
+        "Robert Schuler",
+        "Carol Schuler"
+      ],
+      "published": "2026-11-25T23:48:12+00:00",
+      "first_seen": "2026-11-30T20:32:42.959886",
+      "topic": "Recommender Systems",
+      "categories": [
+        "q-bio.QM",
         "cs.LG"
       ]
     }

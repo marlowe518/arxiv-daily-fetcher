@@ -5,6 +5,7 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-11-26 | [DyGDi: Diffusion Model for Continuous-Time Dynamic Graph Generation](https://arxiv.org/abs/2611.36253) | Dynamic graph generation has emerged as a powerful paradigm for modeling evolving structural phenomena. |
 | 2026-11-25 | [MolGPAO: Molecular Generative Pre-trained Autoregressive Octree with Speculative Decoding and Sub-Millisecond Seam Healing for 3D Molecules](https://arxiv.org/abs/2611.33985) | Autoregressive generation over adaptive 3D octrees (Uni-3DAR) offers an intrinsic $O(N \log N)$ sparsity advantage over dense $O(N^2)$ equivariant diffusion and flow models on large drug-like... |
 | 2026-11-25 | [DiffER$^2$: Diffusion Ensembles for Retrosynthesis Prediction with SMILES Adapted Particle Guidance](https://arxiv.org/abs/2611.33557) | Computational retrosynthesis prediction has the potential to reduce development time for newly discovered drugs by automatically generating potential reactions for a target product. |
 | 2026-11-23 | [Vasicek Diffusion Bridge for Graph Generation](https://arxiv.org/abs/2611.30605) | Diffusion-based graph generation models progressively transform Gaussian noise into structured graphs through stochastic dynamics. |
