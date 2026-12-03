@@ -5,6 +5,9 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-02 | [Graph-Regularized Cardinality-Constrained Orthogonal Semi-NMF for Clustering via Hard Thresholding and Retraction](https://arxiv.org/abs/2612.03995) | Matrix factorization (MF) is a powerful tool widely used for feature extraction. |
+| 2026-12-01 | [Sharp worst-case Kurdyka--Łojasiewicz exponents for deep matrix factorization](https://arxiv.org/abs/2612.01289) | We establish sharp worst-case Kurdyka--Łojasiewicz (KŁ) exponents for deep matrix factorization. |
+| 2026-11-29 | [Unified Slate and Top-k User Modeling Under the Mixed Multinomial Logit Model](https://arxiv.org/abs/2611.39930) | When users can choose only one of multiple recommended items, items compete with one another. |
 | 2026-11-21 | [Global Stability and Loss Convergence in Matrix Factorization](https://arxiv.org/abs/2611.28975) | We study the matrix factorization objective $\mathcal L(X,Y)=f(XY)$ for convex, twice continuously differentiable output losses with bounded and Lipschitz gradient and a minimizing set that is... |
 | 2026-11-21 | [Can Ideologues Agree on Quality? From Non-identifiable Latent Factors to Collective Outcomes](https://arxiv.org/abs/2611.28615) | To surface "objective" fact-check notes, X's Community Notes uses Biased Matrix Factorization (BMF) on crowd-sourced ratings to separate note quality from reviewer ideology. |
 | 2026-11-08 | [Shape-Adaptive Subspace-Constrained Quadratic Matrix Factorization](https://arxiv.org/abs/2611.11313) | Quadratic manifold fitting provides a flexible framework for modeling nonlinear low-dimensional structures embedded in high-dimensional spaces. |
