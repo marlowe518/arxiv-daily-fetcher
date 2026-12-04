@@ -5,6 +5,9 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-03 | [SPHENE: Rethinking Oblivious ANN Indexes with Differential Privacy](https://arxiv.org/abs/2612.05609) | Outsourcing large, sensitive vector datasets to the cloud is a common deployment model for approximate nearest-neighbor (ANN) search. |
+| 2026-12-03 | [PerturbationCity: Privacy-Preserving Synthetic Video](https://arxiv.org/abs/2612.05222) | For privacy, videos used for person tracking should be deleted after use, yet there is demand to retain parts of them for secondary purposes such as behavior analysis. |
+| 2026-12-02 | [A Simple Weighted Regression for Private Linear Contextual Bandits](https://arxiv.org/abs/2612.04644) | We study linear contextual bandits with adversarial contexts under joint differential privacy (JDP), where both contexts and rewards are sensitive. |
 | 2026-12-02 | [DP-CondFL: Differentially Private Client-Conditional Federated Learning for Heterogeneous Data](https://arxiv.org/abs/2612.03728) | In federated learning the data of the clients often follow different distributions, and a single model can fit them poorly. |
 | 2026-12-02 | [Can Employers Train AI on Workers' Skills and Physical Traits? Insights from Japanese Law on Managerial Prerogative, Restoration, and Machine Unlearning](https://arxiv.org/abs/2612.03035) | AI enables employers to digitise workers' skills and physical traits and train systems that can reproduce them and replace the workers who supplied the data. |
 | 2026-12-01 | [Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training](https://arxiv.org/abs/2612.02551) | Modern language models are commonly adapted after pretraining to follow instructions, align with user preferences, and improve deployment behavior. |

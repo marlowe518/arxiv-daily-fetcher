@@ -5,6 +5,7 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-03 | [Efficient Bandit Convex Optimization on the Euclidean Ball via Shared Orthogonal Basis Maintenance](https://arxiv.org/abs/2612.04942) | One-point bandit convex optimization against an adaptive adversary admits optimal dimension dependence in regret with second-order exploration, yet existing Newton-type methods incur high per-round... |
 | 2026-12-02 | [Graph-Regularized Cardinality-Constrained Orthogonal Semi-NMF for Clustering via Hard Thresholding and Retraction](https://arxiv.org/abs/2612.03995) | Matrix factorization (MF) is a powerful tool widely used for feature extraction. |
 | 2026-12-01 | [Sharp worst-case Kurdyka--Łojasiewicz exponents for deep matrix factorization](https://arxiv.org/abs/2612.01289) | We establish sharp worst-case Kurdyka--Łojasiewicz (KŁ) exponents for deep matrix factorization. |
 | 2026-11-29 | [Unified Slate and Top-k User Modeling Under the Mixed Multinomial Logit Model](https://arxiv.org/abs/2611.39930) | When users can choose only one of multiple recommended items, items compete with one another. |

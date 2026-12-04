@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-03T09:29:42.932756",
+  "last_updated": "2026-12-04T16:28:15.286306",
   "papers": {
     "2603.05343": {
       "arxiv_id": "2603.05343",
@@ -91194,6 +91194,341 @@
       "topic": "Collaborative Filtering",
       "categories": [
         "cs.IR"
+      ]
+    },
+    "2612.05389": {
+      "arxiv_id": "2612.05389",
+      "title": "HGAT: Addressing Node Integration Skewness in Graph Neural Networks Using Hop-Wise Attention",
+      "authors": [
+        "Abdullah Al Thaki",
+        "Syed Mumtahin Mahmud",
+        "Md Mahmudur Rahman",
+        "Md. Mosaddek Khan"
+      ],
+      "published": "2026-12-03T10:05:31+00:00",
+      "first_seen": "2026-12-04T16:27:51.612348",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.05316": {
+      "arxiv_id": "2612.05316",
+      "title": "Amortized Mesh Adaptation on Surfaces using Graph Neural Diffusion",
+      "authors": [
+        "Erik Jansson",
+        "James Rowbottom",
+        "Chris Budd",
+        "Carola-Bibiane Schönlieb",
+        "Georg Maierhofer"
+      ],
+      "published": "2026-12-03T09:19:04+00:00",
+      "first_seen": "2026-12-04T16:27:51.612358",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "math.NA"
+      ]
+    },
+    "2612.05204": {
+      "arxiv_id": "2612.05204",
+      "title": "GraphDDR: Divide-Distill-Route Framework for Large-Scale Graphs",
+      "authors": [
+        "Mohit Meena",
+        "Yash Punjabi",
+        "Mahesh Chandran"
+      ],
+      "published": "2026-12-03T08:12:48+00:00",
+      "first_seen": "2026-12-04T16:27:51.612364",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2612.05095": {
+      "arxiv_id": "2612.05095",
+      "title": "Can Graph Neural Networks Learn Colorful $k$-Path?",
+      "authors": [
+        "Xingzhi Dai",
+        "Yaqiao Li",
+        "Bingkai Lin",
+        "Yuekai Zhai"
+      ],
+      "published": "2026-12-03T06:49:06+00:00",
+      "first_seen": "2026-12-04T16:27:51.612369",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.04786": {
+      "arxiv_id": "2612.04786",
+      "title": "From Quantity to Quality: Cross-Domain Spatial-Temporal Imputation for Water Quality Data with Missing Values",
+      "authors": [
+        "Kexin Zhang",
+        "Ruiyao Xu",
+        "Noah Rudko",
+        "Ting Liu",
+        "Chen Ma",
+        "Rebecca L. Muenich",
+        "K. Selcuk Candan",
+        "Kaize Ding"
+      ],
+      "published": "2026-12-03T01:10:17+00:00",
+      "first_seen": "2026-12-04T16:27:51.612374",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2612.04597": {
+      "arxiv_id": "2612.04597",
+      "title": "An Integrated Framework for Robotic Assembly Sequence Discovery with Gripper-Aware Feasibility and Force-Guided Execution",
+      "authors": [
+        "Anton Kim",
+        "Chang Shu",
+        "Aigerim Nurbayeva",
+        "Shinkyu Park"
+      ],
+      "published": "2026-12-02T20:16:10+00:00",
+      "first_seen": "2026-12-04T16:27:51.612379",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.RO",
+        "cs.LG",
+        "eess.SY"
+      ]
+    },
+    "2612.05609": {
+      "arxiv_id": "2612.05609",
+      "title": "SPHENE: Rethinking Oblivious ANN Indexes with Differential Privacy",
+      "authors": [
+        "Xiaoyu Han",
+        "Ke Yi"
+      ],
+      "published": "2026-12-03T12:51:14+00:00",
+      "first_seen": "2026-12-04T16:28:00.189638",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.CR",
+        "cs.DB"
+      ]
+    },
+    "2612.05222": {
+      "arxiv_id": "2612.05222",
+      "title": "PerturbationCity: Privacy-Preserving Synthetic Video",
+      "authors": [
+        "Mebae Ushida",
+        "Yoshihiro Matsuyama",
+        "Hiroaki Kikuchi"
+      ],
+      "published": "2026-12-03T08:23:23+00:00",
+      "first_seen": "2026-12-04T16:28:00.189649",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.CR",
+        "cs.CV"
+      ]
+    },
+    "2612.04644": {
+      "arxiv_id": "2612.04644",
+      "title": "A Simple Weighted Regression for Private Linear Contextual Bandits",
+      "authors": [
+        "Xingyu Zhou"
+      ],
+      "published": "2026-12-02T21:20:42+00:00",
+      "first_seen": "2026-12-04T16:28:00.189656",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.05426": {
+      "arxiv_id": "2612.05426",
+      "title": "UnitFL: Low-Latency Heterogeneous Federated Learning across the Edge-Cloud Continuum",
+      "authors": [
+        "Vid Rebol",
+        "Dragi Kimovski"
+      ],
+      "published": "2026-12-03T10:27:49+00:00",
+      "first_seen": "2026-12-04T16:28:06.182129",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.DC"
+      ]
+    },
+    "2612.05834": {
+      "arxiv_id": "2612.05834",
+      "title": "HAFAR: Hallucination-Aware Filtering and Augmentation Refinement for LLM-Augmented Recommender Systems",
+      "authors": [
+        "Faisal Baber",
+        "Dmitry I. Ignatov",
+        "Majid Sohrabi"
+      ],
+      "published": "2026-12-03T14:45:56+00:00",
+      "first_seen": "2026-12-04T16:28:09.444650",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2612.04967": {
+      "arxiv_id": "2612.04967",
+      "title": "Diversity Is Measured, Not Assumed: Generating Memory Evaluations from Real Order Histories",
+      "authors": [
+        "Mario Michael Krell",
+        "Ellen Ma",
+        "Sebastian Zuba",
+        "Marcus Yearwood"
+      ],
+      "published": "2026-12-03T04:37:44+00:00",
+      "first_seen": "2026-12-04T16:28:09.444659",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.04890": {
+      "arxiv_id": "2612.04890",
+      "title": "RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation",
+      "authors": [
+        "Guoming Li",
+        "Jian Yang",
+        "Junwei Pan",
+        "Shangyu Zhang",
+        "Yi Yang",
+        "Chao Zhou",
+        "Shudong Huang",
+        "Haijie Gu",
+        "Yifei Zhang",
+        "Menglin Yang"
+      ],
+      "published": "2026-12-03T03:12:25+00:00",
+      "first_seen": "2026-12-04T16:28:09.444664",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.04884": {
+      "arxiv_id": "2612.04884",
+      "title": "Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation",
+      "authors": [
+        "Ji Dai",
+        "Zhuang Zhuang",
+        "Rongfeng Guo",
+        "Jie Chen",
+        "Quan Fang",
+        "Fei Pan"
+      ],
+      "published": "2026-12-03T03:06:18+00:00",
+      "first_seen": "2026-12-04T16:28:09.444669",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.04820": {
+      "arxiv_id": "2612.04820",
+      "title": "MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data",
+      "authors": [
+        "Xiaotong Yu",
+        "Joshua Y. Kim",
+        "HaeJin Lee",
+        "Xumou Zhang",
+        "Corinne Caillaud",
+        "Kalina Yacef"
+      ],
+      "published": "2026-12-03T01:59:51+00:00",
+      "first_seen": "2026-12-04T16:28:09.444672",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.AI",
+        "cs.HC",
+        "cs.MA"
+      ]
+    },
+    "2612.04785": {
+      "arxiv_id": "2612.04785",
+      "title": "CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users",
+      "authors": [
+        "Hyeongjun Yun",
+        "Taesan Kim",
+        "Dongjoon Hong",
+        "Junui Hong",
+        "Jihoon Oh",
+        "Kijung Park",
+        "MinCheol Cho",
+        "Kihyuk Song",
+        "Jaegul Choo",
+        "Chung Park"
+      ],
+      "published": "2026-12-03T01:08:22+00:00",
+      "first_seen": "2026-12-04T16:28:09.444676",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ]
+    },
+    "2612.04678": {
+      "arxiv_id": "2612.04678",
+      "title": "Directed Upstream Learning: Steering Auxiliary Models for Frozen Recommenders",
+      "authors": [
+        "Weiqing He",
+        "Yassine Abbahaddou",
+        "Siyuan Gao",
+        "Kun Han",
+        "Jiaxiang Li",
+        "Xiangjun Fan",
+        "Fuchun Peng",
+        "Bojian Hou",
+        "Yi Yang"
+      ],
+      "published": "2026-12-02T21:59:56+00:00",
+      "first_seen": "2026-12-04T16:28:09.444681",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.04447": {
+      "arxiv_id": "2612.04447",
+      "title": "Efficient Business-Controllable Autoregressive Re-ranking for Industrial Recommendation",
+      "authors": [
+        "Lele Chang",
+        "Chongwu Ruan",
+        "Kailun Zheng",
+        "Weiwei Zhang",
+        "Mingchen Cai",
+        "Jian Dong",
+        "Guanxing Zhang"
+      ],
+      "published": "2026-12-02T13:11:32+00:00",
+      "first_seen": "2026-12-04T16:28:09.444685",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2612.04942": {
+      "arxiv_id": "2612.04942",
+      "title": "Efficient Bandit Convex Optimization on the Euclidean Ball via Shared Orthogonal Basis Maintenance",
+      "authors": [
+        "Linzhe He",
+        "Lijun Zhang"
+      ],
+      "published": "2026-12-03T04:05:17+00:00",
+      "first_seen": "2026-12-04T16:28:12.218852",
+      "topic": "Collaborative Filtering",
+      "categories": [
+        "cs.LG"
       ]
     }
   }
