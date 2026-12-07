@@ -5,6 +5,8 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-04 | [EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation](https://arxiv.org/abs/2612.07782) | Traditional video scene graphs remain largely constrained to single visual modality with close-world, low-level visual primitives, simplifying dynamic scenes into a flattened set of trivial triplets... |
+| 2026-12-04 | [Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows](https://arxiv.org/abs/2612.07744) | Flexible-size generative models for structure-based molecular design allow size to adapt to the target objective, opening opportunities to out-of-distribution scientific discovery. |
 | 2026-12-02 | [Generalized Dirichlet Flow Matching. A Generative Model for Discrete Data Applied to Biology and Chemistry](https://arxiv.org/abs/2612.03943) | Dirichlet Flow Matching generates discrete data through integrating a vector field on the probability simplex. |
 | 2026-12-01 | [Dual-Loop Active Learning for Low-Data De Novo Molecular Generation under CNS and Docking Constraints](https://arxiv.org/abs/2612.01907) | In drug discovery, designing new molecules for CNS targets is challenging when target-specific data is scarce and desirable properties cannot be reduced to a single reward. |
 | 2026-12-01 | [MolGPF: A Periodic-Table-Wide Generative Pre-trained Flow Model for 3D Molecules](https://arxiv.org/abs/2612.00782) | Equivariant flow-matching models co-evolving nuclear coordinates with discrete atom types, formal charges, and bond graphs have become a leading paradigm for 3D molecular generation. |

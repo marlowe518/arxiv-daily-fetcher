@@ -5,6 +5,9 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-04 | [Debiasing Functions of Multiple Private Statistics in Postprocessing](https://arxiv.org/abs/2612.07928) | Under differential privacy, it is natural to estimate a function $F$ of statistics $X_1,. |
+| 2026-12-04 | [Privacy-Preserving Personalized Federated Learning for Cyberattack Detection in Blockchain Systems](https://arxiv.org/abs/2612.06675) | This paper proposes a privacy-preserving personalized federated learning framework for cyberattack detection in blockchain networks. |
+| 2026-12-03 | [Hypothesis Testing Methods for Differential Privacy Compositions](https://arxiv.org/abs/2612.06617) | The exact composition of mechanisms for which multiple differential privacy (DP) constraints hold simultaneously is studied. |
 | 2026-12-03 | [SPHENE: Rethinking Oblivious ANN Indexes with Differential Privacy](https://arxiv.org/abs/2612.05609) | Outsourcing large, sensitive vector datasets to the cloud is a common deployment model for approximate nearest-neighbor (ANN) search. |
 | 2026-12-03 | [PerturbationCity: Privacy-Preserving Synthetic Video](https://arxiv.org/abs/2612.05222) | For privacy, videos used for person tracking should be deleted after use, yet there is demand to retain parts of them for secondary purposes such as behavior analysis. |
 | 2026-12-02 | [A Simple Weighted Regression for Private Linear Contextual Bandits](https://arxiv.org/abs/2612.04644) | We study linear contextual bandits with adversarial contexts under joint differential privacy (JDP), where both contexts and rewards are sensitive. |

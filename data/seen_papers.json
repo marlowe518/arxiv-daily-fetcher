@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-06T16:38:19.333788",
+  "last_updated": "2026-12-07T21:03:28.077085",
   "papers": {
     "2603.05343": {
       "arxiv_id": "2603.05343",
@@ -91529,6 +91529,376 @@
       "topic": "Collaborative Filtering",
       "categories": [
         "cs.LG"
+      ]
+    },
+    "2612.07781": {
+      "arxiv_id": "2612.07781",
+      "title": "Electron Density as an Inductive Bias for Molecular Representation Learning",
+      "authors": [
+        "Ellis Baker",
+        "Shriya Peruri",
+        "Timothy Somerset",
+        "Hilbert Yuen In Lam",
+        "Josef Hanke",
+        "Sebastian Pujalte Ojeda",
+        "Michaela Brezinova",
+        "Shengyu Zhang",
+        "Michele Vendruscolo"
+      ],
+      "published": "2026-12-04T16:41:38+00:00",
+      "first_seen": "2026-12-07T21:03:04.473415",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "physics.chem-ph",
+        "cs.LG",
+        "q-bio.BM"
+      ]
+    },
+    "2612.07574": {
+      "arxiv_id": "2612.07574",
+      "title": "Contradictions Live in Cohomology",
+      "authors": [
+        "Marcus Armstrong"
+      ],
+      "published": "2026-12-04T14:43:15+00:00",
+      "first_seen": "2026-12-07T21:03:04.473425",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2612.07490": {
+      "arxiv_id": "2612.07490",
+      "title": "Cumulant Neural Networks",
+      "authors": [
+        "Andrea Cavallo",
+        "Elvin Isufi"
+      ],
+      "published": "2026-12-04T13:48:57+00:00",
+      "first_seen": "2026-12-07T21:03:04.473431",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.07320": {
+      "arxiv_id": "2612.07320",
+      "title": "Information Principle Guided Structure Refinement for Robust Signed Graph Learning",
+      "authors": [
+        "Junran Wu",
+        "Shangzhe Li",
+        "Yue Hou",
+        "Ke Xu"
+      ],
+      "published": "2026-12-04T11:27:07+00:00",
+      "first_seen": "2026-12-07T21:03:04.473437",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    "2612.07070": {
+      "arxiv_id": "2612.07070",
+      "title": "Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology",
+      "authors": [
+        "Bai Sun",
+        "Jingkun Yu",
+        "Haoyang Li"
+      ],
+      "published": "2026-12-04T08:33:39+00:00",
+      "first_seen": "2026-12-07T21:03:04.473442",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV",
+        "q-bio.QM"
+      ]
+    },
+    "2612.06748": {
+      "arxiv_id": "2612.06748",
+      "title": "HeatFlow: A Non-Autoregressive Solution to the Cloud Workflow Scheduling Problem",
+      "authors": [
+        "Vivek Anand Rajopanth",
+        "Rakesh Nagi",
+        "Asser Tantawi"
+      ],
+      "published": "2026-12-04T02:54:08+00:00",
+      "first_seen": "2026-12-07T21:03:04.473447",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.DC",
+        "cs.LG",
+        "math.OC"
+      ]
+    },
+    "2612.06652": {
+      "arxiv_id": "2612.06652",
+      "title": "E4EL: CRF-Based Efficient Zero-Shot End-to-End Framework for E-Commerce Entity Linking",
+      "authors": [
+        "Hsiao-Ying Lu",
+        "Zeyu Wang",
+        "Zhejun Shen",
+        "Petar Ristoski"
+      ],
+      "published": "2026-12-04T00:09:10+00:00",
+      "first_seen": "2026-12-07T21:03:04.473452",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.IR",
+        "cs.SI"
+      ]
+    },
+    "2612.07782": {
+      "arxiv_id": "2612.07782",
+      "title": "EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation",
+      "authors": [
+        "Xuanming Cui",
+        "Chionh Wei Peng",
+        "Adriel Kuek",
+        "Ser Nam Lim"
+      ],
+      "published": "2026-12-04T16:43:06+00:00",
+      "first_seen": "2026-12-07T21:03:06.871421",
+      "topic": "Graph Generation",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2612.07744": {
+      "arxiv_id": "2612.07744",
+      "title": "Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows",
+      "authors": [
+        "Adrien Goldszal",
+        "Malte Franke",
+        "Andreas Krause"
+      ],
+      "published": "2026-12-04T16:19:22+00:00",
+      "first_seen": "2026-12-07T21:03:06.871430",
+      "topic": "Graph Generation",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.07928": {
+      "arxiv_id": "2612.07928",
+      "title": "Debiasing Functions of Multiple Private Statistics in Postprocessing",
+      "authors": [
+        "Elbert Du",
+        "Brian Finley",
+        "Grigory Franguridi"
+      ],
+      "published": "2026-12-04T18:31:55+00:00",
+      "first_seen": "2026-12-07T21:03:12.553582",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2612.06675": {
+      "arxiv_id": "2612.06675",
+      "title": "Privacy-Preserving Personalized Federated Learning for Cyberattack Detection in Blockchain Systems",
+      "authors": [
+        "Tran Viet Khoa",
+        "Do Hai Son",
+        "Mohammad Abu Alsheikh",
+        "Yibeltal F Alem",
+        "Dinh Thai Hoang"
+      ],
+      "published": "2026-12-04T00:59:08+00:00",
+      "first_seen": "2026-12-07T21:03:12.553591",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2612.06617": {
+      "arxiv_id": "2612.06617",
+      "title": "Hypothesis Testing Methods for Differential Privacy Compositions",
+      "authors": [
+        "Cemre Cadir",
+        "Salim Najib",
+        "Yanina Y. Shkel"
+      ],
+      "published": "2026-12-03T23:04:11+00:00",
+      "first_seen": "2026-12-07T21:03:12.553596",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.IT",
+        "cs.CR",
+        "math.ST"
+      ]
+    },
+    "2612.07453": {
+      "arxiv_id": "2612.07453",
+      "title": "CM-FTL: Federated Transfer Learning for Cross-Metric Trajectory Similarity Computation in Road Networks",
+      "authors": [
+        "Zhehao Dai",
+        "Peilun Yang",
+        "Hanchen Wang",
+        "Xiao Han",
+        "Wenjie Zhang",
+        "Ying Zhang"
+      ],
+      "published": "2026-12-04T13:23:12+00:00",
+      "first_seen": "2026-12-07T21:03:18.516670",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2612.06438": {
+      "arxiv_id": "2612.06438",
+      "title": "The NullSpace Attack: Adversarial Perturbations Hiding in Error Codes, a Cryptographic Defense, and a Case Study on Spacecraft Systems",
+      "authors": [
+        "Jude Ramanan"
+      ],
+      "published": "2026-12-03T19:10:52+00:00",
+      "first_seen": "2026-12-07T21:03:18.516678",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.CR",
+        "cs.IT",
+        "cs.LG"
+      ]
+    },
+    "2612.07938": {
+      "arxiv_id": "2612.07938",
+      "title": "\"This AI Can Make Mistakes\": How Disclaimer Wording Affects Reliance on a Biased AI",
+      "authors": [
+        "Katherine Zellner",
+        "Oded Nov"
+      ],
+      "published": "2026-12-04T18:38:51+00:00",
+      "first_seen": "2026-12-07T21:03:21.491157",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.HC"
+      ]
+    },
+    "2612.07871": {
+      "arxiv_id": "2612.07871",
+      "title": "Beyond the Helpline Number: How College Students Envision Safer Use of General-Purpose AI Chatbots in Mental Health Contexts",
+      "authors": [
+        "Shyama Prasad Dash",
+        "Jyothsna Peddi",
+        "Shreya Kamath",
+        "Pinyun Wang",
+        "Anh Duong",
+        "Nina S Onesti",
+        "Koustuv Saha",
+        "Dong Whi Yoo"
+      ],
+      "published": "2026-12-04T17:45:26+00:00",
+      "first_seen": "2026-12-07T21:03:21.491166",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.HC"
+      ]
+    },
+    "2612.07840": {
+      "arxiv_id": "2612.07840",
+      "title": "LLM-Enhanced Multi-Hypergraph Diffusion Network for API Recommendation",
+      "authors": [
+        "Haobing Liu",
+        "Haishuo Han",
+        "Yanmin Zhu",
+        "Yanwei Yu",
+        "Ruobing Jiang",
+        "Nannan Xu"
+      ],
+      "published": "2026-12-04T17:22:29+00:00",
+      "first_seen": "2026-12-07T21:03:21.491171",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.07775": {
+      "arxiv_id": "2612.07775",
+      "title": "BAD: Backtracking Autoregressive Decoding in Generative Recommendation",
+      "authors": [
+        "Zhe Li",
+        "Weiqin Yang",
+        "Bohao Wang",
+        "Haibo Xing",
+        "Tongya Zheng",
+        "Zulong Chen",
+        "Can Wang",
+        "Jiawei Chen"
+      ],
+      "published": "2026-12-04T16:40:27+00:00",
+      "first_seen": "2026-12-07T21:03:21.491176",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.07549": {
+      "arxiv_id": "2612.07549",
+      "title": "Familiarity-Aware Score Adjustment for Recommendation: An Empirical Study Across Five Tasks",
+      "authors": [
+        "Liang Chen"
+      ],
+      "published": "2026-12-04T14:29:23+00:00",
+      "first_seen": "2026-12-07T21:03:21.491181",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.07250": {
+      "arxiv_id": "2612.07250",
+      "title": "Interpretable Exercise Recommendation through Stochastic Control",
+      "authors": [
+        "Liam Cregg",
+        "John Lygeros"
+      ],
+      "published": "2026-12-04T10:36:19+00:00",
+      "first_seen": "2026-12-07T21:03:21.491185",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.CY",
+        "cs.HC",
+        "cs.IR",
+        "cs.LG",
+        "math.OC"
+      ]
+    },
+    "2612.05502": {
+      "arxiv_id": "2612.05502",
+      "title": "MayDay: Designing a Workplace AI Companion for Interruption Management and Task Resumption",
+      "authors": [
+        "Pavankumar Chandankar",
+        "Azarang Etemadi",
+        "Gururaj Shetty"
+      ],
+      "published": "2026-12-03T11:24:07+00:00",
+      "first_seen": "2026-12-07T21:03:21.491190",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.HC"
+      ]
+    },
+    "2612.06905": {
+      "arxiv_id": "2612.06905",
+      "title": "NovaRank: A Cross-Attention Model for Zero-Shot Disease-Gene Prioritization",
+      "authors": [
+        "Chathura J. Gamage",
+        "Asela Hevapathige",
+        "Yu Xia",
+        "Sachith Seneviratne",
+        "Saman Halgamuge"
+      ],
+      "published": "2026-12-04T05:42:17+00:00",
+      "first_seen": "2026-12-07T21:03:28.066839",
+      "topic": "Implicit Feedback",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
       ]
     }
   }
