@@ -5,6 +5,10 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-07 | [Settling Pure Differentially Private Covariance Estimation](https://arxiv.org/abs/2612.11336) | We study the problem of d-dimensional covariance matrix release under \textit{pure} differential privacy with error measured in Schatten-p norms, where $p\in[1,\infty]$. |
+| 2026-12-07 | [Equal ε, Unequal Exposure: Re-identification Disparities in LDP for Music](https://arxiv.org/abs/2612.11144) | Local differential privacy (LDP) provides a formal $(\varepsilon,δ)$-guarantee. |
+| 2026-12-06 | [CLW-HFL: Task-Decomposed Hierarchical Federated Learning for Privacy-Preserving Network Intrusion Detection](https://arxiv.org/abs/2612.09677) | Accurate cyberattack classification is central to network security, yet centralized machine learning requires transmitting sensitive traffic logs to a single server, creating privacy and bandwidth... |
+| 2026-12-05 | [Effective Participation under Local Privacy in Federated Offline Reinforcement Learning](https://arxiv.org/abs/2612.08804) | Imagine several hospitals learning a treatment policy from their past patient cases. |
 | 2026-12-04 | [Debiasing Functions of Multiple Private Statistics in Postprocessing](https://arxiv.org/abs/2612.07928) | Under differential privacy, it is natural to estimate a function $F$ of statistics $X_1,. |
 | 2026-12-04 | [Privacy-Preserving Personalized Federated Learning for Cyberattack Detection in Blockchain Systems](https://arxiv.org/abs/2612.06675) | This paper proposes a privacy-preserving personalized federated learning framework for cyberattack detection in blockchain networks. |
 | 2026-12-03 | [Hypothesis Testing Methods for Differential Privacy Compositions](https://arxiv.org/abs/2612.06617) | The exact composition of mechanisms for which multiple differential privacy (DP) constraints hold simultaneously is studied. |

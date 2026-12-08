@@ -5,6 +5,7 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-07 | [HRFlowNet: Hierarchical Reaction-Driven GFlowNet for Million-Scale Building-Block Libraries](https://arxiv.org/abs/2612.10833) | Deep generative models have shown considerable promise for molecular design, but the limited synthetic accessibility of generated molecules remains a major obstacle to practical application. |
 | 2026-12-04 | [EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation](https://arxiv.org/abs/2612.07782) | Traditional video scene graphs remain largely constrained to single visual modality with close-world, low-level visual primitives, simplifying dynamic scenes into a flattened set of trivial triplets... |
 | 2026-12-04 | [Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows](https://arxiv.org/abs/2612.07744) | Flexible-size generative models for structure-based molecular design allow size to adapt to the target objective, opening opportunities to out-of-distribution scientific discovery. |
 | 2026-12-02 | [Generalized Dirichlet Flow Matching. A Generative Model for Discrete Data Applied to Biology and Chemistry](https://arxiv.org/abs/2612.03943) | Dirichlet Flow Matching generates discrete data through integrating a vector field on the probability simplex. |
