@@ -5,6 +5,10 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-08 | [End-to-End Secure Aggregation for Lightweight signSGD Federated Learning](https://arxiv.org/abs/2612.13095) | Sign-based federated learning (FL) reduces uplink communication to one bit per parameter, but raw sign transmission still leaks sensitive information. |
+| 2026-12-08 | [FedCMK: Prototype-Guided Classifier Training and Residual Correction for Label-Skewed Federated Learning in IoT](https://arxiv.org/abs/2612.12730) | Federated learning allows Internet of Things (IoT) devices to train a shared classifier without centralizing raw data. |
+| 2026-12-08 | [A False Sense of Security: How FLAME Collapses into a Biased Update-Norm Filter](https://arxiv.org/abs/2612.12487) | FLAME aims to filter malicious directions in federated learning, yet our geometric and empirical audit shows it structurally collapses into a norm filter. |
+| 2026-12-07 | [Babel-FL: Backbone Heterogeneity Confines Backdoors in Embedding-Level Federated Learning](https://arxiv.org/abs/2612.11932) | Federated learning (FL) is mainly designed to train a single model architecture across many clients. |
 | 2026-12-07 | [Selected-Sequence Simulation](https://arxiv.org/abs/2612.11132) | We study the selected-sample simulation problem, in which two terminals observe a fixed number of independent and identically distributed (i. |
 | 2026-12-07 | [FedInteract: Shapley Interactions Shape Learning Coalitions in Federated Learning](https://arxiv.org/abs/2612.10914) | Existing Shapley value-based Federated Learning (FL) methods assign each client a single contribution score, yet a client with limited individual utility can become highly valuable when paired with a... |
 | 2026-12-07 | [WeaveFuse: Coordinate-Level Knowledge Fusion with Dual-Signal Knowledge-Integrity Screening for One-Shot Federated Learning](https://arxiv.org/abs/2612.10896) | Some deployments let clients train independently and coordinate only once: periodically reconnected sensor fleets, for instance, or cross-institution collaborations. |

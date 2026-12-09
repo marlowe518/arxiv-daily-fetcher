@@ -5,6 +5,7 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-08 | [Discovering Circuits by Factorizing Weight-Activation Products](https://arxiv.org/abs/2612.13196) | Interpretability research has largely held that a network's concepts are distributed across populations of neurons rather than localized to single cells. |
 | 2026-12-05 | [Graph-regularized deep tensor decomposition for multi-view clustering of heterogeneous healthcare data](https://arxiv.org/abs/2612.09125) | Multi-view clustering has emerged as an important approach for integrating heterogeneous healthcare data and discovering underlying patient subgroups. |
 | 2026-12-03 | [Efficient Bandit Convex Optimization on the Euclidean Ball via Shared Orthogonal Basis Maintenance](https://arxiv.org/abs/2612.04942) | One-point bandit convex optimization against an adaptive adversary admits optimal dimension dependence in regret with second-order exploration, yet existing Newton-type methods incur high per-round... |
 | 2026-12-02 | [Graph-Regularized Cardinality-Constrained Orthogonal Semi-NMF for Clustering via Hard Thresholding and Retraction](https://arxiv.org/abs/2612.03995) | Matrix factorization (MF) is a powerful tool widely used for feature extraction. |

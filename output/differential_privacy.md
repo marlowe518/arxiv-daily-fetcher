@@ -5,6 +5,9 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-08 | [Vertex Participation Privacy: Edge-Decoupled Node Protection](https://arxiv.org/abs/2612.12964) | Graph-structured data provide a powerful representation of entities and their relationships, but collecting, analysing, and releasing them raises significant privacy concerns. |
+| 2026-12-08 | [TailSafe: Avoiding Conditional-Tail Loss in User-Level Differentially Private HPC Job Traces](https://arxiv.org/abs/2612.12453) | Historical high-performance computing (HPC) job traces support runtime prediction and scheduling research, but releasing them can expose repeated user behavior. |
+| 2026-12-07 | [Copying Up to Coincidence: Sharp Prices of Novelty and Privacy in Generative Sampling](https://arxiv.org/abs/2612.11857) | Copying a uniformly chosen training observation is unbiased after averaging over training sets, yet novelty and privacy forbid it. |
 | 2026-12-07 | [Settling Pure Differentially Private Covariance Estimation](https://arxiv.org/abs/2612.11336) | We study the problem of d-dimensional covariance matrix release under \textit{pure} differential privacy with error measured in Schatten-p norms, where $p\in[1,\infty]$. |
 | 2026-12-07 | [Equal ε, Unequal Exposure: Re-identification Disparities in LDP for Music](https://arxiv.org/abs/2612.11144) | Local differential privacy (LDP) provides a formal $(\varepsilon,δ)$-guarantee. |
 | 2026-12-06 | [CLW-HFL: Task-Decomposed Hierarchical Federated Learning for Privacy-Preserving Network Intrusion Detection](https://arxiv.org/abs/2612.09677) | Accurate cyberattack classification is central to network security, yet centralized machine learning requires transmitting sensitive traffic logs to a single server, creating privacy and bandwidth... |

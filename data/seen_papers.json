@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-08T19:49:49.412140",
+  "last_updated": "2026-12-09T22:48:01.080830",
   "papers": {
     "2603.05343": {
       "arxiv_id": "2603.05343",
@@ -92953,6 +92953,524 @@
       "first_seen": "2026-12-08T19:49:48.646256",
       "topic": "Collaborative Filtering",
       "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.13395": {
+      "arxiv_id": "2612.13395",
+      "title": "Atmospheric graph for wind power forecasting",
+      "authors": [
+        "Abdourahman Khaireh-Walieh",
+        "Seifeddine Ben Elghali"
+      ],
+      "published": "2026-12-08T15:47:45+00:00",
+      "first_seen": "2026-12-09T22:47:37.543394",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "eess.SY",
+        "cs.LG"
+      ]
+    },
+    "2612.13310": {
+      "arxiv_id": "2612.13310",
+      "title": "Chemical Knowledge Distilled from Language Models Improves Environmental Biodegradability Prediction of Small Molecules",
+      "authors": [
+        "Maarten R. Dobbelaere",
+        "Istvan Lengyel",
+        "Christian V. Stevens",
+        "Klaus Kümmerer",
+        "Philippe Schwaller",
+        "Kevin M. Van Geem"
+      ],
+      "published": "2026-12-08T14:54:00+00:00",
+      "first_seen": "2026-12-09T22:47:37.543407",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.13178": {
+      "arxiv_id": "2612.13178",
+      "title": "GeoFedGNN: Unifying Urban Graph Federation through Ownership-Conditioned Transfer",
+      "authors": [
+        "Minwei Zhao",
+        "Guangyu Xiang",
+        "Zhecheng Shi",
+        "Dailuo Zhang",
+        "Filip Biljecki",
+        "Weiming Zhuang",
+        "Qiming Liu",
+        "Cai Wu"
+      ],
+      "published": "2026-12-08T13:35:21+00:00",
+      "first_seen": "2026-12-09T22:47:37.543414",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.13129": {
+      "arxiv_id": "2612.13129",
+      "title": "Learning Which Mistakes Matter: Topology- and Repair-Aware Neural Large Neighborhood Search for Mixed-Integer Programming",
+      "authors": [
+        "Bojun Du",
+        "Dailin Wu",
+        "Hongyang Jia",
+        "Qingchun Hou",
+        "Ning Zhang",
+        "Chongqing Kang"
+      ],
+      "published": "2026-12-08T13:09:49+00:00",
+      "first_seen": "2026-12-09T22:47:37.543420",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.13115": {
+      "arxiv_id": "2612.13115",
+      "title": "Bridging Local and Global Knowledge Gap: An LLM Augmented Dual-Scale Graph Learning Framework for Joint Information Extraction",
+      "authors": [
+        "Haolong Xiang",
+        "Jiayi Wan",
+        "Xiaolong Xu",
+        "Kun Yi",
+        "Lianyong Qi",
+        "Fanzhen Liu",
+        "Wei Fan"
+      ],
+      "published": "2026-12-08T12:59:42+00:00",
+      "first_seen": "2026-12-09T22:47:37.543426",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    "2612.12701": {
+      "arxiv_id": "2612.12701",
+      "title": "Gannet: Accelerating Full-Batch GCN Training on Multi-SLR FPGAs",
+      "authors": [
+        "Kevin Jude Concessao",
+        "Unnikrishnan Cheramangalath"
+      ],
+      "published": "2026-12-08T08:09:40+00:00",
+      "first_seen": "2026-12-09T22:47:37.543432",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.AR",
+        "cs.LG"
+      ]
+    },
+    "2612.12686": {
+      "arxiv_id": "2612.12686",
+      "title": "Laplacian Moment Features for Graph Neural Networks with Applications to Telecommunications Fraud Detection",
+      "authors": [
+        "Satoshi Kanno",
+        "Hiroki Goto",
+        "Yoshi-aki Shimada",
+        "Adam Connolly",
+        "Ahmed Bhayat",
+        "Cahit Kargı",
+        "Colin Krawchuk",
+        "Ifan Williams",
+        "Ismail Akhalwaya",
+        "Kevin Xie",
+        "Kentaro Yamamoto",
+        "Nikhil Khatri",
+        "Pranav Kalidindi",
+        "Stephen Clark"
+      ],
+      "published": "2026-12-08T08:01:56+00:00",
+      "first_seen": "2026-12-09T22:47:37.543438",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.CG",
+        "math.AG",
+        "quant-ph"
+      ]
+    },
+    "2612.12496": {
+      "arxiv_id": "2612.12496",
+      "title": "Beyond Holdout Geometry: Graph-Context Profiling for Spatial GNN Validation",
+      "authors": [
+        "Minwei Zhao",
+        "Sitao Fang",
+        "Stephen Law",
+        "Guangyu Xiang",
+        "Dailuo Zhang",
+        "Yunlei Su",
+        "Jiawang Du",
+        "Cai Wu"
+      ],
+      "published": "2026-12-08T05:26:21+00:00",
+      "first_seen": "2026-12-09T22:47:37.543451",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2612.12207": {
+      "arxiv_id": "2612.12207",
+      "title": "VSGL: Efficient Graph Regression and Classification via Dual-Branch Hyperdimensional Encoding",
+      "authors": [
+        "Hamed Poursiami",
+        "Shay Snyder",
+        "Guojing Cong",
+        "Thomas Potok",
+        "Maryam Parsa"
+      ],
+      "published": "2026-12-07T23:27:34+00:00",
+      "first_seen": "2026-12-09T22:47:37.543458",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.ET",
+        "cs.NE",
+        "cs.SC"
+      ]
+    },
+    "2612.12201": {
+      "arxiv_id": "2612.12201",
+      "title": "GNN-GVAE pipeline for DNA-gyrase inhibitor antibiotic discovery: a case study on ChEMBL data",
+      "authors": [
+        "Mohamed Maharoof",
+        "Alireza Daneshkhah",
+        "Amir Ghajar",
+        "Fei He",
+        "Omid Chatrabgoun"
+      ],
+      "published": "2026-12-07T23:18:25+00:00",
+      "first_seen": "2026-12-09T22:47:37.543463",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2612.11860": {
+      "arxiv_id": "2612.11860",
+      "title": "Neural Switch Optimization in Power Grids",
+      "authors": [
+        "Miha Zgubič",
+        "Eric Perim",
+        "Kyri Baker",
+        "Michael Klamkin",
+        "Christoffel Doorman",
+        "Steven Bohez",
+        "Yuan Chen",
+        "Azzeddine Chenine",
+        "Çağlar Ünlü",
+        "Sofia Liguori",
+        "Sophie Elster",
+        "Sims Witherspoon",
+        "Stijn Depla",
+        "Rémi Lam",
+        "Andreas Fidjeland",
+        "Anna Koivuniemi",
+        "Peter Battaglia",
+        "Marc Peter Deisenroth",
+        "Luis Piloto"
+      ],
+      "published": "2026-12-07T13:47:05+00:00",
+      "first_seen": "2026-12-09T22:47:37.543469",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "math.OC",
+        "stat.ML"
+      ]
+    },
+    "2612.12964": {
+      "arxiv_id": "2612.12964",
+      "title": "Vertex Participation Privacy: Edge-Decoupled Node Protection",
+      "authors": [
+        "Nicholas D'Silva",
+        "Surya Nepal",
+        "Salil S. Kanhere"
+      ],
+      "published": "2026-12-08T11:24:28+00:00",
+      "first_seen": "2026-12-09T22:47:46.219872",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.CR",
+        "cs.DB"
+      ]
+    },
+    "2612.12453": {
+      "arxiv_id": "2612.12453",
+      "title": "TailSafe: Avoiding Conditional-Tail Loss in User-Level Differentially Private HPC Job Traces",
+      "authors": [
+        "Jiheon Choi",
+        "Minjun Ko",
+        "Sangyoon Oh"
+      ],
+      "published": "2026-12-08T04:29:22+00:00",
+      "first_seen": "2026-12-09T22:47:46.219878",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.DC",
+        "cs.CR"
+      ]
+    },
+    "2612.11857": {
+      "arxiv_id": "2612.11857",
+      "title": "Copying Up to Coincidence: Sharp Prices of Novelty and Privacy in Generative Sampling",
+      "authors": [
+        "Yuda Bi",
+        "Haoming Yang",
+        "Jiaxiao Cai",
+        "Zhuolin Li",
+        "Yinghao Fang",
+        "Vince D Calhoun"
+      ],
+      "published": "2026-12-07T22:18:08+00:00",
+      "first_seen": "2026-12-09T22:47:46.219881",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ]
+    },
+    "2612.13095": {
+      "arxiv_id": "2612.13095",
+      "title": "End-to-End Secure Aggregation for Lightweight signSGD Federated Learning",
+      "authors": [
+        "Hyeong-Gun Joo",
+        "Songnam Hong",
+        "Seunghwan Lee",
+        "Jaesang Noh",
+        "Dong-Joon Shin"
+      ],
+      "published": "2026-12-08T12:44:08+00:00",
+      "first_seen": "2026-12-09T22:47:52.144368",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.12730": {
+      "arxiv_id": "2612.12730",
+      "title": "FedCMK: Prototype-Guided Classifier Training and Residual Correction for Label-Skewed Federated Learning in IoT",
+      "authors": [
+        "Zhixiang Wang",
+        "Zhengwei Ni",
+        "Qian Wang"
+      ],
+      "published": "2026-12-08T08:27:16+00:00",
+      "first_seen": "2026-12-09T22:47:52.144376",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.12487": {
+      "arxiv_id": "2612.12487",
+      "title": "A False Sense of Security: How FLAME Collapses into a Biased Update-Norm Filter",
+      "authors": [
+        "Chuyang Sun",
+        "Zhicheng Xu",
+        "Sirui Chen",
+        "Hongbing Cheng"
+      ],
+      "published": "2026-12-08T05:12:26+00:00",
+      "first_seen": "2026-12-09T22:47:52.144380",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.CR",
+        "cs.LG"
+      ]
+    },
+    "2612.11932": {
+      "arxiv_id": "2612.11932",
+      "title": "Babel-FL: Backbone Heterogeneity Confines Backdoors in Embedding-Level Federated Learning",
+      "authors": [
+        "Mujtaba Nazari",
+        "Arslan Bisharat",
+        "Khushboo Bhadauria",
+        "Ihab Al-Shaikhli",
+        "Peter Lars Dordal",
+        "Yasin Silva",
+        "Tamer Abuhmed",
+        "Mohammed Abuhamad"
+      ],
+      "published": "2026-12-07T19:02:04+00:00",
+      "first_seen": "2026-12-09T22:47:52.144383",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG",
+        "cs.CR",
+        "cs.DC"
+      ]
+    },
+    "2612.13427": {
+      "arxiv_id": "2612.13427",
+      "title": "When the Best Items Disappear First: Availability Bias in Recommender Systems",
+      "authors": [
+        "Wenjun Zhou",
+        "Pan Li",
+        "D. J. Wu"
+      ],
+      "published": "2026-12-08T16:05:13+00:00",
+      "first_seen": "2026-12-09T22:47:55.270697",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.LG",
+        "econ.EM"
+      ]
+    },
+    "2612.13269": {
+      "arxiv_id": "2612.13269",
+      "title": "EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems",
+      "authors": [
+        "Chenghao Yang",
+        "Junyi Bian",
+        "Haipang Wu",
+        "Qiang Wang",
+        "Jitao Sang"
+      ],
+      "published": "2026-12-08T14:27:33+00:00",
+      "first_seen": "2026-12-09T22:47:55.270704",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.13042": {
+      "arxiv_id": "2612.13042",
+      "title": "Beyond Imputation: Rethinking Matrix Multiplication under Missing Data",
+      "authors": [
+        "Long Tuan Vo",
+        "Huy Son Nguyen",
+        "Mehwish Alam"
+      ],
+      "published": "2026-12-08T12:13:07+00:00",
+      "first_seen": "2026-12-09T22:47:55.270708",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.12946": {
+      "arxiv_id": "2612.12946",
+      "title": "Out of One, Many? A Logistic Regression Passes the Same Test",
+      "authors": [
+        "Swaroop Panda"
+      ],
+      "published": "2026-12-08T11:09:13+00:00",
+      "first_seen": "2026-12-09T22:47:55.270712",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.HC"
+      ]
+    },
+    "2612.12929": {
+      "arxiv_id": "2612.12929",
+      "title": "FUSE: From Discrete to Continuous Attribute Unlearning in Recommender Systems",
+      "authors": [
+        "Yuyuan Li",
+        "Kaixiang Li",
+        "Xiaohua Feng",
+        "Junjie Fang",
+        "Jiaming Zhang",
+        "Bowen Li",
+        "Tianyu Du",
+        "Qiang Zhao"
+      ],
+      "published": "2026-12-08T11:00:49+00:00",
+      "first_seen": "2026-12-09T22:47:55.270715",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.12810": {
+      "arxiv_id": "2612.12810",
+      "title": "OPERA Technical Report",
+      "authors": [
+        "Ge Fan",
+        "Chenyi Wang",
+        "Sitong Lu",
+        "Xinran Fan",
+        "Kai Meng",
+        "Cong Luo",
+        "Xinao Wang",
+        "Huabin Chen",
+        "Shuyan Liu",
+        "Huiping Chu",
+        "Jialin Liu",
+        "Minxuan Wu",
+        "Xuwen Wang",
+        "Weimin Li",
+        "Yuanxi Ma",
+        "Fangmei Zhu",
+        "Jinguo Gao",
+        "Nan Zhao",
+        "Yang Fu",
+        "Han Zhu",
+        "Bo Zheng"
+      ],
+      "published": "2026-12-08T09:32:33+00:00",
+      "first_seen": "2026-12-09T22:47:55.270718",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.DC"
+      ]
+    },
+    "2612.12286": {
+      "arxiv_id": "2612.12286",
+      "title": "ChemVD: Constructing Open-world Reaction Variable Spaces via Hierarchical Contrastive Alignment",
+      "authors": [
+        "Pengxinag Cai",
+        "Longhan Zhang",
+        "Zihao Ye",
+        "T. Y. Tsui",
+        "Shuzhou Sun",
+        "Zhehong Ai"
+      ],
+      "published": "2026-12-08T01:19:11+00:00",
+      "first_seen": "2026-12-09T22:47:55.270721",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG",
+        "cs.IR"
+      ]
+    },
+    "2612.12107": {
+      "arxiv_id": "2612.12107",
+      "title": "RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation",
+      "authors": [
+        "Yuqing Liu",
+        "Huiyuan Chen",
+        "Jingru Cheng",
+        "Geo Zhang",
+        "Philip S. Yu"
+      ],
+      "published": "2026-12-07T21:26:55+00:00",
+      "first_seen": "2026-12-09T22:47:55.270724",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2612.13196": {
+      "arxiv_id": "2612.13196",
+      "title": "Discovering Circuits by Factorizing Weight-Activation Products",
+      "authors": [
+        "Johannes Bertram",
+        "Luciano Dyballa"
+      ],
+      "published": "2026-12-08T13:47:54+00:00",
+      "first_seen": "2026-12-09T22:47:58.212571",
+      "topic": "Collaborative Filtering",
+      "categories": [
+        "cs.AI",
         "cs.LG"
       ]
     }
