@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-09T22:48:01.080830",
+  "last_updated": "2026-12-11T00:45:51.705418",
   "papers": {
     "2603.05343": {
       "arxiv_id": "2603.05343",
@@ -93471,6 +93471,360 @@
       "topic": "Collaborative Filtering",
       "categories": [
         "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.15180": {
+      "arxiv_id": "2612.15180",
+      "title": "Decomposition-Adaptive 2-FWL: Efficient Graph Representation Learning via Cut Vertices and Separation Pairs",
+      "authors": [
+        "Rongqin Chen",
+        "Lei Lu",
+        "Xuanyi Pan",
+        "Fan Mo",
+        "Yan Li",
+        "Pak Lon Ip",
+        "Dan Wu",
+        "Leong Hou U"
+      ],
+      "published": "2026-12-09T15:45:46+00:00",
+      "first_seen": "2026-12-11T00:45:27.845337",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.DS"
+      ]
+    },
+    "2612.14774": {
+      "arxiv_id": "2612.14774",
+      "title": "Locating and Editing Factual Associations in Graph Transformers",
+      "authors": [
+        "Bingqing Liu",
+        "Wei Liu",
+        "Yuhua Li"
+      ],
+      "published": "2026-12-09T11:01:23+00:00",
+      "first_seen": "2026-12-11T00:45:27.845345",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    "2612.14726": {
+      "arxiv_id": "2612.14726",
+      "title": "Message Passing GNN for Graph Based Wireless Communication Models",
+      "authors": [
+        "Arthur Michon",
+        "Charly Poulliat",
+        "Antonio Maria Cipriano"
+      ],
+      "published": "2026-12-09T10:21:00+00:00",
+      "first_seen": "2026-12-11T00:45:27.845350",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.IT",
+        "cs.LG"
+      ]
+    },
+    "2612.14718": {
+      "arxiv_id": "2612.14718",
+      "title": "Graph Neural Networks versus Gated Recurrent Units Only for approximate bayesian MU-MIMO detectors",
+      "authors": [
+        "Arthur Michon",
+        "Charly Poulliat",
+        "Antonio Maria Cipriano"
+      ],
+      "published": "2026-12-09T10:17:32+00:00",
+      "first_seen": "2026-12-11T00:45:27.845353",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "eess.SP"
+      ]
+    },
+    "2612.14406": {
+      "arxiv_id": "2612.14406",
+      "title": "Near-Balanced Signed Graph Learning & Filtering for Depression Score Prediction",
+      "authors": [
+        "Junyi Yao",
+        "Yang Liu",
+        "Parham Eftekhar",
+        "Gene Cheung",
+        "Xujin Chris Liu",
+        "Yao Wang",
+        "Wei Hu"
+      ],
+      "published": "2026-12-09T06:05:49+00:00",
+      "first_seen": "2026-12-11T00:45:27.845356",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.14137": {
+      "arxiv_id": "2612.14137",
+      "title": "Algorithms and Applications of Quota-Benefit $f$-Edge Cover Problem",
+      "authors": [
+        "S M Ferdous",
+        "Bholanath Das"
+      ],
+      "published": "2026-12-09T01:02:52+00:00",
+      "first_seen": "2026-12-11T00:45:27.845360",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.DS",
+        "cs.DM",
+        "cs.LG"
+      ]
+    },
+    "2612.14519": {
+      "arxiv_id": "2612.14519",
+      "title": "LoopChem: Addressing Representation Alignment and Derivation-State Decay across Loops in Molecular String Generation",
+      "authors": [
+        "Farshad Noravesh",
+        "Gholamreza Haffari",
+        "Mohammad Sajjad Ghaemi",
+        "Lay-Ki Soon",
+        "Arghya Pal"
+      ],
+      "published": "2026-12-09T07:56:05+00:00",
+      "first_seen": "2026-12-11T00:45:30.671383",
+      "topic": "Graph Generation",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    "2612.15112": {
+      "arxiv_id": "2612.15112",
+      "title": "What You Type Is What Leaks: Privacy in Federated Training of GUI Agents",
+      "authors": [
+        "Qijia Chen",
+        "Tianjian Hao",
+        "Yuanbing Ouyang",
+        "Pritom Kumar Das",
+        "Pan Hui",
+        "Giulio Jacucci"
+      ],
+      "published": "2026-12-09T15:06:49+00:00",
+      "first_seen": "2026-12-11T00:45:36.916727",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2612.14300": {
+      "arxiv_id": "2612.14300",
+      "title": "STRATA: Certified Per-Subpopulation Privacy Bounds for Long-Tail Vision under Differential Privacy",
+      "authors": [
+        "Sabari Shanmugam",
+        "Nick Barnes",
+        "Jing Zhang",
+        "Kerry Taylor"
+      ],
+      "published": "2026-12-09T04:18:40+00:00",
+      "first_seen": "2026-12-11T00:45:36.916734",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ]
+    },
+    "2612.14697": {
+      "arxiv_id": "2612.14697",
+      "title": "Performance Analysis and Optimization for a Multi-tasking Federated Learning Framework",
+      "authors": [
+        "Xuan-Phuc Phan-Nguyen",
+        "Phu-QuocPham",
+        "Thao Nguyen-Thi-Thanh",
+        "Nga Ly-Tu"
+      ],
+      "published": "2026-12-09T10:01:21+00:00",
+      "first_seen": "2026-12-11T00:45:43.049957",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG",
+        "cs.CV",
+        "cs.DC"
+      ]
+    },
+    "2612.14667": {
+      "arxiv_id": "2612.14667",
+      "title": "Enhancing Multimodal Emotion Recognition with Swin Transformers and Dynamic Weighted Gating for Federated Learning on Edge Devices",
+      "authors": [
+        "Xuan-Phuc Phan-Nguyen",
+        "Khoi Tran-Minh",
+        "Nga Ly-Tu"
+      ],
+      "published": "2026-12-09T09:49:56+00:00",
+      "first_seen": "2026-12-11T00:45:43.049964",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV",
+        "cs.DC"
+      ]
+    },
+    "2612.15411": {
+      "arxiv_id": "2612.15411",
+      "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+      "authors": [
+        "Sourish Dey"
+      ],
+      "published": "2026-12-09T18:15:47+00:00",
+      "first_seen": "2026-12-11T00:45:45.622412",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2612.15360": {
+      "arxiv_id": "2612.15360",
+      "title": "PRESAGE: Early Pathogen Detection via Interpretable Neural Sequence Modeling on Multi-Modal Agricultural IoT Data",
+      "authors": [
+        "Juan Esteban Vargas",
+        "Adam Piaseczny",
+        "Seohyun Lee",
+        "Mehdi Karbalayghareh",
+        "Jiangshan Wang",
+        "Andrew D. Balmos",
+        "Amit Kumar Barui",
+        "Aaron C. Ault",
+        "Lia A. Stanciu",
+        "Mohit S. Verma",
+        "David J. Love",
+        "James V. Krogmeier",
+        "Christopher G. Brinton"
+      ],
+      "published": "2026-12-09T17:41:55+00:00",
+      "first_seen": "2026-12-11T00:45:45.622418",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.15128": {
+      "arxiv_id": "2612.15128",
+      "title": "Learning-Free Attribute Hypergraphs for Relational Retrieval",
+      "authors": [
+        "Tsuyoshi Yamashita",
+        "Andrew Shin",
+        "Kunitake Kaneko"
+      ],
+      "published": "2026-12-09T15:13:14+00:00",
+      "first_seen": "2026-12-11T00:45:45.622421",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.14742": {
+      "arxiv_id": "2612.14742",
+      "title": "GRIPS: Evidence-grounded RAG for Sustainable Public Procurement",
+      "authors": [
+        "Yingqiang Gao",
+        "Niklas Schmidt",
+        "Luca Rolshoven",
+        "Veton Matoshi",
+        "Jeremy Austin Jan",
+        "Matthias Stürmer",
+        "Gerold Schneider",
+        "Tilia Ellendorff"
+      ],
+      "published": "2026-12-09T10:33:34+00:00",
+      "first_seen": "2026-12-11T00:45:45.622424",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.14596": {
+      "arxiv_id": "2612.14596",
+      "title": "Geometric Signatures of Compounding Error in Sequential Recommendation",
+      "authors": [
+        "Pervez Shaik"
+      ],
+      "published": "2026-12-09T08:54:51+00:00",
+      "first_seen": "2026-12-11T00:45:45.622427",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2612.14249": {
+      "arxiv_id": "2612.14249",
+      "title": "Auditing Title-Style Exposure Shifts in LLM Recommenders with Item Title Generation",
+      "authors": [
+        "Jie Zhao",
+        "Dengwei Feng",
+        "Ziyu Guan",
+        "Cai Xu"
+      ],
+      "published": "2026-12-09T03:27:49+00:00",
+      "first_seen": "2026-12-11T00:45:45.622430",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.14174": {
+      "arxiv_id": "2612.14174",
+      "title": "Objective vs. Subjective Content Understanding: Quantifying the Gap Between World Knowledge in Foundation Models And User Behavior For Short-Video Engagement Forecast",
+      "authors": [
+        "Hao Yu",
+        "Yuanfeng Li",
+        "Zhenheng Yang",
+        "Yang Gao",
+        "Chenghui Yu",
+        "Robert Jing",
+        "Matt Neal",
+        "Jianyu Wang",
+        "Rui Luo",
+        "Jagadish Ramamurthy",
+        "Hongyu Xiong",
+        "Max",
+        "Fan",
+        "Adam",
+        "Song",
+        "Lars Backstrom",
+        "Fei Sha"
+      ],
+      "published": "2026-12-09T02:01:35+00:00",
+      "first_seen": "2026-12-11T00:45:45.622433",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.13931": {
+      "arxiv_id": "2612.13931",
+      "title": "A Text-Attentive GCN for Scholarly Paper Recommendation on the AMiner Citation Network",
+      "authors": [
+        "Naman Chawla",
+        "Rachna Jain"
+      ],
+      "published": "2026-12-08T20:11:22+00:00",
+      "first_seen": "2026-12-11T00:45:45.622436",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.13864": {
+      "arxiv_id": "2612.13864",
+      "title": "Do Re-ranking Weights Selected on Interaction Logs Respect an Accuracy Budget? Evidence from KuaiRec",
+      "authors": [
+        "Zhe Dong"
+      ],
+      "published": "2026-12-08T19:03:49+00:00",
+      "first_seen": "2026-12-11T00:45:45.622439",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
         "cs.LG"
       ]
     }
