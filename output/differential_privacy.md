@@ -5,6 +5,8 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-10 | [Record Grouping and Reconstruction from Repeated Private Aggregates](https://arxiv.org/abs/2612.15990) | Private aggregate releases with the same record-level differential privacy guarantee and the same distribution of their average can still permit different reconstruction accuracy when the same... |
+| 2026-12-08 | [$f$-Differential Privacy Auditing without Distributional Assumptions](https://arxiv.org/abs/2612.15603) | Empirical auditing of differential privacy guarantees is commonly carried out by reducing a mechanism's output to a one-dimensional score and sweeping a threshold to infer whether a sample was used... |
 | 2026-12-09 | [What You Type Is What Leaks: Privacy in Federated Training of GUI Agents](https://arxiv.org/abs/2612.15112) | Federated learning is proposed for training GUI agents because users' screens and keystrokes stay on their devices; we ask what the shared model and the server can still read. |
 | 2026-12-09 | [STRATA: Certified Per-Subpopulation Privacy Bounds for Long-Tail Vision under Differential Privacy](https://arxiv.org/abs/2612.14300) | Vision models trained on sensitive, long-tailed data are protected by differential privacy, which reports a single privacy level for the whole dataset. |
 | 2026-12-08 | [Vertex Participation Privacy: Edge-Decoupled Node Protection](https://arxiv.org/abs/2612.12964) | Graph-structured data provide a powerful representation of entities and their relationships, but collecting, analysing, and releasing them raises significant privacy concerns. |

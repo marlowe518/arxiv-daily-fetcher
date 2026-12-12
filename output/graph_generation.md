@@ -5,6 +5,7 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-08 | [CodeSpec: Interpretable Spectrum-to-Molecular-Graph Translation via Dual Codebooks](https://arxiv.org/abs/2612.15597) | Structure elucidation from vibrational spectra is a fundamental inverse problem in chemistry, requiring both accurate molecular prediction and interpretable spectrum-structure associations. |
 | 2026-12-09 | [LoopChem: Addressing Representation Alignment and Derivation-State Decay across Loops in Molecular String Generation](https://arxiv.org/abs/2612.14519) | Weight-tied recursive (looped) transformers offer strong parameter efficiency for sequential modeling by reusing a single shared block across recurrent passes, yet applying them to molecular string... |
 | 2026-12-07 | [HRFlowNet: Hierarchical Reaction-Driven GFlowNet for Million-Scale Building-Block Libraries](https://arxiv.org/abs/2612.10833) | Deep generative models have shown considerable promise for molecular design, but the limited synthetic accessibility of generated molecules remains a major obstacle to practical application. |
 | 2026-12-04 | [EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation](https://arxiv.org/abs/2612.07782) | Traditional video scene graphs remain largely constrained to single visual modality with close-world, low-level visual primitives, simplifying dynamic scenes into a flattened set of trivial triplets... |

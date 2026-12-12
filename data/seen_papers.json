@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-11T00:45:51.705418",
+  "last_updated": "2026-12-12T00:52:43.477312",
   "papers": {
     "2603.05343": {
       "arxiv_id": "2603.05343",
@@ -93826,6 +93826,397 @@
       "categories": [
         "cs.IR",
         "cs.LG"
+      ]
+    },
+    "2612.16752": {
+      "arxiv_id": "2612.16752",
+      "title": "Force-Field-Aligned Equivariant Path Complex Neural Networks for Learning Interatomic Potentials",
+      "authors": [
+        "Long Nguyen",
+        "Cuong Pham",
+        "Kelin Xia",
+        "Binh Nguyen"
+      ],
+      "published": "2026-12-10T13:30:37+00:00",
+      "first_seen": "2026-12-12T00:52:19.552934",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.16705": {
+      "arxiv_id": "2612.16705",
+      "title": "The Role of Edge Geometry in Graph Neural Networks",
+      "authors": [
+        "Thien Le",
+        "Melanie Weber"
+      ],
+      "published": "2026-12-10T13:03:17+00:00",
+      "first_seen": "2026-12-12T00:52:19.552942",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.16343": {
+      "arxiv_id": "2612.16343",
+      "title": "GraphECG: A Physically Grounded, Electrode-Based Representation for Electrocardiogram Learning",
+      "authors": [
+        "Rayan Ansari",
+        "Diya Ramakrishnan",
+        "Sabyasachi Bandyopadhyay",
+        "Kamal Eissa",
+        "Albert J. Rogers",
+        "Todd P. Coleman"
+      ],
+      "published": "2026-12-10T08:33:51+00:00",
+      "first_seen": "2026-12-12T00:52:19.552947",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.16211": {
+      "arxiv_id": "2612.16211",
+      "title": "FlyRouter: Measured Fly Motion Circuits as Routing Priors for Video Object Detection",
+      "authors": [
+        "Abhineet Kumar Pandey",
+        "Ming-Ching Chang"
+      ],
+      "published": "2026-12-10T06:31:51+00:00",
+      "first_seen": "2026-12-12T00:52:19.552952",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2612.15849": {
+      "arxiv_id": "2612.15849",
+      "title": "ChemWind-GNN: A Physics-Informed Graph Neural Network for Joint PM2.5 and O3 Forecasting",
+      "authors": [
+        "Douaa Elagrari",
+        "Zineb Bouaziz",
+        "Seif Eddine Bouziane"
+      ],
+      "published": "2026-12-09T22:19:22+00:00",
+      "first_seen": "2026-12-12T00:52:19.552957",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2612.15804": {
+      "arxiv_id": "2612.15804",
+      "title": "Module Map-Assisted Double Metric Learning for Graph Construction in Graph Neural Network-Based Particle Tracking",
+      "authors": [
+        "Chikara Oe",
+        "Jay Chan",
+        "Xiangyang Ju",
+        "Paolo Calafiura"
+      ],
+      "published": "2026-12-09T21:24:09+00:00",
+      "first_seen": "2026-12-12T00:52:19.552961",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "hep-ex"
+      ]
+    },
+    "2612.15597": {
+      "arxiv_id": "2612.15597",
+      "title": "CodeSpec: Interpretable Spectrum-to-Molecular-Graph Translation via Dual Codebooks",
+      "authors": [
+        "Yixin Song",
+        "Xiran He",
+        "Linjiang Chen",
+        "Jun Jiang",
+        "Chao Wang"
+      ],
+      "published": "2026-12-08T12:26:48+00:00",
+      "first_seen": "2026-12-12T00:52:23.754636",
+      "topic": "Graph Generation",
+      "categories": [
+        "physics.chem-ph",
+        "cs.LG"
+      ]
+    },
+    "2612.15990": {
+      "arxiv_id": "2612.15990",
+      "title": "Record Grouping and Reconstruction from Repeated Private Aggregates",
+      "authors": [
+        "Chenyue Zhang",
+        "Andrew Campbell",
+        "Anna Scaglione",
+        "Sean Peisert"
+      ],
+      "published": "2026-12-10T01:55:52+00:00",
+      "first_seen": "2026-12-12T00:52:28.581204",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2612.15603": {
+      "arxiv_id": "2612.15603",
+      "title": "$f$-Differential Privacy Auditing without Distributional Assumptions",
+      "authors": [
+        "Antti Koskela"
+      ],
+      "published": "2026-12-08T20:45:21+00:00",
+      "first_seen": "2026-12-12T00:52:28.581212",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.LG",
+        "cs.CR"
+      ]
+    },
+    "2612.16802": {
+      "arxiv_id": "2612.16802",
+      "title": "SPOT: Feature Presence Guided Gradient Inversion Attacks on Healthcare Data",
+      "authors": [
+        "Yingying Huang",
+        "Zirui Gong",
+        "Jianting Ning",
+        "Min Luo",
+        "Zongyang Zhang",
+        "Leo Yu Zhang"
+      ],
+      "published": "2026-12-10T14:03:42+00:00",
+      "first_seen": "2026-12-12T00:52:34.633893",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG",
+        "cs.CR"
+      ]
+    },
+    "2612.15974": {
+      "arxiv_id": "2612.15974",
+      "title": "When Logits Lie: Attacking and Defending Federated LLM Distillation",
+      "authors": [
+        "Sahar Ghoflsaz Ghinani",
+        "Elaheh Sadredini"
+      ],
+      "published": "2026-12-10T01:40:05+00:00",
+      "first_seen": "2026-12-12T00:52:34.633901",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2612.17228": {
+      "arxiv_id": "2612.17228",
+      "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
+      "authors": [
+        "Yueli He",
+        "Haotai Weng",
+        "Aavyan Kapoor",
+        "Eugene Wu",
+        "Nairen Cao",
+        "Qian Xie"
+      ],
+      "published": "2026-12-10T18:12:47+00:00",
+      "first_seen": "2026-12-12T00:52:37.942998",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.MA",
+        "cs.SE"
+      ]
+    },
+    "2612.17106": {
+      "arxiv_id": "2612.17106",
+      "title": "Is it Explanation or Control? An Experimental Study of Counterfactual Explanations and User Control in News Recommender Systems",
+      "authors": [
+        "Fehmican Aydemir",
+        "Jasmin Kareem",
+        "Martijn C. Willemsen"
+      ],
+      "published": "2026-12-10T17:02:28+00:00",
+      "first_seen": "2026-12-12T00:52:37.943006",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.HC"
+      ]
+    },
+    "2612.17023": {
+      "arxiv_id": "2612.17023",
+      "title": "RSIGames-PlayBench: Versioned Real-Time Game Evaluation Data, Score Recalculation, and Evidence Boundaries",
+      "authors": [
+        "Lin Wang",
+        "YiJun Jiang",
+        "JunYe Chen",
+        "Yan Mo",
+        "YeYu Su",
+        "Shuaiqi Cheng",
+        "Zhidian Yuan",
+        "ChiHeng Xu"
+      ],
+      "published": "2026-12-10T16:15:23+00:00",
+      "first_seen": "2026-12-12T00:52:37.943010",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.16834": {
+      "arxiv_id": "2612.16834",
+      "title": "Benchmarking Causal Machine Learning for Heterogeneous Dose-Response in African Smallholder Agriculture",
+      "authors": [
+        "Diego Quintero",
+        "Ioannis N. Athanasiadis",
+        "Vasileios Sitokonstantinou"
+      ],
+      "published": "2026-12-10T14:31:28+00:00",
+      "first_seen": "2026-12-12T00:52:37.943014",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.16576": {
+      "arxiv_id": "2612.16576",
+      "title": "Open-Ended Autonomous Model Research for Recommendation Systems",
+      "authors": [
+        "Ziqi Chen",
+        "Mohamed Hammad"
+      ],
+      "published": "2026-12-10T11:36:21+00:00",
+      "first_seen": "2026-12-12T00:52:37.943029",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.16568": {
+      "arxiv_id": "2612.16568",
+      "title": "Beyond Asset Recurrence: Transition-Specific Evaluation for Signed Next-Basket Recommendation",
+      "authors": [
+        "Ji-Yuan Lo",
+        "Chung-Chi Chen"
+      ],
+      "published": "2026-12-10T11:29:01+00:00",
+      "first_seen": "2026-12-12T00:52:37.943034",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.16555": {
+      "arxiv_id": "2612.16555",
+      "title": "AgeSafer: Aligning Interests and Age-appropriate Regulation in Child-oriented Trustworthy Recommendation Systems",
+      "authors": [
+        "Jianrui Hui",
+        "Zhi Cai",
+        "Chao Guo",
+        "Yao Yao",
+        "Aihua Wang",
+        "Jingyi Feng",
+        "Zhixiang Yang",
+        "Zijian Zhang",
+        "Youru Li"
+      ],
+      "published": "2026-12-10T11:16:29+00:00",
+      "first_seen": "2026-12-12T00:52:37.943038",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.16498": {
+      "arxiv_id": "2612.16498",
+      "title": "Fill in the Blanks: Efficient Cloze-Based User Profiling for Personalized Recommendation",
+      "authors": [
+        "Hongren Wang",
+        "Tianjun Wei",
+        "Yingpeng Du",
+        "Jie Zhang"
+      ],
+      "published": "2026-12-10T10:23:44+00:00",
+      "first_seen": "2026-12-12T00:52:37.943041",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.16376": {
+      "arxiv_id": "2612.16376",
+      "title": "Jamming Utilization: An Evaluation Hazard in Learned Frequency-Hopping Receivers",
+      "authors": [
+        "Mishri Bhavsar",
+        "Kush Mehta",
+        "Preya Parikh",
+        "Sachin Gajjar"
+      ],
+      "published": "2026-12-10T08:59:19+00:00",
+      "first_seen": "2026-12-12T00:52:37.943045",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG",
+        "eess.SP"
+      ]
+    },
+    "2612.16098": {
+      "arxiv_id": "2612.16098",
+      "title": "CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation",
+      "authors": [
+        "Ke Chen",
+        "Kai Wang",
+        "Boning Xu",
+        "Yi Mao",
+        "Xin Zhu",
+        "Jie He",
+        "Zhangang Lin",
+        "Ching Law",
+        "Xiaosong Han"
+      ],
+      "published": "2026-12-10T04:31:18+00:00",
+      "first_seen": "2026-12-12T00:52:37.943049",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.16045": {
+      "arxiv_id": "2612.16045",
+      "title": "How to Train Your Recommender: Ensuring Long-term Fairness",
+      "authors": [
+        "Tahsin Alamgir Kheya",
+        "Thommen George Karimpanal",
+        "Mohamed Reda Bouadjenek",
+        "Sunil Aryal"
+      ],
+      "published": "2026-12-10T03:33:28+00:00",
+      "first_seen": "2026-12-12T00:52:37.943053",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ]
+    },
+    "2612.15700": {
+      "arxiv_id": "2612.15700",
+      "title": "Estimation and Inference for Matrix Factor Models with Unknown Loading Groups",
+      "authors": [
+        "Bin Chen",
+        "Yuefeng Han",
+        "Tiantian Ji",
+        "Ke Xu"
+      ],
+      "published": "2026-12-09T19:17:19+00:00",
+      "first_seen": "2026-12-12T00:52:40.465262",
+      "topic": "Collaborative Filtering",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "econ.EM"
       ]
     }
   }
