@@ -5,6 +5,9 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-15 | [Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions](https://arxiv.org/abs/2612.25133) | Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. |
+| 2026-12-15 | [NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks](https://arxiv.org/abs/2612.25112) | Graphs naturally represent a variety of real-world connected data. |
+| 2026-12-15 | [From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models](https://arxiv.org/abs/2612.24319) | Climate teleconnections play a fundamental role even in shaping regional climate variability, yet identifying physically meaningful interactions between geographically distant regions remains a... |
 | 2026-12-14 | [Accelerated thermomechanics of polycrystals with symmetry-aware machine learning](https://arxiv.org/abs/2612.23354) | Predicting the bulk thermomechanical response of polycrystalline ceramics is critical for engineering applications in high-temperature environments. |
 | 2026-12-14 | [CASCADE: Calibration-Aligned, Structure-Aware, Self-Consistent Refinement of Noisy Knowledge Graphs](https://arxiv.org/abs/2612.22468) | Knowledge graphs (KGs) are contaminated by erroneous triples that degrade downstream tasks such as Knowledge Graph Completion (KGC). |
 | 2026-12-14 | [Lifted Geometry-Aligned GNNs for Max-k-Cut](https://arxiv.org/abs/2612.22340) | Max-$k$-Cut is a fundamental NP-hard combinatorial optimization problem. |

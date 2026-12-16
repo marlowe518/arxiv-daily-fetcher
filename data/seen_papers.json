@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-16T03:15:55.242193",
+  "last_updated": "2026-12-16T18:28:16.299678",
   "papers": {
     "2603.05343": {
       "arxiv_id": "2603.05343",
@@ -95505,6 +95505,176 @@
         "cs.CV",
         "cs.AI",
         "cs.LG"
+      ]
+    },
+    "2612.25133": {
+      "arxiv_id": "2612.25133",
+      "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+      "authors": [
+        "Benjamin Huth",
+        "Daniel Murnane"
+      ],
+      "published": "2026-12-15T18:56:58+00:00",
+      "first_seen": "2026-12-16T18:27:52.457154",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "hep-ex",
+        "cs.LG",
+        "physics.ins-det"
+      ]
+    },
+    "2612.25112": {
+      "arxiv_id": "2612.25112",
+      "title": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
+      "authors": [
+        "Borun Shi",
+        "Alfred Clemedtson"
+      ],
+      "published": "2026-12-15T18:50:58+00:00",
+      "first_seen": "2026-12-16T18:27:52.457167",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.24319": {
+      "arxiv_id": "2612.24319",
+      "title": "From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models",
+      "authors": [
+        "Kexuan Zhang",
+        "Feini Huang",
+        "Paolo Frazzetto",
+        "Gustau Camps-Valls",
+        "Yang Tang",
+        "Juergen Kurths"
+      ],
+      "published": "2026-12-15T12:00:36+00:00",
+      "first_seen": "2026-12-16T18:27:52.457174",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.CE"
+      ]
+    },
+    "2612.24363": {
+      "arxiv_id": "2612.24363",
+      "title": "Differentially Private Learning with Correlated-Noise Mechanisms and Dynamic Clipping",
+      "authors": [
+        "Mohammed Ayalew Belay",
+        "Brian Estadimas Arfeto",
+        "Hsuan-Yin Lin",
+        "Eirik Rosnes"
+      ],
+      "published": "2026-12-15T12:22:11+00:00",
+      "first_seen": "2026-12-16T18:28:01.579564",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2612.24356": {
+      "arxiv_id": "2612.24356",
+      "title": "ShadowNet: Streaming Differentially Private Temporal Network Generation",
+      "authors": [
+        "Lutz Oettershagen"
+      ],
+      "published": "2026-12-15T12:18:07+00:00",
+      "first_seen": "2026-12-16T18:28:01.579578",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.CR",
+        "cs.SI"
+      ]
+    },
+    "2612.24797": {
+      "arxiv_id": "2612.24797",
+      "title": "A Novel Framework for Decentralized Hybrid Federated and Split Learning",
+      "authors": [
+        "Mohammed Elbamby",
+        "Fionn Mc Inerney",
+        "Dimitra Tsigkari"
+      ],
+      "published": "2026-12-15T16:20:23+00:00",
+      "first_seen": "2026-12-16T18:28:07.361799",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.NI",
+        "cs.DC",
+        "cs.LG"
+      ]
+    },
+    "2612.24288": {
+      "arxiv_id": "2612.24288",
+      "title": "Frozen FjORD: Faster Federated Learning via Staged Frozen Ordered Dropout",
+      "authors": [
+        "Daniil Kazantsev",
+        "Nils Lukas",
+        "Mohsen Guizani",
+        "Samuel Horvath",
+        "Eduard Gorbunov",
+        "Maxim Panov",
+        "Nikita Kotelevskii"
+      ],
+      "published": "2026-12-15T11:40:02+00:00",
+      "first_seen": "2026-12-16T18:28:07.361811",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ]
+    },
+    "2612.24823": {
+      "arxiv_id": "2612.24823",
+      "title": "Organizing an Educational Space Hackathon with an Analog Astronaut Crew",
+      "authors": [
+        "Wieslaw Kopec",
+        "Maciej Grzeszczuk",
+        "Kinga Skorupska",
+        "Barbara Karpowicz",
+        "Pavlo Zinevych",
+        "Mateusz Szewczyk",
+        "Wiktor Stawski",
+        "Rafał Masłyk"
+      ],
+      "published": "2026-12-15T16:33:36+00:00",
+      "first_seen": "2026-12-16T18:28:10.236728",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2612.24647": {
+      "arxiv_id": "2612.24647",
+      "title": "A Framework for Skill Gap Detection and Training Recommendation Using Large Language Models and Reasoning",
+      "authors": [
+        "Cedric Pruski",
+        "Celia Da Costa Pereira",
+        "Marcos Da Silveira",
+        "Gabriele Marconi",
+        "Marie Gallais",
+        "Andrea G. B. Tettamanzi"
+      ],
+      "published": "2026-12-15T15:16:04+00:00",
+      "first_seen": "2026-12-16T18:28:10.236738",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.24452": {
+      "arxiv_id": "2612.24452",
+      "title": "Coupled Weight Decay Inflates Forgetting in Continual Learning",
+      "authors": [
+        "Motaz Sabri"
+      ],
+      "published": "2026-12-15T13:20:30+00:00",
+      "first_seen": "2026-12-16T18:28:10.236744",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG",
+        "cs.NE"
       ]
     }
   }

@@ -5,6 +5,8 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-15 | [Differentially Private Learning with Correlated-Noise Mechanisms and Dynamic Clipping](https://arxiv.org/abs/2612.24363) | Differentially private model training faces utility degradation due to gradient clipping and noise injection. |
+| 2026-12-15 | [ShadowNet: Streaming Differentially Private Temporal Network Generation](https://arxiv.org/abs/2612.24356) | Temporal interaction networks in domains like online communication and financial transactions often arrive as unbounded streams of time-stamped events. |
 | 2026-12-15 | [DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems](https://arxiv.org/abs/2612.23651) | Prefix caching allows large language model (LLM) serving systems to reuse key-value (KV) states computed for previous queries, reducing redundant prefill computation. |
 | 2026-12-14 | [Learning Deep Sufficient Representation with Privacy Guarantee](https://arxiv.org/abs/2612.22609) | Learning low-dimensional representations that preserve response-relevant information is a central goal of sufficient dimension reduction. |
 | 2026-12-14 | [Locally Private Multi-Sampling](https://arxiv.org/abs/2612.22436) | Locally private sampling enables synthetic data generation under local differential privacy (LDP) and has shown promise for tasks such as unit testing and generative modeling. |

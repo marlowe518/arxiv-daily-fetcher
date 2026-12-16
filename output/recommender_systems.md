@@ -5,6 +5,9 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-15 | [Organizing an Educational Space Hackathon with an Analog Astronaut Crew](https://arxiv.org/abs/2612.24823) | In this paper we present the case study of organizing a space-themed hackathon with experts, who shared their experiences as analog astronauts. |
+| 2026-12-15 | [A Framework for Skill Gap Detection and Training Recommendation Using Large Language Models and Reasoning](https://arxiv.org/abs/2612.24647) | In a labor market shaped by automation and digital transformation, lifelong learning is essential for employability and workforce resilience. |
+| 2026-12-15 | [Coupled Weight Decay Inflates Forgetting in Continual Learning](https://arxiv.org/abs/2612.24452) | In PyTorch, Adam(weight_decay=$λ$) adds $λw$ to the gradient before Adam's per-parameter normalisation (coupled decay), whereas AdamW applies the decay after it. |
 | 2026-12-15 | [Online Inverse Linear Optimization: Optimal-Order Regret with Horizon-Independent Work](https://arxiv.org/abs/2612.23967) | We study online inverse linear optimization, in which a learner repeatedly recommends an action from a menu and then observes the choice of an expert who maximizes an unknown linear utility over the... |
 | 2026-12-15 | [What's Lost in Leaderboards? Use-Case-Specific Criteria for Preference-Based LLM Leaderboards](https://arxiv.org/abs/2612.23694) | Human preference-based leaderboards have become a central approach for evaluating generative AI (GenAI) models. |
 | 2026-12-14 | [A multi-region AIS dataset with temporally aligned maritime context for vessel trajectory forecasting](https://arxiv.org/abs/2612.23444) | Automatic Identification System (AIS) archives record maritime traffic at scale, but few are released as forecasting-ready datasets with fixed splits, multiple prediction horizons, sample-aligned... |

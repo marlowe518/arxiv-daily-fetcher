@@ -5,6 +5,8 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-15 | [A Novel Framework for Decentralized Hybrid Federated and Split Learning](https://arxiv.org/abs/2612.24797) | Split Learning (SL) is a distributed learning framework where a deep learning model is split into parts, and devices (clients) may offload the processing task of a part to a helper, i.e., a... |
+| 2026-12-15 | [Frozen FjORD: Faster Federated Learning via Staged Frozen Ordered Dropout](https://arxiv.org/abs/2612.24288) | Modern distributed systems include clients with varying computational resources, making it harder to train a shared global model when some clients lack sufficient resources. |
 | 2026-12-15 | [Optimal Rates for Distribution Learning with Flow Matching on Compact Domains](https://arxiv.org/abs/2612.24225) | We study flow matching with linear Gaussian interpolation for target densities on $[0,1]^d$, $d\ge3$, that are bounded away from zero and Hölder smooth of order $s\ge1$ up to the boundary. |
 | 2026-12-15 | [Secure Multi-Modal Federated Semantic Communication Framework Against Semantic Mismatch Poisoning Attacks](https://arxiv.org/abs/2612.24139) | Federated learning (FL) enables users to utilize distributed semantic communication (SemCom) to collaboratively update individual multi-modal semantic encoders and associated semantic knowledge base... |
 | 2026-12-14 | [HIVE-FL: Interactive System-Level Design-Space Exploration for Federated Vision on Heterogeneous Edge Cluster](https://arxiv.org/abs/2612.23255) | Deploying federated learning (FL) for vision on heterogeneous edge clusters requires balancing accuracy, latency, energy, and client fairness, but benchmarks report static measurements and... |
