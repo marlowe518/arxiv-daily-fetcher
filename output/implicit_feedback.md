@@ -5,6 +5,7 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-11 | [FAU CAAI at FathomNetCLEF 2026: Multi-Architecture Ensembling with Distribution-Aware Test-Time Augmentation](https://arxiv.org/abs/2612.17893) | We describe our entry to the FathomNetCLEF 2026 challenge: object detection in deep-sea imagery under positive-unlabeled (PU) supervision with a substantial train/test distribution shift. |
 | 2026-12-04 | [NovaRank: A Cross-Attention Model for Zero-Shot Disease-Gene Prioritization](https://arxiv.org/abs/2612.06905) | Prioritizing candidate genes is an important step in identifying disease-causing genes. |
 | 2026-11-11 | [Arbor: When Labels Are Not Coarsened at Random](https://arxiv.org/abs/2611.15311) | Merging datasets labelled at different levels of a taxonomy leaves some images with only a coarse label, and some classes with no fine-grained label at all. |
 | 2026-11-10 | [Deep Personalization: Continuous Context Observation for Local Proactive Agents](https://arxiv.org/abs/2611.13457) | As AI agents become increasingly capable, users must still recognize when and how to ask for help, leaving many opportunities for useful support unrealized. |

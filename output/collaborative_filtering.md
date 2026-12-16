@@ -5,6 +5,8 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-14 | [Resting-State NMF Suppression for Unsupervised Eigenvector-based MI Onset Detection in EEG](https://arxiv.org/abs/2612.22359) | Asynchronous brain-controlled prostheses require continuous detection of motor-intention onset rather than retrospective trial-wise classification. |
+| 2026-12-13 | [Asymmetric 2D Transform-Coding Autoencoders for Low-Compute LLM Weight Compression](https://arxiv.org/abs/2612.23087) | Compressing the weights of Large Language Models (LLMs) with learned autoencoders promises a single tiny shared codec instead of per-layer codebooks or heavy matrix factorizations. |
 | 2026-12-09 | [Estimation and Inference for Matrix Factor Models with Unknown Loading Groups](https://arxiv.org/abs/2612.15700) | This paper develops a matrix factor model with latent group structure for high-dimensional matrix-valued time series. |
 | 2026-12-08 | [Discovering Circuits by Factorizing Weight-Activation Products](https://arxiv.org/abs/2612.13196) | Interpretability research has largely held that a network's concepts are distributed across populations of neurons rather than localized to single cells. |
 | 2026-12-05 | [Graph-regularized deep tensor decomposition for multi-view clustering of heterogeneous healthcare data](https://arxiv.org/abs/2612.09125) | Multi-view clustering has emerged as an important approach for integrating heterogeneous healthcare data and discovering underlying patient subgroups. |
