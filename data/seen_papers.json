@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-16T18:28:16.299678",
+  "last_updated": "2026-12-17T14:40:57.326262",
   "papers": {
     "2603.05343": {
       "arxiv_id": "2603.05343",
@@ -95675,6 +95675,309 @@
       "categories": [
         "cs.LG",
         "cs.NE"
+      ]
+    },
+    "2612.27006": {
+      "arxiv_id": "2612.27006",
+      "title": "Multi-Order SO(3) Rotation Gram Geometry and Differentiable Riemannian Gauss-Newton Decoding for 3D Molecular Alignment and Ligand Overlay",
+      "authors": [
+        "Simin Huo",
+        "Ning Li"
+      ],
+      "published": "2026-12-16T17:24:09+00:00",
+      "first_seen": "2026-12-17T14:40:33.454645",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.26490": {
+      "arxiv_id": "2612.26490",
+      "title": "Optimizing Expected Random-Walk Escape via Link Insertions",
+      "authors": [
+        "Aristides Gionis",
+        "Alessio Mazzetto",
+        "Ilie Sarpe"
+      ],
+      "published": "2026-12-16T12:38:11+00:00",
+      "first_seen": "2026-12-17T14:40:33.454658",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.SI",
+        "cs.DS"
+      ]
+    },
+    "2612.26150": {
+      "arxiv_id": "2612.26150",
+      "title": "Light-Cone Monte Carlo: Exact Batched Incremental Inference of Message-Passing Networks inside Metropolis Chains",
+      "authors": [
+        "Haipeng Yuan",
+        "Ruge Zhang",
+        "Haozhi Han",
+        "Ting Cao",
+        "Yunxin Liu",
+        "Yifeng Chen",
+        "Yunquan Zhang",
+        "Kun Li"
+      ],
+      "published": "2026-12-16T08:41:25+00:00",
+      "first_seen": "2026-12-17T14:40:33.454666",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.26301": {
+      "arxiv_id": "2612.26301",
+      "title": "NLC$^2$: A Lexical and Semantic Predicate Refinement Pipeline for Visual Genome",
+      "authors": [
+        "Giacomo Savazzi",
+        "Agnese Chiatti",
+        "Alberto Archetti",
+        "Eugenio Lomurno",
+        "Matteo Matteucci"
+      ],
+      "published": "2026-12-16T10:26:25+00:00",
+      "first_seen": "2026-12-17T14:40:36.467132",
+      "topic": "Graph Generation",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.25694": {
+      "arxiv_id": "2612.25694",
+      "title": "Property-Aware Molecular Representation Learning for Inverse Molecular Design via Conditional Diffusion Prior VAEs",
+      "authors": [
+        "Daiki Koge"
+      ],
+      "published": "2026-12-16T00:42:36+00:00",
+      "first_seen": "2026-12-17T14:40:36.467144",
+      "topic": "Graph Generation",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ]
+    },
+    "2612.26761": {
+      "arxiv_id": "2612.26761",
+      "title": "HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services",
+      "authors": [
+        "Ruijun Deng",
+        "Xin Du",
+        "Zhihui Lu",
+        "Qiang Duan",
+        "Shih-Chia Huang",
+        "Jie Wu"
+      ],
+      "published": "2026-12-16T15:16:38+00:00",
+      "first_seen": "2026-12-17T14:40:49.235386",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.26614": {
+      "arxiv_id": "2612.26614",
+      "title": "Federated Learning Beyond Training: From Keeping Data Local to Keeping Decisions Private",
+      "authors": [
+        "Yan Sun",
+        "Dacheng Tao"
+      ],
+      "published": "2026-12-16T14:03:20+00:00",
+      "first_seen": "2026-12-17T14:40:49.235398",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ]
+    },
+    "2612.25876": {
+      "arxiv_id": "2612.25876",
+      "title": "WOS+: Wait-for-Optimal-Set for Wireless Federated Learning",
+      "authors": [
+        "Fangtong Zhou",
+        "Yi Shi",
+        "Yubo Wu",
+        "Shiva Acharya",
+        "Luiz DaSilva",
+        "Sastry Kompella",
+        "Wenjing Lou",
+        "Y. Thomas Hou"
+      ],
+      "published": "2026-12-16T04:33:35+00:00",
+      "first_seen": "2026-12-17T14:40:49.235408",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.DC",
+        "cs.LG"
+      ]
+    },
+    "2612.25509": {
+      "arxiv_id": "2612.25509",
+      "title": "Induced Correlation Mixture-of-Experts in Federated Fusion",
+      "authors": [
+        "Mary Collins",
+        "Christine Schubert Kabban",
+        "Guang Lin"
+      ],
+      "published": "2026-12-15T21:32:31+00:00",
+      "first_seen": "2026-12-17T14:40:49.235415",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.26974": {
+      "arxiv_id": "2612.26974",
+      "title": "Similarity Weighted F1: How Similarity between Objects Affects Model Evaluation",
+      "authors": [
+        "Fazlourrahman Balouchzahi",
+        "Grigori Sidorov",
+        "Ildar Batyrshin"
+      ],
+      "published": "2026-12-16T17:10:22+00:00",
+      "first_seen": "2026-12-17T14:40:51.510412",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.26858": {
+      "arxiv_id": "2612.26858",
+      "title": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
+      "authors": [
+        "Titus Buckworth",
+        "Yulia Volkova",
+        "Raja Mehta Moreno",
+        "Ayush Panda",
+        "Tyler Tracy",
+        "James Lucassen",
+        "Francis Rhys Ward"
+      ],
+      "published": "2026-12-16T16:00:57+00:00",
+      "first_seen": "2026-12-17T14:40:51.510423",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.CR",
+        "cs.LG"
+      ]
+    },
+    "2612.26537": {
+      "arxiv_id": "2612.26537",
+      "title": "Knowing How to Respond: Response-Strategy Alignment and LLM-as-a-Judge Reliability",
+      "authors": [
+        "David van Kuijk",
+        "Albert Gatt",
+        "Pinar Yolum"
+      ],
+      "published": "2026-12-16T13:13:52+00:00",
+      "first_seen": "2026-12-17T14:40:51.510430",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR"
+      ]
+    },
+    "2612.26519": {
+      "arxiv_id": "2612.26519",
+      "title": "Anchored Graph Reinforcement Learning with Optimization Guidance for Real-Time Airport Ground Service Vehicle Dispatching under Flight-Time Uncertainty",
+      "authors": [
+        "Xinyun Lao",
+        "Baichuan Mo",
+        "Zhuojian Zhang",
+        "Yu Shen",
+        "Yuchuan Du"
+      ],
+      "published": "2026-12-16T12:59:06+00:00",
+      "first_seen": "2026-12-17T14:40:51.510436",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG",
+        "physics.soc-ph"
+      ]
+    },
+    "2612.26096": {
+      "arxiv_id": "2612.26096",
+      "title": "Better Selection, Worse Recognition? Joint Relative and Absolute Supervision for N-Best ASR Distillation",
+      "authors": [
+        "Yuanzhong Zheng",
+        "An Zhu",
+        "Mingjie Chen",
+        "Youhai Jiang"
+      ],
+      "published": "2026-12-16T07:57:34+00:00",
+      "first_seen": "2026-12-17T14:40:51.510442",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.SD",
+        "cs.LG",
+        "eess.AS"
+      ]
+    },
+    "2612.25933": {
+      "arxiv_id": "2612.25933",
+      "title": "Cost-aware selection of large language models: when can a calibration winner be trusted?",
+      "authors": [
+        "Joe Mansour"
+      ],
+      "published": "2026-12-16T05:28:03+00:00",
+      "first_seen": "2026-12-17T14:40:51.510447",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2612.25690": {
+      "arxiv_id": "2612.25690",
+      "title": "What does it cost an AI reviewer to find a bug?",
+      "authors": [
+        "Tuhin Kanti Sharma"
+      ],
+      "published": "2026-12-16T00:38:53+00:00",
+      "first_seen": "2026-12-17T14:40:51.510453",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.25623": {
+      "arxiv_id": "2612.25623",
+      "title": "Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates",
+      "authors": [
+        "Lawrence Liu",
+        "Wenjie Hu",
+        "Renjie Jiang",
+        "Bin Kuang",
+        "Xuezhu Tian",
+        "Li Yu",
+        "Bin Ren",
+        "Maggie Wu",
+        "Songbin Liu",
+        "Peng Wu",
+        "Linna Du",
+        "Tianqi Lu",
+        "Ziliang Zhao",
+        "Xuhang He",
+        "Yuting Zhang",
+        "Rui Li",
+        "Qunshu Zhang",
+        "Ji Liu"
+      ],
+      "published": "2026-12-15T23:31:12+00:00",
+      "first_seen": "2026-12-17T14:40:51.510459",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
       ]
     }
   }

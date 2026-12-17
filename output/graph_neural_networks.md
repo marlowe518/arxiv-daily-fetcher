@@ -5,6 +5,9 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-16 | [Multi-Order SO(3) Rotation Gram Geometry and Differentiable Riemannian Gauss-Newton Decoding for 3D Molecular Alignment and Ligand Overlay](https://arxiv.org/abs/2612.27006) | Modern SO(3)- and SE(3)-equivariant graph neural networks compute high-order spherical-tensor features ($l \ge 2$) in hidden layers, yet rigid-pose decoders on globally pooled descriptors typically... |
+| 2026-12-16 | [Optimizing Expected Random-Walk Escape via Link Insertions](https://arxiv.org/abs/2612.26490) | We study the problem of strategically adding links to a graph to reduce the separation between two groups of nodes, which we denote by $R$ and $B$. |
+| 2026-12-16 | [Light-Cone Monte Carlo: Exact Batched Incremental Inference of Message-Passing Networks inside Metropolis Chains](https://arxiv.org/abs/2612.26150) | Metropolis sampling with a graph neural network requires many energy evaluations, each of which may change the inputs to the next. |
 | 2026-12-15 | [Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions](https://arxiv.org/abs/2612.25133) | Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. |
 | 2026-12-15 | [NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks](https://arxiv.org/abs/2612.25112) | Graphs naturally represent a variety of real-world connected data. |
 | 2026-12-15 | [From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models](https://arxiv.org/abs/2612.24319) | Climate teleconnections play a fundamental role even in shaping regional climate variability, yet identifying physically meaningful interactions between geographically distant regions remains a... |

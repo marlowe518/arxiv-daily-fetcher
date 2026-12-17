@@ -5,6 +5,10 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-16 | [HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services](https://arxiv.org/abs/2612.26761) | Distributed machine learning methods like Federated Learning (FL) and Split Learning (SL) meet the growing demands of processing large-scale datasets under privacy restrictions. |
+| 2026-12-16 | [Federated Learning Beyond Training: From Keeping Data Local to Keeping Decisions Private](https://arxiv.org/abs/2612.26614) | Federated learning began with a practical question. |
+| 2026-12-16 | [WOS+: Wait-for-Optimal-Set for Wireless Federated Learning](https://arxiv.org/abs/2612.25876) | The growing need for privacy-preserving machine learning has catalyzed research into federated learning (FL). |
+| 2026-12-15 | [Induced Correlation Mixture-of-Experts in Federated Fusion](https://arxiv.org/abs/2612.25509) | Ensemble methods, including Mixture-of-Experts (MoE), are widely used in modern fusion systems. |
 | 2026-12-15 | [A Novel Framework for Decentralized Hybrid Federated and Split Learning](https://arxiv.org/abs/2612.24797) | Split Learning (SL) is a distributed learning framework where a deep learning model is split into parts, and devices (clients) may offload the processing task of a part to a helper, i.e., a... |
 | 2026-12-15 | [Frozen FjORD: Faster Federated Learning via Staged Frozen Ordered Dropout](https://arxiv.org/abs/2612.24288) | Modern distributed systems include clients with varying computational resources, making it harder to train a shared global model when some clients lack sufficient resources. |
 | 2026-12-15 | [Optimal Rates for Distribution Learning with Flow Matching on Compact Domains](https://arxiv.org/abs/2612.24225) | We study flow matching with linear Gaussian interpolation for target densities on $[0,1]^d$, $d\ge3$, that are bounded away from zero and Hölder smooth of order $s\ge1$ up to the boundary. |

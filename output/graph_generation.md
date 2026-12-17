@@ -5,6 +5,8 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-16 | [NLC$^2$: A Lexical and Semantic Predicate Refinement Pipeline for Visual Genome](https://arxiv.org/abs/2612.26301) | Scene Graph Generation (SGG) has become an important task in computer vision, with applications spanning visual understanding, image generation, and robotic action planning. |
+| 2026-12-16 | [Property-Aware Molecular Representation Learning for Inverse Molecular Design via Conditional Diffusion Prior VAEs](https://arxiv.org/abs/2612.25694) | Inverse molecular design using molecular generative models aims to generate molecular structures with desired molecular properties. |
 | 2026-12-13 | [SSGraph: Learning Visually Grounded Scene Graphs for Surgical Understanding](https://arxiv.org/abs/2612.20754) | Surgical scene understanding requires identifying interactions and spatial relations among instruments and anatomical structures. |
 | 2026-12-13 | [Synthesizability-Guided Discrete Diffusion Model for Molecular Generation](https://arxiv.org/abs/2612.20626) | Molecular generative models can propose candidates with favorable predicted properties, but are not guaranteed to generate synthesizable molecules. |
 | 2026-12-11 | [ELDA: Repair-Free Autoregressive Generation of Gate-Level Circuit Graphs via Endpoint-Level Demand Assignment](https://arxiv.org/abs/2612.18592) | AI-assisted circuit design increasingly relies on large-scale, verifiable gate-level data. |
