@@ -5,6 +5,8 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-17 | [MolToken: Scaling a Molecular Foundation Model with Unified Graph Tokenization across Chemical and Biological Space](https://arxiv.org/abs/2612.28622) | A central goal of molecular foundation modeling is to jointly model chemical and biological space. |
+| 2026-12-17 | [AdaRelate: Learning to Acquire Multiscale Evidence for EEG Emotion Recognition](https://arxiv.org/abs/2612.28615) | Emotion-related EEG structure spans individual channels, geometry-defined regions, and relations between regions, yet the useful scale and target change with each recording. |
 | 2026-12-16 | [NLC$^2$: A Lexical and Semantic Predicate Refinement Pipeline for Visual Genome](https://arxiv.org/abs/2612.26301) | Scene Graph Generation (SGG) has become an important task in computer vision, with applications spanning visual understanding, image generation, and robotic action planning. |
 | 2026-12-16 | [Property-Aware Molecular Representation Learning for Inverse Molecular Design via Conditional Diffusion Prior VAEs](https://arxiv.org/abs/2612.25694) | Inverse molecular design using molecular generative models aims to generate molecular structures with desired molecular properties. |
 | 2026-12-13 | [SSGraph: Learning Visually Grounded Scene Graphs for Surgical Understanding](https://arxiv.org/abs/2612.20754) | Surgical scene understanding requires identifying interactions and spatial relations among instruments and anatomical structures. |

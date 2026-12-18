@@ -5,6 +5,9 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-17 | [Decoupled in Time, Aligned in Space: Geometric Alignment for Temporally Heterogeneous Federated Continual Learning](https://arxiv.org/abs/2612.28849) | Federated Continual Learning (FCL) extends federated learning to evolving local data streams, but existing methods largely assume comparable task progression across clients. |
+| 2026-12-17 | [SIFT: Spatio-Temporal Poisoning Defense for Heterogeneous Federated Learning](https://arxiv.org/abs/2612.28701) | Currently, extensive efforts have been made to defend against poisoning attacks in Federated Learning (FL). |
+| 2026-12-17 | [Paired int8 Secure Aggregation for Blockchain-Auditable BLE Federated Learning](https://arxiv.org/abs/2612.28331) | Combining update confidentiality with public-ledger provenance in TinyML federated learning (FL) over Bluetooth Low Energy (BLE) sensors creates tight memory, bandwidth, and protocol trade-offs. |
 | 2026-12-16 | [HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services](https://arxiv.org/abs/2612.26761) | Distributed machine learning methods like Federated Learning (FL) and Split Learning (SL) meet the growing demands of processing large-scale datasets under privacy restrictions. |
 | 2026-12-16 | [Federated Learning Beyond Training: From Keeping Data Local to Keeping Decisions Private](https://arxiv.org/abs/2612.26614) | Federated learning began with a practical question. |
 | 2026-12-16 | [WOS+: Wait-for-Optimal-Set for Wireless Federated Learning](https://arxiv.org/abs/2612.25876) | The growing need for privacy-preserving machine learning has catalyzed research into federated learning (FL). |

@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-17T14:40:57.326262",
+  "last_updated": "2026-12-18T14:28:04.391296",
   "papers": {
     "2603.05343": {
       "arxiv_id": "2603.05343",
@@ -95977,6 +95977,443 @@
       "topic": "Recommender Systems",
       "categories": [
         "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2612.29133": {
+      "arxiv_id": "2612.29133",
+      "title": "Iditarod: What Makes a Good Distributed Trace Representation?",
+      "authors": [
+        "Hugo Miccinilli",
+        "Ben Cohen",
+        "Ameet Talwalkar",
+        "Othmane Abou-Amal",
+        "David Asker",
+        "Wassila Ouerdane",
+        "Mikhail Khodak"
+      ],
+      "published": "2026-12-17T16:57:35+00:00",
+      "first_seen": "2026-12-18T14:27:40.529182",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2612.28869": {
+      "arxiv_id": "2612.28869",
+      "title": "Learning Self-Explainable Edge Representations via Compositional Geometry",
+      "authors": [
+        "Christian Vestergaard Djurhuus",
+        "Konstantinos Tsirkas",
+        "Sune Lehmann",
+        "Nicholas A. Christakis",
+        "Nikolaos Nakis"
+      ],
+      "published": "2026-12-17T15:02:29+00:00",
+      "first_seen": "2026-12-18T14:27:40.529195",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.SI"
+      ]
+    },
+    "2612.28812": {
+      "arxiv_id": "2612.28812",
+      "title": "Discovering internal states for multi-scale constitutive modelling of granular materials",
+      "authors": [
+        "Yi Zhu",
+        "Su Chen",
+        "Xiaojun Li"
+      ],
+      "published": "2026-12-17T14:39:56+00:00",
+      "first_seen": "2026-12-18T14:27:40.529203",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.27236": {
+      "arxiv_id": "2612.27236",
+      "title": "Representation Matters: Multi-View Code Representations for More Effective AI-Assisted Refactoring Detection",
+      "authors": [
+        "Marouane Achraf",
+        "Tarik Houichime",
+        "Younes El Amrani"
+      ],
+      "published": "2026-12-16T10:35:31+00:00",
+      "first_seen": "2026-12-18T14:27:40.529210",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ]
+    },
+    "2612.28622": {
+      "arxiv_id": "2612.28622",
+      "title": "MolToken: Scaling a Molecular Foundation Model with Unified Graph Tokenization across Chemical and Biological Space",
+      "authors": [
+        "Shanyuan Cui",
+        "Zeyuan Guo",
+        "Enmao Diao",
+        "Xinhao Song",
+        "Chunchen Wang",
+        "Li Sun",
+        "Philip S. Yu",
+        "Chuan Shi"
+      ],
+      "published": "2026-12-17T13:13:26+00:00",
+      "first_seen": "2026-12-18T14:27:44.862772",
+      "topic": "Graph Generation",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    "2612.28615": {
+      "arxiv_id": "2612.28615",
+      "title": "AdaRelate: Learning to Acquire Multiscale Evidence for EEG Emotion Recognition",
+      "authors": [
+        "Qilin Li",
+        "Bianna Chen",
+        "Zelin Song",
+        "Yulin Wang",
+        "Gao Huang"
+      ],
+      "published": "2026-12-17T13:11:07+00:00",
+      "first_seen": "2026-12-18T14:27:44.862785",
+      "topic": "Graph Generation",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.28113": {
+      "arxiv_id": "2612.28113",
+      "title": "A Few Experts Suffice: Near-Optimal (Private) Online Learning with Limited Subscriptions",
+      "authors": [
+        "Hilal Asi",
+        "Vitaly Feldman",
+        "Satyen Kale",
+        "Tomer Koren",
+        "Mihir Singhal",
+        "Kunal Talwar"
+      ],
+      "published": "2026-12-17T07:47:07+00:00",
+      "first_seen": "2026-12-18T14:27:49.428257",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.LG",
+        "cs.CR",
+        "cs.DS",
+        "math.OC"
+      ]
+    },
+    "2612.28090": {
+      "arxiv_id": "2612.28090",
+      "title": "Structure and Complexity of Optimal Locally Private Channels for M-ary Hypothesis Testing",
+      "authors": [
+        "Nikhil Ravi"
+      ],
+      "published": "2026-12-17T07:29:41+00:00",
+      "first_seen": "2026-12-18T14:27:49.428279",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.IT",
+        "cs.CC",
+        "cs.CR",
+        "eess.SP"
+      ]
+    },
+    "2612.28849": {
+      "arxiv_id": "2612.28849",
+      "title": "Decoupled in Time, Aligned in Space: Geometric Alignment for Temporally Heterogeneous Federated Continual Learning",
+      "authors": [
+        "Haoyuan Li",
+        "Zheng Wang",
+        "Mathias Funk",
+        "Sen Lin",
+        "Aaqib Saeed"
+      ],
+      "published": "2026-12-17T14:55:15+00:00",
+      "first_seen": "2026-12-18T14:27:56.250895",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2612.28701": {
+      "arxiv_id": "2612.28701",
+      "title": "SIFT: Spatio-Temporal Poisoning Defense for Heterogeneous Federated Learning",
+      "authors": [
+        "Jingchun Zhang",
+        "Zhuoran Ma",
+        "Yang Wei",
+        "Yilong Yang",
+        "Peilin Han",
+        "Zhiquan Liu",
+        "Zhuo Ma"
+      ],
+      "published": "2026-12-17T13:51:45+00:00",
+      "first_seen": "2026-12-18T14:27:56.250907",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2612.28331": {
+      "arxiv_id": "2612.28331",
+      "title": "Paired int8 Secure Aggregation for Blockchain-Auditable BLE Federated Learning",
+      "authors": [
+        "Md Newaz Alam",
+        "Jing Huey Khor",
+        "Nicholas Cheah Yet P'ng",
+        "Siow Yong Low",
+        "Michail Sidorov"
+      ],
+      "published": "2026-12-17T10:17:57+00:00",
+      "first_seen": "2026-12-18T14:27:56.250914",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.CR",
+        "cs.DC"
+      ]
+    },
+    "2612.29450": {
+      "arxiv_id": "2612.29450",
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "authors": [
+        "Konstantinos Kalyfommatos",
+        "Andrianos Michail",
+        "Marius Huber",
+        "Bill Psomas",
+        "Simon Clematide",
+        "Juri Opitz"
+      ],
+      "published": "2026-12-17T18:59:59+00:00",
+      "first_seen": "2026-12-18T14:27:58.561308",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ]
+    },
+    "2612.29209": {
+      "arxiv_id": "2612.29209",
+      "title": "Attention Regulates Resolution, Not Sharpness: A Diffraction Limit for the Softmax Scale",
+      "authors": [
+        "Meiying Xue",
+        "Yu Wang",
+        "Bing Zhou"
+      ],
+      "published": "2026-12-17T17:28:40+00:00",
+      "first_seen": "2026-12-18T14:27:58.561320",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    "2612.28814": {
+      "arxiv_id": "2612.28814",
+      "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+      "authors": [
+        "Xiao Chen",
+        "Xiangmeng Wang",
+        "Haitao Li",
+        "Changyi Ma",
+        "Hongzhi Yin",
+        "Qing Li"
+      ],
+      "published": "2026-12-17T14:40:18+00:00",
+      "first_seen": "2026-12-18T14:27:58.561326",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ]
+    },
+    "2612.28748": {
+      "arxiv_id": "2612.28748",
+      "title": "Generalize or Remember? Rethinking Generative Recommendation from a Data-Centric Perspective",
+      "authors": [
+        "Yu Wang",
+        "Yonghui Yang",
+        "Le Wu",
+        "Pengyang Shao",
+        "Yunshan Ma",
+        "Richang Hong"
+      ],
+      "published": "2026-12-17T14:13:29+00:00",
+      "first_seen": "2026-12-18T14:27:58.561332",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.28653": {
+      "arxiv_id": "2612.28653",
+      "title": "Music Emotion Recognition Using Interpretable MIDI Features: An Empirical Study of 6,000 XMIDI Files",
+      "authors": [
+        "Abiola Mayokun Aderoju",
+        "Great Linus Etim",
+        "Adekunle Oyewumi Ojewande",
+        "Mba Obasi Odim"
+      ],
+      "published": "2026-12-17T13:27:28+00:00",
+      "first_seen": "2026-12-18T14:27:58.561337",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.SD",
+        "cs.LG"
+      ]
+    },
+    "2612.28530": {
+      "arxiv_id": "2612.28530",
+      "title": "Injecting Flashback-Style Spatio-Temporal Signals into Self-Attention for POI Recommendation",
+      "authors": [
+        "Yijie Zhang",
+        "Congcong Ma"
+      ],
+      "published": "2026-12-17T12:25:20+00:00",
+      "first_seen": "2026-12-18T14:27:58.561343",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2612.27657": {
+      "arxiv_id": "2612.27657",
+      "title": "Phase-MoE: A Co-Design to Bound the Expert Explosion in Block Diffusion Language Models",
+      "authors": [
+        "Van-Hoan Trinh",
+        "Vincent Pauline",
+        "Stefan Bauer"
+      ],
+      "published": "2026-12-16T23:47:58+00:00",
+      "first_seen": "2026-12-18T14:27:58.561349",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.27648": {
+      "arxiv_id": "2612.27648",
+      "title": "Structure Before Scale? Exploratory Evidence on Formatting User Interaction Histories for LLM-based Generative Retrieval",
+      "authors": [
+        "Shubhanshu Mishra",
+        "Sourabh Kulkarni",
+        "Wenhan Gao",
+        "Wenjun Zhao",
+        "Alvin Chen",
+        "Jiarui Feng",
+        "Xiyuan Wang",
+        "Wenyu Wang",
+        "Luoshu Wang",
+        "Yao Wu",
+        "Zheng Wu",
+        "Nazanin Khosravani",
+        "Li Yu",
+        "Ke Pan",
+        "Haomin Yu",
+        "Chenglin Wei",
+        "Tao Jia",
+        "Dongqi Fu",
+        "Jerry Fu",
+        "Sri Reddy",
+        "Hong Li"
+      ],
+      "published": "2026-12-16T23:27:33+00:00",
+      "first_seen": "2026-12-18T14:27:58.561355",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.27628": {
+      "arxiv_id": "2612.27628",
+      "title": "Challenges and Solutions: Scaling LLM-Native Generative Retrieval to Large-scale In-Feed Recommendations",
+      "authors": [
+        "Wenhan Gao",
+        "Sourabh Kulkarni",
+        "Shubhanshu Mishra",
+        "Wenjun Zhao",
+        "Alvin Chen",
+        "Jiarui Feng",
+        "Xiyuan Wang",
+        "Wenyu Wang",
+        "Luoshu Wang",
+        "Yao Wu",
+        "Zheng Wu",
+        "Nazanin Khosravani",
+        "Li Yu",
+        "Ke Pan",
+        "Haomin Yu",
+        "Chenglin Wei",
+        "Tao Jia",
+        "Dongqi Fu",
+        "Jerry Fu",
+        "Sri Reddy",
+        "Hong Li"
+      ],
+      "published": "2026-12-16T23:02:36+00:00",
+      "first_seen": "2026-12-18T14:27:58.561361",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.27576": {
+      "arxiv_id": "2612.27576",
+      "title": "Understanding Distribution Structure on Calibrated Recommendation Systems: A Study on Genre-Based Movie Recommendation",
+      "authors": [
+        "Diego Correa da Silva",
+        "Denis Robson Dantas Boaventura",
+        "Mayki dos Santos Oliveira",
+        "Eduardo Ferreira da Silva",
+        "Joel Machado Pires",
+        "Frederico Araújo Durão"
+      ],
+      "published": "2026-12-16T21:57:54+00:00",
+      "first_seen": "2026-12-18T14:27:58.561367",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2612.27439": {
+      "arxiv_id": "2612.27439",
+      "title": "STOP: Sparse Task-Orthogonal Projections for Controlled Sharing in Multi-Task Recommendation",
+      "authors": [
+        "Yiming Che",
+        "Rajdeep Arora",
+        "Omid Memarrast",
+        "Ali Yaqoob",
+        "Sinduja Subramaniam",
+        "Evren Korpeoglu"
+      ],
+      "published": "2026-12-16T19:23:54+00:00",
+      "first_seen": "2026-12-18T14:27:58.561372",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG",
+        "cs.IR"
+      ]
+    },
+    "2612.28197": {
+      "arxiv_id": "2612.28197",
+      "title": "Reliable Model Selection for Positive-Unlabeled Learning, Under Label Bias and Class Imbalance",
+      "authors": [
+        "Elias Zavitsanos",
+        "Konstantinos Bougiatiotis",
+        "Andreas Sideras\\textsuperscript",
+        "Georgios Paliouras"
+      ],
+      "published": "2026-12-17T08:49:25+00:00",
+      "first_seen": "2026-12-18T14:28:04.379615",
+      "topic": "Implicit Feedback",
+      "categories": [
         "cs.LG"
       ]
     }

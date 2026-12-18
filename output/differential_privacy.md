@@ -5,6 +5,8 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-17 | [A Few Experts Suffice: Near-Optimal (Private) Online Learning with Limited Subscriptions](https://arxiv.org/abs/2612.28113) | Online prediction with expert advice is a fundamental problem in sequential decision making and machine learning. |
+| 2026-12-17 | [Structure and Complexity of Optimal Locally Private Channels for M-ary Hypothesis Testing](https://arxiv.org/abs/2612.28090) | Under local differential privacy, each person randomizes their data before sharing it, so no report reveals much about them. |
 | 2026-12-15 | [Differentially Private Learning with Correlated-Noise Mechanisms and Dynamic Clipping](https://arxiv.org/abs/2612.24363) | Differentially private model training faces utility degradation due to gradient clipping and noise injection. |
 | 2026-12-15 | [ShadowNet: Streaming Differentially Private Temporal Network Generation](https://arxiv.org/abs/2612.24356) | Temporal interaction networks in domains like online communication and financial transactions often arrive as unbounded streams of time-stamped events. |
 | 2026-12-15 | [DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems](https://arxiv.org/abs/2612.23651) | Prefix caching allows large language model (LLM) serving systems to reuse key-value (KV) states computed for previous queries, reducing redundant prefill computation. |

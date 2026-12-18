@@ -5,6 +5,7 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-17 | [Reliable Model Selection for Positive-Unlabeled Learning, Under Label Bias and Class Imbalance](https://arxiv.org/abs/2612.28197) | Model selection in Positive-Unlabeled (PU) learning requires evaluating classifiers on a validation set where only a subset of positive examples are labeled and all negatives are unobserved. |
 | 2026-12-11 | [FAU CAAI at FathomNetCLEF 2026: Multi-Architecture Ensembling with Distribution-Aware Test-Time Augmentation](https://arxiv.org/abs/2612.17893) | We describe our entry to the FathomNetCLEF 2026 challenge: object detection in deep-sea imagery under positive-unlabeled (PU) supervision with a substantial train/test distribution shift. |
 | 2026-12-04 | [NovaRank: A Cross-Attention Model for Zero-Shot Disease-Gene Prioritization](https://arxiv.org/abs/2612.06905) | Prioritizing candidate genes is an important step in identifying disease-causing genes. |
 | 2026-11-11 | [Arbor: When Labels Are Not Coarsened at Random](https://arxiv.org/abs/2611.15311) | Merging datasets labelled at different levels of a taxonomy leaves some images with only a coarse label, and some classes with no fine-grained label at all. |
