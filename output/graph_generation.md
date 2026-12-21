@@ -5,6 +5,7 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-18 | [Do 3D Molecular Samplers Need a Neural Network Output at Every Step?](https://arxiv.org/abs/2612.30296) | Sampling from pretrained 3D molecular diffusion and flow-matching models typically requires a fresh neural network output at every sampling step. |
 | 2026-12-17 | [MolToken: Scaling a Molecular Foundation Model with Unified Graph Tokenization across Chemical and Biological Space](https://arxiv.org/abs/2612.28622) | A central goal of molecular foundation modeling is to jointly model chemical and biological space. |
 | 2026-12-17 | [AdaRelate: Learning to Acquire Multiscale Evidence for EEG Emotion Recognition](https://arxiv.org/abs/2612.28615) | Emotion-related EEG structure spans individual channels, geometry-defined regions, and relations between regions, yet the useful scale and target change with each recording. |
 | 2026-12-16 | [NLC$^2$: A Lexical and Semantic Predicate Refinement Pipeline for Visual Genome](https://arxiv.org/abs/2612.26301) | Scene Graph Generation (SGG) has become an important task in computer vision, with applications spanning visual understanding, image generation, and robotic action planning. |

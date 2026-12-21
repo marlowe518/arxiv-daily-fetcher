@@ -5,6 +5,7 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-18 | [Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models](https://arxiv.org/abs/2612.30995) | Post-training compression via low-rank matrix factorizations and tensor networks offers an efficient way to reduce the memory and inference costs of large language models (LLMs) without retraining. |
 | 2026-12-14 | [Resting-State NMF Suppression for Unsupervised Eigenvector-based MI Onset Detection in EEG](https://arxiv.org/abs/2612.22359) | Asynchronous brain-controlled prostheses require continuous detection of motor-intention onset rather than retrospective trial-wise classification. |
 | 2026-12-13 | [Asymmetric 2D Transform-Coding Autoencoders for Low-Compute LLM Weight Compression](https://arxiv.org/abs/2612.23087) | Compressing the weights of Large Language Models (LLMs) with learned autoencoders promises a single tiny shared codec instead of per-layer codebooks or heavy matrix factorizations. |
 | 2026-12-09 | [Estimation and Inference for Matrix Factor Models with Unknown Loading Groups](https://arxiv.org/abs/2612.15700) | This paper develops a matrix factor model with latent group structure for high-dimensional matrix-valued time series. |

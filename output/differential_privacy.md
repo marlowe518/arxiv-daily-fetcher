@@ -5,6 +5,9 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-18 | [Adaptive Data Analysis Beyond the Privacy Barrier](https://arxiv.org/abs/2612.30694) | Researchers reuse datasets extensively, leading to the problem of adaptive data analysis: subsequent interactions with the data depend on earlier ones. |
+| 2026-12-18 | [Parallel Composition of Quantum Differential Privacy: The Role of Measurement Restrictions](https://arxiv.org/abs/2612.30440) | Parallel composition is a basic principle of classical differential privacy: mechanisms acting on disjoint parts of a dataset admit a joint guarantee that is exactly as strong as the weakest... |
+| 2026-12-18 | [FedQuota: Budgeted Private Selective Voting for Heterogeneous Federated Distillation](https://arxiv.org/abs/2612.30132) | Client-level differential privacy (DP) is hard to enforce in federated learning when clients run incompatible architectures on skewed data. |
 | 2026-12-17 | [A Few Experts Suffice: Near-Optimal (Private) Online Learning with Limited Subscriptions](https://arxiv.org/abs/2612.28113) | Online prediction with expert advice is a fundamental problem in sequential decision making and machine learning. |
 | 2026-12-17 | [Structure and Complexity of Optimal Locally Private Channels for M-ary Hypothesis Testing](https://arxiv.org/abs/2612.28090) | Under local differential privacy, each person randomizes their data before sharing it, so no report reveals much about them. |
 | 2026-12-15 | [Differentially Private Learning with Correlated-Noise Mechanisms and Dynamic Clipping](https://arxiv.org/abs/2612.24363) | Differentially private model training faces utility degradation due to gradient clipping and noise injection. |

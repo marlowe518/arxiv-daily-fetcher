@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-20T13:51:10.149802",
+  "last_updated": "2026-12-21T17:18:25.826158",
   "papers": {
     "2603.05343": {
       "arxiv_id": "2603.05343",
@@ -96415,6 +96415,536 @@
       "topic": "Implicit Feedback",
       "categories": [
         "cs.LG"
+      ]
+    },
+    "2612.31040": {
+      "arxiv_id": "2612.31040",
+      "title": "Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data",
+      "authors": [
+        "Cuong T. Nguyen",
+        "Suvranu De"
+      ],
+      "published": "2026-12-18T16:00:08+00:00",
+      "first_seen": "2026-12-21T17:18:02.252907",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.30936": {
+      "arxiv_id": "2612.30936",
+      "title": "Probabilistic Reconstruction of Cosmic Fields from Galaxy Point-Cloud Data",
+      "authors": [
+        "Oleg Savchenko",
+        "Yannick Wishaupt",
+        "Christoph Weniger"
+      ],
+      "published": "2026-12-18T15:07:04+00:00",
+      "first_seen": "2026-12-21T17:18:02.252917",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "astro-ph.CO",
+        "astro-ph.IM",
+        "cs.LG"
+      ]
+    },
+    "2612.30612": {
+      "arxiv_id": "2612.30612",
+      "title": "Edge-Aware Constrained Graph Hamiltonian Networks for Chaotic Dynamics Prediction",
+      "authors": [
+        "Ruibiao Zhu",
+        "Claire Yang",
+        "Sai Ma",
+        "Sichao Li"
+      ],
+      "published": "2026-12-18T12:20:19+00:00",
+      "first_seen": "2026-12-21T17:18:02.252923",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "math-ph"
+      ]
+    },
+    "2612.30403": {
+      "arxiv_id": "2612.30403",
+      "title": "The Cost of Symmetry: Universality and Hardness for Permutation-Invariant Neural Networks",
+      "authors": [
+        "Dashiell Bhattacharyya"
+      ],
+      "published": "2026-12-18T09:48:14+00:00",
+      "first_seen": "2026-12-21T17:18:02.252928",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.30253": {
+      "arxiv_id": "2612.30253",
+      "title": "Causal Subgraph Identification with Minimal Assumptions: A Unified Principle for Graph Generalization",
+      "authors": [
+        "Yang Qiu",
+        "Wei Liu",
+        "Yixiong Zou",
+        "Jun Wang",
+        "Ruixuan Li"
+      ],
+      "published": "2026-12-18T07:56:45+00:00",
+      "first_seen": "2026-12-21T17:18:02.252933",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.29808": {
+      "arxiv_id": "2612.29808",
+      "title": "PIANO: Path-Integral Adaptive Neural ODEs on Graphs",
+      "authors": [
+        "Wei Duan",
+        "Junyu Xuan",
+        "En Yu",
+        "Xiaoyu Yang",
+        "Jie Lu"
+      ],
+      "published": "2026-12-18T00:14:12+00:00",
+      "first_seen": "2026-12-21T17:18:02.252938",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.30296": {
+      "arxiv_id": "2612.30296",
+      "title": "Do 3D Molecular Samplers Need a Neural Network Output at Every Step?",
+      "authors": [
+        "Xudong Xu",
+        "Jiawen Zou",
+        "Jiaqi Wang",
+        "Anqi Yu",
+        "Zhongyao Wang",
+        "Dayi Song",
+        "Ri Cheng",
+        "Chenxi Ma",
+        "Weimin Tan",
+        "Bo Yan"
+      ],
+      "published": "2026-12-18T08:30:20+00:00",
+      "first_seen": "2026-12-21T17:18:04.970865",
+      "topic": "Graph Generation",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    "2612.30694": {
+      "arxiv_id": "2612.30694",
+      "title": "Adaptive Data Analysis Beyond the Privacy Barrier",
+      "authors": [
+        "Florian E. Dorner",
+        "Moritz Hardt"
+      ],
+      "published": "2026-12-18T13:14:30+00:00",
+      "first_seen": "2026-12-21T17:18:10.897410",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.LG",
+        "cs.DS"
+      ]
+    },
+    "2612.30440": {
+      "arxiv_id": "2612.30440",
+      "title": "Parallel Composition of Quantum Differential Privacy: The Role of Measurement Restrictions",
+      "authors": [
+        "Ji Guan",
+        "Yecheng Qin"
+      ],
+      "published": "2026-12-18T10:10:53+00:00",
+      "first_seen": "2026-12-21T17:18:10.897420",
+      "topic": "Differential Privacy",
+      "categories": [
+        "quant-ph",
+        "cs.CR",
+        "cs.IT"
+      ]
+    },
+    "2612.30132": {
+      "arxiv_id": "2612.30132",
+      "title": "FedQuota: Budgeted Private Selective Voting for Heterogeneous Federated Distillation",
+      "authors": [
+        "Daniel Commey"
+      ],
+      "published": "2026-12-18T06:26:19+00:00",
+      "first_seen": "2026-12-21T17:18:10.897426",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.CR",
+        "cs.DC",
+        "cs.LG"
+      ]
+    },
+    "2612.31306": {
+      "arxiv_id": "2612.31306",
+      "title": "IWCAE: Importance-Weighted Conditional Autoencoders for Domain-Adaptive Generative Modeling",
+      "authors": [
+        "Xiaoyi Wen",
+        "Fei Jiang"
+      ],
+      "published": "2026-12-18T18:37:07+00:00",
+      "first_seen": "2026-12-21T17:18:16.962832",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ]
+    },
+    "2612.30767": {
+      "arxiv_id": "2612.30767",
+      "title": "Federated learning backdoor attack detection with persistence diagram",
+      "authors": [
+        "Zihan Ma",
+        "Tianchong Gao"
+      ],
+      "published": "2026-12-18T13:40:08+00:00",
+      "first_seen": "2026-12-21T17:18:16.962843",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.30702": {
+      "arxiv_id": "2612.30702",
+      "title": "Layer-wise Client Geometry for Personalized Federated Learning",
+      "authors": [
+        "Cristian Pérez-Corral",
+        "José I. Mestre",
+        "Alberto Fernández-Hernández",
+        "Vicent Navarro Arroyo",
+        "Manuel F. Dolz",
+        "Enrique S. Quintana-Ortí"
+      ],
+      "published": "2026-12-18T13:18:33+00:00",
+      "first_seen": "2026-12-21T17:18:16.962849",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.AI",
+        "cs.DC"
+      ]
+    },
+    "2612.30664": {
+      "arxiv_id": "2612.30664",
+      "title": "A Needle in a Haystack: Defending Federated Learning Backdoor Attacks via Orthogonal Subnetwork Pruning",
+      "authors": [
+        "Zihan Ma",
+        "Guangchi Liu",
+        "Xiangyu Xu",
+        "Shaofeng Li",
+        "Zhen Ling",
+        "Junzhou Luo"
+      ],
+      "published": "2026-12-18T12:54:11+00:00",
+      "first_seen": "2026-12-21T17:18:16.962854",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.30475": {
+      "arxiv_id": "2612.30475",
+      "title": "Communication-Efficient Federated Learning via Global Dynamic Projection",
+      "authors": [
+        "Xiangtao Zhang",
+        "Xinwei Ou",
+        "Jiaqi Yang",
+        "Le Zhang",
+        "Jiani Liu",
+        "Lei Shi",
+        "Yipeng Liu"
+      ],
+      "published": "2026-12-18T10:37:03+00:00",
+      "first_seen": "2026-12-21T17:18:16.962859",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.30415": {
+      "arxiv_id": "2612.30415",
+      "title": "From Generalization to Memorization: Training Regimes of Diffusion Models for Scientific Datasets",
+      "authors": [
+        "Mehdi Noor",
+        "Tony Bonnaire",
+        "Aurélien Decelle",
+        "Nabila Aghanim"
+      ],
+      "published": "2026-12-18T09:55:16+00:00",
+      "first_seen": "2026-12-21T17:18:16.962864",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.31030": {
+      "arxiv_id": "2612.31030",
+      "title": "Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression",
+      "authors": [
+        "Patrik P. Süli",
+        "Gergő Szabó",
+        "György Eigner",
+        "Nándor Fodor",
+        "Roland Hollós"
+      ],
+      "published": "2026-12-18T15:57:22+00:00",
+      "first_seen": "2026-12-21T17:18:20.094599",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.SE"
+      ]
+    },
+    "2612.31020": {
+      "arxiv_id": "2612.31020",
+      "title": "MosaicRec: Diagnosing Specification Grounding and Set Construction in Recommendation Agents",
+      "authors": [
+        "Zhiyi Shi",
+        "Xi Zhu",
+        "Kwan Kin Chan",
+        "Weijing Cheng",
+        "Ze Chen",
+        "Colin Zhuge-Mao",
+        "Bingxuan Li",
+        "Yuyang Ye",
+        "Shichao Zhu",
+        "Jimeng Sun",
+        "Quanzheng Li"
+      ],
+      "published": "2026-12-18T15:54:25+00:00",
+      "first_seen": "2026-12-21T17:18:20.094608",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.30909": {
+      "arxiv_id": "2612.30909",
+      "title": "SPA: A Structured Preference Attribution Framework for LLM-Based Explainable Recommendation",
+      "authors": [
+        "Yuxiang Li",
+        "Yixin Song",
+        "Dazhong Shen",
+        "Chao Wang"
+      ],
+      "published": "2026-12-18T14:58:05+00:00",
+      "first_seen": "2026-12-21T17:18:20.094613",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2612.30589": {
+      "arxiv_id": "2612.30589",
+      "title": "\"I Don't Like That, Show Me Less\": Why Adolescent's Attempts to Manage Personalization on Social Media Backfire, and How Design and Policy Can Support Them Better",
+      "authors": [
+        "Luka Bekavac",
+        "Alice Palmieri",
+        "Jannis Strecker-Bischoff",
+        "Simon Mayer",
+        "Aurelia Tamò-Larrieux"
+      ],
+      "published": "2026-12-18T12:03:43+00:00",
+      "first_seen": "2026-12-21T17:18:20.094617",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2612.30575": {
+      "arxiv_id": "2612.30575",
+      "title": "GReCF: Generative Recommendation via Continuous-Space Collaborative Filtering",
+      "authors": [
+        "Zhongzheng Wang",
+        "Zhewei Li",
+        "Yuanhe Tian",
+        "Quanming Yao",
+        "Shuxin Zheng"
+      ],
+      "published": "2026-12-18T11:54:03+00:00",
+      "first_seen": "2026-12-21T17:18:20.094621",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ]
+    },
+    "2612.30538": {
+      "arxiv_id": "2612.30538",
+      "title": "Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation",
+      "authors": [
+        "Ruitao Feng",
+        "Xudong Hong",
+        "Mayank Jobanputra",
+        "Mattes Warning",
+        "Vera Demberg"
+      ],
+      "published": "2026-12-18T11:23:55+00:00",
+      "first_seen": "2026-12-21T17:18:20.094625",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.CL",
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2612.30534": {
+      "arxiv_id": "2612.30534",
+      "title": "When to KISS Machine Learning Goodbye? An Experimental Comparison of Alarm-Based Prescriptive Process Monitoring Techniques",
+      "authors": [
+        "Andreas Metzger",
+        "Vincent Dennis Judyanto"
+      ],
+      "published": "2026-12-18T11:20:29+00:00",
+      "first_seen": "2026-12-21T17:18:20.094629",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG",
+        "cs.SE"
+      ]
+    },
+    "2612.30399": {
+      "arxiv_id": "2612.30399",
+      "title": "Degree-Corrected Motif Closure for Graph Contrastive Recommendation",
+      "authors": [
+        "Muhammad Naeem",
+        "Jian Yu",
+        "Zardad Khan",
+        "Pola Wang",
+        "Zhizhong Liu",
+        "Guiling Wang"
+      ],
+      "published": "2026-12-18T09:42:55+00:00",
+      "first_seen": "2026-12-21T17:18:20.094633",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.30311": {
+      "arxiv_id": "2612.30311",
+      "title": "Multi-Relational Dependency Recovery via Dual-Level Graph Expansion for Federated Bundle Recommendation",
+      "authors": [
+        "Wenchuan Yang",
+        "Bo Yan",
+        "Suoyi Tan",
+        "Xin Lu"
+      ],
+      "published": "2026-12-18T08:46:34+00:00",
+      "first_seen": "2026-12-21T17:18:20.094638",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.30279": {
+      "arxiv_id": "2612.30279",
+      "title": "Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation",
+      "authors": [
+        "Kevin Yang",
+        "Kanpat Vesessook",
+        "Aaron Zhang"
+      ],
+      "published": "2026-12-18T08:17:18+00:00",
+      "first_seen": "2026-12-21T17:18:20.094642",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2612.30146": {
+      "arxiv_id": "2612.30146",
+      "title": "Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research",
+      "authors": [
+        "Yi Wu",
+        "Klemen Kloboves",
+        "Ruixiao Sun",
+        "Daokun Jiang",
+        "Mengyu Fu",
+        "Yujie Zhou",
+        "Libo Wang",
+        "Yincheng Mao",
+        "Zhenrui Yue",
+        "Bhaswati Das Gupta",
+        "Sagar Savla",
+        "Xiaojie Dai",
+        "Liang Liu",
+        "Hong Yan"
+      ],
+      "published": "2026-12-18T06:38:07+00:00",
+      "first_seen": "2026-12-21T17:18:20.094646",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.29876": {
+      "arxiv_id": "2612.29876",
+      "title": "Say What You Want, Skip What You Don't: Steering Generative Recommenders via Decoupled Reading and Descendant Look-Ahead",
+      "authors": [
+        "Kairan Zhang",
+        "Haoran Wang",
+        "Xiongfeng Shan",
+        "Hanchong Chen",
+        "Xing Tang",
+        "Xiuqiang He"
+      ],
+      "published": "2026-12-18T01:59:34+00:00",
+      "first_seen": "2026-12-21T17:18:20.094649",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.29601": {
+      "arxiv_id": "2612.29601",
+      "title": "Internalizing Dense Recommendation Knowledge for Generative Recommendation via Progressive Transfer",
+      "authors": [
+        "Yuxi Huang",
+        "Silin Zhou",
+        "Chenhao Wang",
+        "Rui Zhang",
+        "Shen Gao",
+        "Shuo Shang"
+      ],
+      "published": "2026-12-17T19:57:23+00:00",
+      "first_seen": "2026-12-21T17:18:20.094653",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.30995": {
+      "arxiv_id": "2612.30995",
+      "title": "Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models",
+      "authors": [
+        "Jorge Martínez Martín",
+        "Jordi Duch",
+        "Alejandro Mata Ali",
+        "Miguel Franco Hernando",
+        "Sergio Muñiz Subiñas",
+        "Javier Sedano",
+        "Kevin Monsálvez Pozo"
+      ],
+      "published": "2026-12-18T15:41:49+00:00",
+      "first_seen": "2026-12-21T17:18:23.073535",
+      "topic": "Collaborative Filtering",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
       ]
     }
   }
