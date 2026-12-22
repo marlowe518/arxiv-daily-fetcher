@@ -5,6 +5,10 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-21 | [Interpretable Client Contribution Evaluation in Federated Learning via Partial Information Decomposition](https://arxiv.org/abs/2612.34685) | In federated learning (FL), multiple clients collaboratively train a shared model without sharing their raw data. |
+| 2026-12-21 | [ADAPT: Change-Point-Aware Client Selection for Byzantine Federated Learning under Non-Stationary Adversaries](https://arxiv.org/abs/2612.34076) | Reputation-based client selection can delay detection of changes in clients that a federated learning server rarely queries. |
+| 2026-12-20 | [Federated Optimization over Asymmetric Links via Bandwidth-Aware Randomized Direction Assignment](https://arxiv.org/abs/2612.33048) | Synchronous federated learning (FL) over asymmetric links incurs both the cost of broadcasting high-dimensional models and the delay of collecting updates over heterogeneous uplinks. |
+| 2026-12-20 | [PBFL-OP: Personalized Behavioral Federated Learning for Outcome Prediction in ABA Therapy](https://arxiv.org/abs/2612.32957) | Applied behavior analysis (ABA) is an established treatment for neurodevelopmental conditions. |
 | 2026-12-18 | [IWCAE: Importance-Weighted Conditional Autoencoders for Domain-Adaptive Generative Modeling](https://arxiv.org/abs/2612.31306) | Generative models characterize full data distributions and support a broad range of downstream tasks, but their performance may deteriorate when the training and testing distributions differ. |
 | 2026-12-18 | [Federated learning backdoor attack detection with persistence diagram](https://arxiv.org/abs/2612.30767) | Federated learning (FL) is an emerging decentralized machine learning method that allows multiple clients to participate in a joint mission by merging the local models into a global model. |
 | 2026-12-18 | [Layer-wise Client Geometry for Personalized Federated Learning](https://arxiv.org/abs/2612.30702) | Personalized federated learning must decide how much each client should draw on its peers. |

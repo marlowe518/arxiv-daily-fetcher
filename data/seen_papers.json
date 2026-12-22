@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-21T17:18:25.826158",
+  "last_updated": "2026-12-22T15:20:37.924626",
   "papers": {
     "2603.05343": {
       "arxiv_id": "2603.05343",
@@ -96941,6 +96941,767 @@
       ],
       "published": "2026-12-18T15:41:49+00:00",
       "first_seen": "2026-12-21T17:18:23.073535",
+      "topic": "Collaborative Filtering",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    "2612.35501": {
+      "arxiv_id": "2612.35501",
+      "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+      "authors": [
+        "Homaira Huda Shomee",
+        "Dong Cao",
+        "Sourav Medya"
+      ],
+      "published": "2026-12-21T18:56:08+00:00",
+      "first_seen": "2026-12-22T15:20:14.216587",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.34742": {
+      "arxiv_id": "2612.34742",
+      "title": "RESynth: Reverse Engineering Netlists for Logic Synthesis Tool Identification",
+      "authors": [
+        "Kevin Xu",
+        "Maxwell Guo",
+        "Majd Almudhry",
+        "Justin Park",
+        "Samuel Pagliarini"
+      ],
+      "published": "2026-12-21T13:15:14+00:00",
+      "first_seen": "2026-12-22T15:20:14.216598",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ]
+    },
+    "2612.34730": {
+      "arxiv_id": "2612.34730",
+      "title": "Discretize First, Propagate Later: Revisiting Text-Free Multi-Domain Graph Foundation Models",
+      "authors": [
+        "Xiang Chen",
+        "Zhiwen Tang",
+        "Jiahui Wang",
+        "Hao Peng",
+        "Kun Yue"
+      ],
+      "published": "2026-12-21T13:07:44+00:00",
+      "first_seen": "2026-12-22T15:20:14.216604",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.34496": {
+      "arxiv_id": "2612.34496",
+      "title": "Physics Inspired Spatiotemporal Graph Forecasting of Monthly NO2 Across European Monitoring Stations",
+      "authors": [
+        "Mahima Kumavat",
+        "Khushwant Pilaniwala",
+        "Aditya Maheshwari"
+      ],
+      "published": "2026-12-21T10:43:05+00:00",
+      "first_seen": "2026-12-22T15:20:14.216609",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2612.33658": {
+      "arxiv_id": "2612.33658",
+      "title": "Deep Graph Coarsening: Learning to Contract Edges",
+      "authors": [
+        "Moritz Marsch",
+        "Andreas Bergmeister",
+        "Stefanie Jegelka"
+      ],
+      "published": "2026-12-20T21:00:48+00:00",
+      "first_seen": "2026-12-22T15:20:14.216614",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.33585": {
+      "arxiv_id": "2612.33585",
+      "title": "Learning to Decompose and Act: Landmark-Based Manager--Worker Policies for Generalized Planning at Scale",
+      "authors": [
+        "Michael Aichmüller",
+        "Hector Geffner"
+      ],
+      "published": "2026-12-20T19:26:19+00:00",
+      "first_seen": "2026-12-22T15:20:14.216618",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    "2612.32815": {
+      "arxiv_id": "2612.32815",
+      "title": "VIOLIN: Variational Perturbation Exploration with Latent Diffusion for Graph Out-of-Distribution Detection",
+      "authors": [
+        "Chenyu Wang",
+        "Xuanting Fan",
+        "Qi Zhang",
+        "Yifan Wang",
+        "Xiao Luo"
+      ],
+      "published": "2026-12-20T03:58:07+00:00",
+      "first_seen": "2026-12-22T15:20:14.216623",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.32703": {
+      "arxiv_id": "2612.32703",
+      "title": "FloorSDF: Floorplan Reconstruction Through Field Prediction and Geometry-Aware Vectorization",
+      "authors": [
+        "Sanjay Acharjee",
+        "Abir Khan Ratul",
+        "Diego Patiño",
+        "Md Nazmus Sakib"
+      ],
+      "published": "2026-12-20T01:18:41+00:00",
+      "first_seen": "2026-12-22T15:20:14.216632",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "2612.32670": {
+      "arxiv_id": "2612.32670",
+      "title": "Multi-Agent Reinforcement Learning for MLIR Compiler Optimization",
+      "authors": [
+        "Prakanth Thilakaraj",
+        "Gihan R. Mudalige"
+      ],
+      "published": "2026-12-19T23:50:50+00:00",
+      "first_seen": "2026-12-22T15:20:14.216637",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ]
+    },
+    "2612.32636": {
+      "arxiv_id": "2612.32636",
+      "title": "What Do Foundation Potentials Know About XANES and EXAFS?",
+      "authors": [
+        "Xiangyu Yin",
+        "Nina Andrejevic",
+        "Juanjuan Huang",
+        "Shelly Kelly",
+        "Mathew Cherukara"
+      ],
+      "published": "2026-12-19T22:46:33+00:00",
+      "first_seen": "2026-12-22T15:20:14.216642",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "cs.LG",
+        "physics.chem-ph"
+      ]
+    },
+    "2612.31906": {
+      "arxiv_id": "2612.31906",
+      "title": "GLIM: Towards Generalizable Learning Representation for MILP",
+      "authors": [
+        "Tianxing Yang",
+        "Bingzhang Yan",
+        "Hua Xu"
+      ],
+      "published": "2026-12-19T03:43:51+00:00",
+      "first_seen": "2026-12-22T15:20:14.216655",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2612.31805": {
+      "arxiv_id": "2612.31805",
+      "title": "FlowGMAE: Physics-Constrained Virtual Sensing for Anomaly Detection Beyond Sensor Coverage",
+      "authors": [
+        "Delaram Pirhayatifard"
+      ],
+      "published": "2026-12-19T00:56:16+00:00",
+      "first_seen": "2026-12-22T15:20:14.216659",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    "2612.31555": {
+      "arxiv_id": "2612.31555",
+      "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
+      "authors": [
+        "Ruiheng Yu",
+        "Martin Katzman",
+        "Alexandria Greifenberger",
+        "Elssa Toumeh",
+        "Sachinthya Lokuge",
+        "Tia Sternat",
+        "Xinyu Qin",
+        "Lu Wang"
+      ],
+      "published": "2026-12-18T19:37:10+00:00",
+      "first_seen": "2026-12-22T15:20:14.216663",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    "2612.33979": {
+      "arxiv_id": "2612.33979",
+      "title": "Which Aggregation? Algebra--Architecture Alignment for Graph Learning on Circuits",
+      "authors": [
+        "Hyunmog Kim"
+      ],
+      "published": "2026-12-18T02:52:23+00:00",
+      "first_seen": "2026-12-22T15:20:14.216751",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.35274": {
+      "arxiv_id": "2612.35274",
+      "title": "Federated Multi-Relational Data Synthesis with Differential Privacy",
+      "authors": [
+        "Gauri Pradhan",
+        "Antti Koskela",
+        "Tejas Kulkarni"
+      ],
+      "published": "2026-12-21T17:22:51+00:00",
+      "first_seen": "2026-12-22T15:20:23.158195",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.DB",
+        "cs.LG"
+      ]
+    },
+    "2612.34531": {
+      "arxiv_id": "2612.34531",
+      "title": "Best-of-Both-Worlds Bandits under Global Differential Privacy",
+      "authors": [
+        "Keqin Chen",
+        "Yulian Wu",
+        "Canzhe Zhao",
+        "Vincent Y. F. Tan"
+      ],
+      "published": "2026-12-21T11:06:56+00:00",
+      "first_seen": "2026-12-22T15:20:23.158205",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.LG",
+        "cs.IT"
+      ]
+    },
+    "2612.34091": {
+      "arxiv_id": "2612.34091",
+      "title": "Understanding Differential Privacy Guarantees in Split Vertical Federated Learning",
+      "authors": [
+        "Maxime Cacace-Soret",
+        "Takao Murakami",
+        "Isao Echizen"
+      ],
+      "published": "2026-12-21T06:03:21+00:00",
+      "first_seen": "2026-12-22T15:20:23.158211",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.CR",
+        "cs.LG"
+      ]
+    },
+    "2612.31386": {
+      "arxiv_id": "2612.31386",
+      "title": "Smooth Indistinguishable Distributions for Differentially Private Mechanisms",
+      "authors": [
+        "Akito Yamamoto",
+        "Tetsuo Shibuya"
+      ],
+      "published": "2026-12-20T11:47:16+00:00",
+      "first_seen": "2026-12-22T15:20:23.158215",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2612.32043": {
+      "arxiv_id": "2612.32043",
+      "title": "Privacy Has Memory: Cross-Step Numerical State Leakage in Mixed-Precision Differentially Private Training",
+      "authors": [
+        "Daniel Commey"
+      ],
+      "published": "2026-12-19T07:41:32+00:00",
+      "first_seen": "2026-12-22T15:20:23.158220",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.CR",
+        "cs.LG"
+      ]
+    },
+    "2612.31823": {
+      "arxiv_id": "2612.31823",
+      "title": "Statistical Inference for Differentially Private Decentralized Stochastic Gradient Descent with Random Walk Communication",
+      "authors": [
+        "Yuwen Chen",
+        "Chendi Wang",
+        "Xintao Xia"
+      ],
+      "published": "2026-12-19T01:26:48+00:00",
+      "first_seen": "2026-12-22T15:20:23.158224",
+      "topic": "Differential Privacy",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ]
+    },
+    "2612.31669": {
+      "arxiv_id": "2612.31669",
+      "title": "ReFine: Reuse Framework for Private Interactive Decision Support Exploration",
+      "authors": [
+        "Nada Lahjouji",
+        "Shufan Zhang",
+        "Xi He",
+        "Sharad Mehrotra"
+      ],
+      "published": "2026-12-18T21:25:04+00:00",
+      "first_seen": "2026-12-22T15:20:23.158229",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.DB",
+        "cs.CR"
+      ]
+    },
+    "2612.34685": {
+      "arxiv_id": "2612.34685",
+      "title": "Interpretable Client Contribution Evaluation in Federated Learning via Partial Information Decomposition",
+      "authors": [
+        "Bochen Zhao",
+        "Nils Hallerfelt",
+        "Giacomo Tarroni",
+        "Daniel Chicharro"
+      ],
+      "published": "2026-12-21T12:45:22+00:00",
+      "first_seen": "2026-12-22T15:20:28.993808",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.34076": {
+      "arxiv_id": "2612.34076",
+      "title": "ADAPT: Change-Point-Aware Client Selection for Byzantine Federated Learning under Non-Stationary Adversaries",
+      "authors": [
+        "Biniyam Deressa",
+        "M. Anwar Hasan"
+      ],
+      "published": "2026-12-21T05:44:17+00:00",
+      "first_seen": "2026-12-22T15:20:28.993818",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ]
+    },
+    "2612.33048": {
+      "arxiv_id": "2612.33048",
+      "title": "Federated Optimization over Asymmetric Links via Bandwidth-Aware Randomized Direction Assignment",
+      "authors": [
+        "Yifan Ji",
+        "Yuxuan Zhang",
+        "Xiaolu Wang",
+        "Puyu Cai",
+        "Jun Zhang"
+      ],
+      "published": "2026-12-20T09:11:57+00:00",
+      "first_seen": "2026-12-22T15:20:28.993823",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG",
+        "math.OC"
+      ]
+    },
+    "2612.32957": {
+      "arxiv_id": "2612.32957",
+      "title": "PBFL-OP: Personalized Behavioral Federated Learning for Outcome Prediction in ABA Therapy",
+      "authors": [
+        "Ali Ataeemh Allami",
+        "Mustafa N. Mnati",
+        "Nawar S. Alseelawi",
+        "Faisal Alsaedi",
+        "Shahab Abdulla"
+      ],
+      "published": "2026-12-20T07:18:50+00:00",
+      "first_seen": "2026-12-22T15:20:28.993828",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG",
+        "cs.CR"
+      ]
+    },
+    "2612.35385": {
+      "arxiv_id": "2612.35385",
+      "title": "Exploiting Complementary Item Information for Generative Recommendation",
+      "authors": [
+        "Zhongjin Zhang",
+        "Cong Fu",
+        "Jiazhi Xia"
+      ],
+      "published": "2026-12-21T18:12:31+00:00",
+      "first_seen": "2026-12-22T15:20:31.995556",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.35364": {
+      "arxiv_id": "2612.35364",
+      "title": "Sharing the Sidewalk by Design: Exploring Universal Design Principles for Last-Mile Delivery Robots with and for People of Diverse Abilities",
+      "authors": [
+        "Omar Khan",
+        "Rani Malhotra"
+      ],
+      "published": "2026-12-21T18:00:37+00:00",
+      "first_seen": "2026-12-22T15:20:31.995566",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.RO",
+        "cs.HC"
+      ]
+    },
+    "2612.35210": {
+      "arxiv_id": "2612.35210",
+      "title": "From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation",
+      "authors": [
+        "Kaifeng Guo",
+        "Yu Rong",
+        "Yukang Liang",
+        "Jingtong Gao",
+        "Wenlin Zhang",
+        "Xialong Liu",
+        "Peng Jiang",
+        "Qingpeng Cai",
+        "Xiangyu Zhao"
+      ],
+      "published": "2026-12-21T16:57:39+00:00",
+      "first_seen": "2026-12-22T15:20:31.995571",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.34647": {
+      "arxiv_id": "2612.34647",
+      "title": "Real-Time Adaptive Tour Recommendation with Agentic AI",
+      "authors": [
+        "Kwan Hui Lim",
+        "Aldy Gunawan",
+        "Carmen Kar Hang Lee"
+      ],
+      "published": "2026-12-21T12:22:22+00:00",
+      "first_seen": "2026-12-22T15:20:31.995576",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.AI",
+        "cs.HC",
+        "cs.IR"
+      ]
+    },
+    "2612.34598": {
+      "arxiv_id": "2612.34598",
+      "title": "The deepest stage of masked-autoencoder 3D U-Nets is dead or bypassed: implications for medical image foundation models",
+      "authors": [
+        "Ricky Walsh",
+        "Aditya Rastogi",
+        "Constantin Ulrich Harsy",
+        "Philipp Vollmuth"
+      ],
+      "published": "2026-12-21T11:49:41+00:00",
+      "first_seen": "2026-12-22T15:20:31.995580",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2612.34367": {
+      "arxiv_id": "2612.34367",
+      "title": "DG-HCA: Dual-Granularity Hierarchical Credit Assignment for Generative Recommendation",
+      "authors": [
+        "Yuqi Lu",
+        "Jiayuan Ma",
+        "Jiajun Sun",
+        "Chenrui Wang",
+        "Jianrui Shi",
+        "Jing Li"
+      ],
+      "published": "2026-12-21T09:24:04+00:00",
+      "first_seen": "2026-12-22T15:20:31.995585",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2612.34311": {
+      "arxiv_id": "2612.34311",
+      "title": "MemVista: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents",
+      "authors": [
+        "Ziyi Ni",
+        "Wangzi Yao",
+        "Zhiyu Pan",
+        "Zhiwei Fang",
+        "Changping Peng",
+        "Ching Law"
+      ],
+      "published": "2026-12-21T08:44:56+00:00",
+      "first_seen": "2026-12-22T15:20:31.995589",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ]
+    },
+    "2612.34300": {
+      "arxiv_id": "2612.34300",
+      "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders",
+      "authors": [
+        "Mingming Ha",
+        "Jianxi Feng",
+        "Linxun Chen",
+        "Lei Liang",
+        "Guanchen Wang",
+        "Zhaojie Liu",
+        "BaoLin Ye",
+        "Xiao Liang",
+        "Yanan Niu",
+        "Han Li",
+        "Wenwu Ou"
+      ],
+      "published": "2026-12-21T08:40:20+00:00",
+      "first_seen": "2026-12-22T15:20:31.995594",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.34193": {
+      "arxiv_id": "2612.34193",
+      "title": "DualSpec: Joint Spectral Inversion and Distillation for LLM-enhanced Sequential Recommendation",
+      "authors": [
+        "Zesheng Li",
+        "Yudian Wang",
+        "Chengchang Pan",
+        "Honggang Qi"
+      ],
+      "published": "2026-12-21T07:25:32+00:00",
+      "first_seen": "2026-12-22T15:20:31.995598",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.34130": {
+      "arxiv_id": "2612.34130",
+      "title": "Old Histories, New Catalogs: Diagnosing Target Reachability in Dormant Recommendation",
+      "authors": [
+        "Jiandong Ding"
+      ],
+      "published": "2026-12-21T06:37:08+00:00",
+      "first_seen": "2026-12-22T15:20:31.995603",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2612.33965": {
+      "arxiv_id": "2612.33965",
+      "title": "Beat It, Then Like It: What Online Ratings Tell Users Who Might Fail",
+      "authors": [
+        "Zihan Chen",
+        "Zhaoqi Cheng",
+        "Kaige Gao"
+      ],
+      "published": "2026-12-21T04:06:29+00:00",
+      "first_seen": "2026-12-22T15:20:31.995607",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.HC",
+        "cs.IR",
+        "cs.SI",
+        "econ.GN"
+      ]
+    },
+    "2612.33820": {
+      "arxiv_id": "2612.33820",
+      "title": "Beyond the Click Path: Cross-Entry Order Supervision for Conversion Rate Prediction",
+      "authors": [
+        "Shuli Wang",
+        "Yinhua Zhu",
+        "Haitao Wang",
+        "Xingxing Wang"
+      ],
+      "published": "2026-12-21T01:38:10+00:00",
+      "first_seen": "2026-12-22T15:20:31.995611",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.32973": {
+      "arxiv_id": "2612.32973",
+      "title": "Stress testing clinical time-series prediction models under missing data: retained discrimination does not ensure reliable risk probabilities",
+      "authors": [
+        "Md Saiful Arefin",
+        "S M Asiful Islam Saky",
+        "Mohammad Saiful Islam"
+      ],
+      "published": "2026-12-20T07:39:50+00:00",
+      "first_seen": "2026-12-22T15:20:31.995616",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.32797": {
+      "arxiv_id": "2612.32797",
+      "title": "How Many Training Runs Are Enough? Certifying Group-Disparity Decisions in Stochastic Recommenders",
+      "authors": [
+        "Xianghui Meng",
+        "Jionghao Lin"
+      ],
+      "published": "2026-12-20T03:29:08+00:00",
+      "first_seen": "2026-12-22T15:20:31.995620",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.32720": {
+      "arxiv_id": "2612.32720",
+      "title": "Vibe Lawyering: Investigating and Reimagining How Legal Laypersons Use AI Systems for Access to Justice",
+      "authors": [
+        "Ziheng Huang",
+        "Hari Sundaram",
+        "Tal August"
+      ],
+      "published": "2026-12-20T01:46:05+00:00",
+      "first_seen": "2026-12-22T15:20:31.995624",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ]
+    },
+    "2612.32087": {
+      "arxiv_id": "2612.32087",
+      "title": "MedBiasBench: Medical Question Benchmark for LLM Bias Estimation",
+      "authors": [
+        "Maria-Ruxandra Gontescu",
+        "Alexandra-Valentina Anghel",
+        "Florinel-Alin Croitoru",
+        "Gabriel Preda",
+        "Andreea Iuliana Ionescu",
+        "Radu Tudor Ionescu",
+        "Mubarak Shah"
+      ],
+      "published": "2026-12-19T11:35:56+00:00",
+      "first_seen": "2026-12-22T15:20:31.995628",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.32073": {
+      "arxiv_id": "2612.32073",
+      "title": "Safe Policy Selection: When to Stop and What It Costs",
+      "authors": [
+        "Xinyu Qiao",
+        "Yichen Lin",
+        "Xue Wang",
+        "Tao Yao"
+      ],
+      "published": "2026-12-19T10:18:20+00:00",
+      "first_seen": "2026-12-22T15:20:31.995632",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.32006": {
+      "arxiv_id": "2612.32006",
+      "title": "Beyond Agreement: Measuring Where AI Advice Moves Risky Decisions",
+      "authors": [
+        "Shikha Shrestha",
+        "Yiran Liu",
+        "Yevgeniy Vorobeychik"
+      ],
+      "published": "2026-12-19T06:28:50+00:00",
+      "first_seen": "2026-12-22T15:20:31.995636",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.HC"
+      ]
+    },
+    "2612.31943": {
+      "arxiv_id": "2612.31943",
+      "title": "Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives",
+      "authors": [
+        "Gezheng Wen",
+        "Michael Cancino",
+        "Raviteja Anantha",
+        "Melissa Cha",
+        "Layne C. Price"
+      ],
+      "published": "2026-12-19T04:43:20+00:00",
+      "first_seen": "2026-12-22T15:20:31.995640",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.31887": {
+      "arxiv_id": "2612.31887",
+      "title": "Measuring the Edit, Not the Document: Instruction Leakage in the Evaluation of AI Text Editing",
+      "authors": [
+        "Md Olid Hasan Bhuiyan",
+        "Md Mahedi Hasan Rigan",
+        "Towhidul Islam",
+        "G M Shahariar"
+      ],
+      "published": "2026-12-19T03:27:22+00:00",
+      "first_seen": "2026-12-22T15:20:31.995657",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2612.32761": {
+      "arxiv_id": "2612.32761",
+      "title": "Beyond Similarity: Predictive Evidence Borrowing for Topic Modeling of Short Transport Feedback Posts",
+      "authors": [
+        "Fatima Ashraf",
+        "Muhammad Ayub Sabir",
+        "Jiaxin Deng",
+        "Junbiao Pang"
+      ],
+      "published": "2026-12-20T02:44:44+00:00",
+      "first_seen": "2026-12-22T15:20:34.941985",
       "topic": "Collaborative Filtering",
       "categories": [
         "cs.LG",
