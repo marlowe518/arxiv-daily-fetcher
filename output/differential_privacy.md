@@ -5,6 +5,7 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-22 | [Certified Private Task Adaptation for Trustworthy AI: A Model-Agnostic Framework](https://arxiv.org/abs/2612.36569) | A practical question in trustworthy AI is whether further training can reduce an existing predictor's expected squared prediction error (risk) by a specified amount. |
 | 2026-12-21 | [Federated Multi-Relational Data Synthesis with Differential Privacy](https://arxiv.org/abs/2612.35274) | Traditional differentially private data synthesis algorithms predominantly assume centralized access to the protected data. |
 | 2026-12-21 | [Best-of-Both-Worlds Bandits under Global Differential Privacy](https://arxiv.org/abs/2612.34531) | Best-of-both-worlds bandit algorithms exploit stochastic losses while retaining worst-case guarantees against adversarial losses, without knowing the environment in advance. |
 | 2026-12-21 | [Understanding Differential Privacy Guarantees in Split Vertical Federated Learning](https://arxiv.org/abs/2612.34091) | Vertical federated learning (VFL) enables parties holding different features about the same users to train a joint model by exchanging intermediate results rather than their raw data. |

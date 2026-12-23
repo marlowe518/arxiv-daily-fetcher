@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-22T15:20:37.924626",
+  "last_updated": "2026-12-23T15:16:30.279494",
   "papers": {
     "2603.05343": {
       "arxiv_id": "2603.05343",
@@ -97706,6 +97706,380 @@
       "categories": [
         "cs.LG",
         "cs.CL"
+      ]
+    },
+    "2612.37496": {
+      "arxiv_id": "2612.37496",
+      "title": "Scaling Graph Neural Bandits to Million-Molecule Virtual Screening",
+      "authors": [
+        "Zakaria Shams Siam",
+        "Yongchan Hong",
+        "Vsevolod Katritch",
+        "Yan Liu",
+        "Jian Kang",
+        "Chong Liu"
+      ],
+      "published": "2026-12-22T17:10:42+00:00",
+      "first_seen": "2026-12-23T15:16:06.515218",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.37449": {
+      "arxiv_id": "2612.37449",
+      "title": "Duality-Based Neural Warm Starts for TV-Minimization",
+      "authors": [
+        "Alex Kaltenbach",
+        "Tatjana Schreiber"
+      ],
+      "published": "2026-12-22T16:45:13+00:00",
+      "first_seen": "2026-12-23T15:16:06.515230",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.36737": {
+      "arxiv_id": "2612.36737",
+      "title": "Learning Hamiltonian dynamics on graphs with unobserved nodes",
+      "authors": [
+        "Sunniva Meltzer",
+        "Sølve Eidnes",
+        "Alexander Johannes Stasik"
+      ],
+      "published": "2026-12-22T10:35:16+00:00",
+      "first_seen": "2026-12-23T15:16:06.515236",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.36620": {
+      "arxiv_id": "2612.36620",
+      "title": "ROOT: Trajectory-Guided RTL Optimization via Imitation Learning from Synthesis-Selected Rewriting",
+      "authors": [
+        "Kexin Chen",
+        "Yi Liu",
+        "Dongsheng Zuo",
+        "Xuhang Wang",
+        "Qiang Xu",
+        "Gang Chen"
+      ],
+      "published": "2026-12-22T09:24:11+00:00",
+      "first_seen": "2026-12-23T15:16:06.515241",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.AR",
+        "cs.LG"
+      ]
+    },
+    "2612.36302": {
+      "arxiv_id": "2612.36302",
+      "title": "Graph Neural Networks for Capturing System Structure in Surrogate Simulation Models",
+      "authors": [
+        "Wang Cen",
+        "Peter J. Haas"
+      ],
+      "published": "2026-12-22T05:16:15+00:00",
+      "first_seen": "2026-12-23T15:16:06.515246",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.35952": {
+      "arxiv_id": "2612.35952",
+      "title": "Geometric Deep Learning for Molecular Modelling and Design",
+      "authors": [
+        "Chaitanya K. Joshi"
+      ],
+      "published": "2026-12-21T22:32:58+00:00",
+      "first_seen": "2026-12-23T15:16:06.515251",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2612.35924": {
+      "arxiv_id": "2612.35924",
+      "title": "Asterism: 3D Parallel Sparse Attention for Large-Scale Graph Transformers",
+      "authors": [
+        "Cunyang Wei",
+        "Abhinav Bhatele"
+      ],
+      "published": "2026-12-21T22:04:14+00:00",
+      "first_seen": "2026-12-23T15:16:06.515256",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ]
+    },
+    "2612.35909": {
+      "arxiv_id": "2612.35909",
+      "title": "On the Robustness of Geometric Graph Neural Networks to Manifold Perturbations",
+      "authors": [
+        "Caio F. Deberaldini Netto",
+        "Joshua Brown",
+        "Luana Ruiz"
+      ],
+      "published": "2026-12-21T21:56:08+00:00",
+      "first_seen": "2026-12-23T15:16:06.515265",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "eess.SP"
+      ]
+    },
+    "2612.35823": {
+      "arxiv_id": "2612.35823",
+      "title": "BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models",
+      "authors": [
+        "Mujie Liu",
+        "Falih Gozi Febrinanto",
+        "Xinyang Zhao",
+        "Tao Tang",
+        "Shuo Yu",
+        "Veeky Baths",
+        "Xin Zheng",
+        "Xiuzhen Zhang",
+        "Feng Xia"
+      ],
+      "published": "2026-12-21T20:37:13+00:00",
+      "first_seen": "2026-12-23T15:16:06.515270",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    "2612.35751": {
+      "arxiv_id": "2612.35751",
+      "title": "Graph-Informed MLPs: Exploring the Utility-Verifiability Trade-off in Graph Learning",
+      "authors": [
+        "Qinwen Ge",
+        "Ping He",
+        "Anne Tumlin",
+        "Soheil Kolouri",
+        "Taylor Johnson",
+        "Tyler Derr"
+      ],
+      "published": "2026-12-21T19:55:18+00:00",
+      "first_seen": "2026-12-23T15:16:06.515275",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.LO"
+      ]
+    },
+    "2612.35705": {
+      "arxiv_id": "2612.35705",
+      "title": "Learning to Warm-Start the Network Pricing Problem",
+      "authors": [
+        "Nazim Abdeerhmane Aouni"
+      ],
+      "published": "2026-12-21T19:24:44+00:00",
+      "first_seen": "2026-12-23T15:16:06.515280",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "math.OC"
+      ]
+    },
+    "2612.36617": {
+      "arxiv_id": "2612.36617",
+      "title": "TopTree: Generating 3D Tree Models from Aerial Images",
+      "authors": [
+        "Sarker Miraz Mahfuz",
+        "Niklas C. Koser",
+        "Xiaochen Zhou",
+        "Yulong Dai",
+        "Dominik L. Michels",
+        "Wojtek Pałubicki",
+        "Bedrich Benes",
+        "Sören Pirk"
+      ],
+      "published": "2026-12-22T09:21:38+00:00",
+      "first_seen": "2026-12-23T15:16:09.296423",
+      "topic": "Graph Generation",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2612.36569": {
+      "arxiv_id": "2612.36569",
+      "title": "Certified Private Task Adaptation for Trustworthy AI: A Model-Agnostic Framework",
+      "authors": [
+        "Mohit Kumar",
+        "Somayeh Kargaran"
+      ],
+      "published": "2026-12-22T08:51:35+00:00",
+      "first_seen": "2026-12-23T15:16:15.268735",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2612.37660": {
+      "arxiv_id": "2612.37660",
+      "title": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection",
+      "authors": [
+        "Ahmed Mujtaba",
+        "Gleb Radchenko",
+        "March Masana",
+        "Radu Prodan"
+      ],
+      "published": "2026-12-22T18:26:51+00:00",
+      "first_seen": "2026-12-23T15:16:21.409430",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.DC"
+      ]
+    },
+    "2612.37342": {
+      "arxiv_id": "2612.37342",
+      "title": "Foundation Models and Natural Benchmarks for Image Vertical Federated Learning: When Is One Upload Enough?",
+      "authors": [
+        "Xavier Desprez",
+        "Oudom Kem"
+      ],
+      "published": "2026-12-22T15:51:58+00:00",
+      "first_seen": "2026-12-23T15:16:21.409439",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ]
+    },
+    "2612.37269": {
+      "arxiv_id": "2612.37269",
+      "title": "A Stackelberg Incentive Mechanism for Sustaining Participation in Federated Learning Across Heterogeneous Edge Nodes in Smart Cities",
+      "authors": [
+        "Mohammed El Hanjri",
+        "Abdellatif Kobbane",
+        "Hamidou Tembine"
+      ],
+      "published": "2026-12-22T15:18:24+00:00",
+      "first_seen": "2026-12-23T15:16:21.409444",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.GT",
+        "cs.DC"
+      ]
+    },
+    "2612.36372": {
+      "arxiv_id": "2612.36372",
+      "title": "How Cut Layers and Protocols Shape the Generalization of Split Learning",
+      "authors": [
+        "Yifei Liang",
+        "Yan Sun",
+        "Peng Wang",
+        "Xintong Wang",
+        "Liang Ding",
+        "Xiaochun Cao",
+        "Li Shen"
+      ],
+      "published": "2026-12-22T06:22:01+00:00",
+      "first_seen": "2026-12-23T15:16:21.409449",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.37739": {
+      "arxiv_id": "2612.37739",
+      "title": "Personalized Flow Matching with Dual Preference Dynamics for Sequential Recommendation",
+      "authors": [
+        "Chengkai Liu",
+        "Jianling Wang",
+        "Kai Yin",
+        "Lingfeng Shi",
+        "James Caverlee"
+      ],
+      "published": "2026-12-22T18:58:13+00:00",
+      "first_seen": "2026-12-23T15:16:24.265461",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.36801": {
+      "arxiv_id": "2612.36801",
+      "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+      "authors": [
+        "Francesca Stefano",
+        "Francesco Zanichelli",
+        "Dietmar Jannach"
+      ],
+      "published": "2026-12-22T11:14:10+00:00",
+      "first_seen": "2026-12-23T15:16:24.265473",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.36359": {
+      "arxiv_id": "2612.36359",
+      "title": "Measure First: The Noise Floor of an Autonomous Research Loop Dominates Its Accept Rule",
+      "authors": [
+        "Brian Jalaian",
+        "Venkat R. Dasari"
+      ],
+      "published": "2026-12-22T06:11:51+00:00",
+      "first_seen": "2026-12-23T15:16:24.265481",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG",
+        "stat.ME",
+        "stat.ML"
+      ]
+    },
+    "2612.36097": {
+      "arxiv_id": "2612.36097",
+      "title": "CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders",
+      "authors": [
+        "Tao Jin",
+        "Guohao Wang",
+        "Zhengwei Gu",
+        "Zeyu Wang",
+        "Songtao Peng",
+        "Shanqing Yu",
+        "Qi Xuan",
+        "Xin Zheng"
+      ],
+      "published": "2026-12-22T05:10:01+00:00",
+      "first_seen": "2026-12-23T15:16:24.265487",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.CR",
+        "cs.LG"
+      ]
+    },
+    "2612.36146": {
+      "arxiv_id": "2612.36146",
+      "title": "Scale-aware Identifiers for Generative Recommendation",
+      "authors": [
+        "Peiyao Xiao",
+        "Juan Zha",
+        "Zheng Li",
+        "Huiyuan Chen",
+        "Chaosheng Dong",
+        "Xiaoyu Lu",
+        "Kaiyi Ji",
+        "Haiyang Zhang"
+      ],
+      "published": "2026-12-22T02:32:47+00:00",
+      "first_seen": "2026-12-23T15:16:24.265493",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.LG"
       ]
     }
   }
