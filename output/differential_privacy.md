@@ -5,6 +5,7 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-23 | [Computationally Efficient Optimal Mechanism Design for Locally Private Parametric Estimation](https://arxiv.org/abs/2612.38779) | For scalar parametric estimation under sequentially interactive local differential privacy (LDP), attaining optimal asymptotic precision requires designing privacy mechanisms that maximize private... |
 | 2026-12-22 | [Certified Private Task Adaptation for Trustworthy AI: A Model-Agnostic Framework](https://arxiv.org/abs/2612.36569) | A practical question in trustworthy AI is whether further training can reduce an existing predictor's expected squared prediction error (risk) by a specified amount. |
 | 2026-12-21 | [Federated Multi-Relational Data Synthesis with Differential Privacy](https://arxiv.org/abs/2612.35274) | Traditional differentially private data synthesis algorithms predominantly assume centralized access to the protected data. |
 | 2026-12-21 | [Best-of-Both-Worlds Bandits under Global Differential Privacy](https://arxiv.org/abs/2612.34531) | Best-of-both-worlds bandit algorithms exploit stochastic losses while retaining worst-case guarantees against adversarial losses, without knowing the environment in advance. |

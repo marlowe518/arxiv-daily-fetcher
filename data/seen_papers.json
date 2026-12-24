@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-23T15:16:30.279494",
+  "last_updated": "2026-12-24T15:09:35.258463",
   "papers": {
     "2603.05343": {
       "arxiv_id": "2603.05343",
@@ -98080,6 +98080,273 @@
         "cs.IR",
         "cs.AI",
         "cs.LG"
+      ]
+    },
+    "2612.38979": {
+      "arxiv_id": "2612.38979",
+      "title": "From Linear Sequences to Conceptual Graphs: Structural Topology of Chain-of-Thought Reasoning in Large Reasoning Models",
+      "authors": [
+        "Tushar Abhishek",
+        "Anant Khandelwal",
+        "Manish Gupta"
+      ],
+      "published": "2026-12-23T12:23:35+00:00",
+      "first_seen": "2026-12-24T15:09:12.550391",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.37893": {
+      "arxiv_id": "2612.37893",
+      "title": "Reparameterizing Hybrid Markov Logic Networks to handle Covariate-Shift in Representations",
+      "authors": [
+        "Anup Shakya",
+        "Abisha Thapa Magar",
+        "Somdeb Sarkhel",
+        "Deepak Venugopal"
+      ],
+      "published": "2026-12-22T20:27:32+00:00",
+      "first_seen": "2026-12-24T15:09:12.550403",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2612.38779": {
+      "arxiv_id": "2612.38779",
+      "title": "Computationally Efficient Optimal Mechanism Design for Locally Private Parametric Estimation",
+      "authors": [
+        "Sun-Moon Yoon",
+        "Ji-Ho Jung",
+        "Si-Hyeon Lee"
+      ],
+      "published": "2026-12-23T10:22:19+00:00",
+      "first_seen": "2026-12-24T15:09:20.327085",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.IT",
+        "cs.CR"
+      ]
+    },
+    "2612.38512": {
+      "arxiv_id": "2612.38512",
+      "title": "FedSALTO: Two-Sided Filtering for Label-Skewed Federated Learning Under Byzantine Attacks",
+      "authors": [
+        "Kamran Ullah Afaq"
+      ],
+      "published": "2026-12-23T07:51:09+00:00",
+      "first_seen": "2026-12-24T15:09:26.242743",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ]
+    },
+    "2612.38202": {
+      "arxiv_id": "2612.38202",
+      "title": "Game-Theoretic Federated Aggregation for 6G Edge Intelligence Under Byzantine Attacks",
+      "authors": [
+        "Farhan Hamid",
+        "Nicolò Michelusi"
+      ],
+      "published": "2026-12-23T02:47:33+00:00",
+      "first_seen": "2026-12-24T15:09:26.242755",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG",
+        "cs.CR",
+        "cs.GT"
+      ]
+    },
+    "2612.38183": {
+      "arxiv_id": "2612.38183",
+      "title": "Robust Federated Newton Methods via Convex Hull Search",
+      "authors": [
+        "Yikai Xu",
+        "Zhao Chen",
+        "Christina Dan Wang"
+      ],
+      "published": "2026-12-23T02:29:56+00:00",
+      "first_seen": "2026-12-24T15:09:26.242762",
+      "topic": "Federated Learning",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ]
+    },
+    "2612.37848": {
+      "arxiv_id": "2612.37848",
+      "title": "FedSim: Topology-Aware Simulation of Geo-Distributed Federated Learning",
+      "authors": [
+        "Deniz Altunkapan",
+        "Maximilian Peresunchak",
+        "Viorel Tsigos",
+        "Nico Reng",
+        "Silas Aidam"
+      ],
+      "published": "2026-12-22T19:35:16+00:00",
+      "first_seen": "2026-12-24T15:09:26.242769",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.DC",
+        "cs.LG"
+      ]
+    },
+    "2612.38117": {
+      "arxiv_id": "2612.38117",
+      "title": "SMT-Guided Low-Rank Defense Against Data Poisoning in Vertical Federated Learning",
+      "authors": [
+        "Qingchong Zhu",
+        "Mingyang Xue",
+        "Sirui Li",
+        "Ruibin Bai",
+        "Yanwen Mao"
+      ],
+      "published": "2026-12-22T14:12:40+00:00",
+      "first_seen": "2026-12-24T15:09:26.242777",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.CR",
+        "cs.LG"
+      ]
+    },
+    "2612.39698": {
+      "arxiv_id": "2612.39698",
+      "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
+      "authors": [
+        "Ramayanam Naga Achyuth",
+        "Hitaeshi Sehgal",
+        "Tirtharaj Dash",
+        "Nilanjana Maji"
+      ],
+      "published": "2026-12-23T18:34:03+00:00",
+      "first_seen": "2026-12-24T15:09:29.402702",
+      "topic": "Recommender Systems",
+      "categories": [
+        "q-bio.QM",
+        "cs.LG"
+      ]
+    },
+    "2612.39594": {
+      "arxiv_id": "2612.39594",
+      "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+      "authors": [
+        "Kazuki Fujii",
+        "Hayate Iso",
+        "Yueying Li",
+        "Pavani Majety",
+        "Pantea Zardoshti",
+        "Zichao Yue",
+        "Shreya Gupta",
+        "Rahul Raman",
+        "Akash Mehra",
+        "Parth Mannan",
+        "Terry Kong",
+        "Jon Barker",
+        "Vitaly Kurin",
+        "Jorge Albericio Latorre",
+        "Preyesh Dalmia",
+        "Jonathan Raiman",
+        "Saurabh Mishra",
+        "Ashwath Aithal",
+        "Mohammad Shoeybi",
+        "Bita Darvish Rouhani"
+      ],
+      "published": "2026-12-23T17:41:03+00:00",
+      "first_seen": "2026-12-24T15:09:29.402712",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ]
+    },
+    "2612.39555": {
+      "arxiv_id": "2612.39555",
+      "title": "Defending Digital Democracy: Mitigating Redundancy Attacks in Voting Advice Applications",
+      "authors": [
+        "Damien Berriaud",
+        "Liv Weiss",
+        "Frederic Berdoz",
+        "Roger Wattenhofer"
+      ],
+      "published": "2026-12-23T17:22:33+00:00",
+      "first_seen": "2026-12-24T15:09:29.402718",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.CY",
+        "cs.IR",
+        "cs.SI"
+      ]
+    },
+    "2612.38706": {
+      "arxiv_id": "2612.38706",
+      "title": "Coupled, Not Combined: Submodular Coupling of Helpfulness and Safety for Training-Free Alignment",
+      "authors": [
+        "Tuan Nguyen",
+        "The-Anh Ta",
+        "Long Tran-Thanh"
+      ],
+      "published": "2026-12-23T09:34:30+00:00",
+      "first_seen": "2026-12-24T15:09:29.402724",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.38662": {
+      "arxiv_id": "2612.38662",
+      "title": "Query-Free Adversarial Face Generation via Reference-Conditioned Composition",
+      "authors": [
+        "Chanwoo Hwang",
+        "Seunghun Paik",
+        "Changjin Kim",
+        "Jae Hong Seo"
+      ],
+      "published": "2026-12-23T09:14:39+00:00",
+      "first_seen": "2026-12-24T15:09:29.402729",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.CR",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2612.38501": {
+      "arxiv_id": "2612.38501",
+      "title": "Adaptive Calibration for Reliable Recommendations",
+      "authors": [
+        "Nitin Bisht",
+        "Huan Huo",
+        "Xiuwen Gong",
+        "Guandong Xu"
+      ],
+      "published": "2026-12-23T07:41:50+00:00",
+      "first_seen": "2026-12-24T15:09:29.402734",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ]
+    },
+    "2612.38365": {
+      "arxiv_id": "2612.38365",
+      "title": "Do Recommender Systems Serve Users with Accessibility Needs? Introducing the AccessRec Benchmark",
+      "authors": [
+        "Van Quoc Chuong Nguyen",
+        "Tong Chen",
+        "Hung Vinh Tran",
+        "Shazia Sadiq",
+        "Jie Wang"
+      ],
+      "published": "2026-12-23T05:25:30+00:00",
+      "first_seen": "2026-12-24T15:09:29.402740",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
       ]
     }
   }
