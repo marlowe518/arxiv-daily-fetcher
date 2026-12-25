@@ -5,6 +5,7 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-23 | [Differential Privacy for Antennas (DPA): A Physical Layer Privacy Metric for Secure Communication](https://arxiv.org/abs/2612.39922) | Physical layer security (PLS) exploits the characteristics of wireless propagation and antennas to provide security at the waveform level. |
 | 2026-12-23 | [Computationally Efficient Optimal Mechanism Design for Locally Private Parametric Estimation](https://arxiv.org/abs/2612.38779) | For scalar parametric estimation under sequentially interactive local differential privacy (LDP), attaining optimal asymptotic precision requires designing privacy mechanisms that maximize private... |
 | 2026-12-22 | [Certified Private Task Adaptation for Trustworthy AI: A Model-Agnostic Framework](https://arxiv.org/abs/2612.36569) | A practical question in trustworthy AI is whether further training can reduce an existing predictor's expected squared prediction error (risk) by a specified amount. |
 | 2026-12-21 | [Federated Multi-Relational Data Synthesis with Differential Privacy](https://arxiv.org/abs/2612.35274) | Traditional differentially private data synthesis algorithms predominantly assume centralized access to the protected data. |

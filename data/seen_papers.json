@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-24T15:09:35.258463",
+  "last_updated": "2026-12-25T15:17:02.436587",
   "papers": {
     "2603.05343": {
       "arxiv_id": "2603.05343",
@@ -98347,6 +98347,272 @@
       "topic": "Recommender Systems",
       "categories": [
         "cs.IR"
+      ]
+    },
+    "2612.41038": {
+      "arxiv_id": "2612.41038",
+      "title": "Explaining Large Entities in Entity Matching",
+      "authors": [
+        "Muhammed Abdul Majeed Ameen",
+        "Balaji Ganesan",
+        "Abhishek Seth",
+        "Devbrat Sharma",
+        "Avirup Saha",
+        "Somashekar Naganna"
+      ],
+      "published": "2026-12-24T14:17:34+00:00",
+      "first_seen": "2026-12-25T15:16:38.464948",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    "2612.41026": {
+      "arxiv_id": "2612.41026",
+      "title": "Information-based Invariance, Equivariance, and Expressivity for Graph Neural Networks",
+      "authors": [
+        "Jasmin Mousavi",
+        "Bishwash KC",
+        "Kellen Sullivan",
+        "Waiyanzaw Tin",
+        "Sang Tien Nguyen",
+        "Arash Termehchy",
+        "Amir Nayyeri",
+        "Weng-Keen Wong"
+      ],
+      "published": "2026-12-24T14:11:33+00:00",
+      "first_seen": "2026-12-25T15:16:38.464955",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.DB"
+      ]
+    },
+    "2612.40773": {
+      "arxiv_id": "2612.40773",
+      "title": "PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence",
+      "authors": [
+        "Meh Jabeen",
+        "Kinza Sardar",
+        "Daniyal Sabir",
+        "Usama Bin Khalid",
+        "Ali Umair",
+        "Ahmad Din",
+        "Tianjun Ma"
+      ],
+      "published": "2026-12-24T11:05:05+00:00",
+      "first_seen": "2026-12-25T15:16:38.464960",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.40400": {
+      "arxiv_id": "2612.40400",
+      "title": "A Scalable Deep Graph Generative Framework for Digital Twin Networks",
+      "authors": [
+        "Resul Tugay",
+        "Elif Ak"
+      ],
+      "published": "2026-12-24T06:19:52+00:00",
+      "first_seen": "2026-12-25T15:16:38.464964",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.NI",
+        "cs.LG",
+        "cs.SI"
+      ]
+    },
+    "2612.39922": {
+      "arxiv_id": "2612.39922",
+      "title": "Differential Privacy for Antennas (DPA): A Physical Layer Privacy Metric for Secure Communication",
+      "authors": [
+        "Omar Ansari",
+        "Muhammad Naveed Aman"
+      ],
+      "published": "2026-12-23T20:13:12+00:00",
+      "first_seen": "2026-12-25T15:16:47.480879",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2612.41333": {
+      "arxiv_id": "2612.41333",
+      "title": "Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music",
+      "authors": [
+        "Sarah S. Jo",
+        "Yuxuan Liu",
+        "Youngjun Cho"
+      ],
+      "published": "2026-12-24T17:56:57+00:00",
+      "first_seen": "2026-12-25T15:16:56.344592",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.HC",
+        "q-bio.NC"
+      ]
+    },
+    "2612.41198": {
+      "arxiv_id": "2612.41198",
+      "title": "Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constraints",
+      "authors": [
+        "Udvas Das",
+        "Achraf Azize",
+        "Debabrota Basu"
+      ],
+      "published": "2026-12-24T16:16:29+00:00",
+      "first_seen": "2026-12-25T15:16:56.344599",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "stat.ME",
+        "stat.ML"
+      ]
+    },
+    "2612.41137": {
+      "arxiv_id": "2612.41137",
+      "title": "Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation",
+      "authors": [
+        "Fengshi Zhang",
+        "Cong Xu",
+        "Xiyan Ding",
+        "Wei Zhang"
+      ],
+      "published": "2026-12-24T15:37:35+00:00",
+      "first_seen": "2026-12-25T15:16:56.344606",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ]
+    },
+    "2612.40880": {
+      "arxiv_id": "2612.40880",
+      "title": "SARAF: Review-guided Sequence Augmentation with Reasoning and AI Feedback",
+      "authors": [
+        "Zixuan Li",
+        "Yunshan Ma",
+        "Lizi Liao",
+        "Tat-Seng Chua"
+      ],
+      "published": "2026-12-24T12:18:26+00:00",
+      "first_seen": "2026-12-25T15:16:56.344610",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.40848": {
+      "arxiv_id": "2612.40848",
+      "title": "Understanding User Reliance on AI with Smart Glasses in Procedural Tasks",
+      "authors": [
+        "Xianhao Carton Liu",
+        "Bingkun Xie",
+        "Ruiheng Wang",
+        "Zhiyuan Wang",
+        "Chen Zhu-Tian"
+      ],
+      "published": "2026-12-24T11:53:29+00:00",
+      "first_seen": "2026-12-25T15:16:56.344614",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.HC"
+      ]
+    },
+    "2612.40768": {
+      "arxiv_id": "2612.40768",
+      "title": "A Tropical Linear Approximation Framework and the Tropical Inversion Problem",
+      "authors": [
+        "Ioannis Kordonis",
+        "Petros Maragos"
+      ],
+      "published": "2026-12-24T11:02:11+00:00",
+      "first_seen": "2026-12-25T15:16:56.344617",
+      "topic": "Recommender Systems",
+      "categories": [
+        "math.OC",
+        "cs.LG",
+        "math.AG"
+      ]
+    },
+    "2612.40566": {
+      "arxiv_id": "2612.40566",
+      "title": "Generalizable Generative Recommendation with Relationship-Aware Code Indices",
+      "authors": [
+        "Jujia Zhao",
+        "Xinyu Lin",
+        "Suzan Verberne",
+        "Zhaochun Ren"
+      ],
+      "published": "2026-12-24T08:22:32+00:00",
+      "first_seen": "2026-12-25T15:16:56.344621",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.40148": {
+      "arxiv_id": "2612.40148",
+      "title": "Adaptive Macro Learning",
+      "authors": [
+        "Richa Rastogi",
+        "Thorsten Joachims"
+      ],
+      "published": "2026-12-24T01:27:25+00:00",
+      "first_seen": "2026-12-25T15:16:56.344624",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.40066": {
+      "arxiv_id": "2612.40066",
+      "title": "Surrogate-Guided Measured Search for Cost-Efficient LLM Serving Configurations",
+      "authors": [
+        "Vishwanath Kumaraswamy",
+        "Rohit Saboo",
+        "Fatemeh Mansoori",
+        "Bharat Bojja",
+        "Deepak Gowda",
+        "Aditya Aggarwal",
+        "Nabeel Ahmad Khan",
+        "Prashant Chauhan",
+        "Andrei Zinovjev",
+        "Dan Liu",
+        "Shixian Cui",
+        "Abhishek Tiwary",
+        "Andrey Skripka",
+        "Abhinav Shankaranarayanan Venkataraman",
+        "Shreesha Prabhu Karkala",
+        "Laxman Muttineni",
+        "Udbhav Govil",
+        "Connor Hovanessian",
+        "Gabriele L. Norsworthy",
+        "Surya Vengadesan",
+        "Athanasios Nikolakopoulos",
+        "Vidit Bansal",
+        "Abhijit Shanbhag",
+        "Shruti Dubey",
+        "Haohang Huang",
+        "Emilio Maldonado",
+        "Venessa Tauro",
+        "Wisam Hussain",
+        "Tao Zhang",
+        "Erdinc Basci",
+        "Ido Rosen"
+      ],
+      "published": "2026-12-23T23:10:50+00:00",
+      "first_seen": "2026-12-25T15:16:56.344627",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.DC",
+        "cs.AI",
+        "cs.LG"
       ]
     }
   }

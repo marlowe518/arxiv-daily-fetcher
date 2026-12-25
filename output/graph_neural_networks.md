@@ -5,6 +5,10 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-24 | [Explaining Large Entities in Entity Matching](https://arxiv.org/abs/2612.41038) | Entity matching decides which records describe the same real-world entity. |
+| 2026-12-24 | [Information-based Invariance, Equivariance, and Expressivity for Graph Neural Networks](https://arxiv.org/abs/2612.41026) | Graph Neural Networks (GNNs) leverage the topology of graphs to learn informative representations. |
+| 2026-12-24 | [PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence](https://arxiv.org/abs/2612.40773) | Plant diseases pose a serious threat to agricultural productivity, highlighting the necessity of accurate disease detection and easily accessible decision-support resources. |
+| 2026-12-24 | [A Scalable Deep Graph Generative Framework for Digital Twin Networks](https://arxiv.org/abs/2612.40400) | Digital twin driven network management relies on diverse and realistic data to enable learning based prediction, decision making, and what if analysis. |
 | 2026-12-23 | [From Linear Sequences to Conceptual Graphs: Structural Topology of Chain-of-Thought Reasoning in Large Reasoning Models](https://arxiv.org/abs/2612.38979) | Large reasoning models (LRMs) emit long chain-of-thought (CoT) traces, yet it is unclear which structural properties separate valid derivations from meandering failures. |
 | 2026-12-22 | [Reparameterizing Hybrid Markov Logic Networks to handle Covariate-Shift in Representations](https://arxiv.org/abs/2612.37893) | We utilize Hybrid Markov Logic Networks (HMLNs) to combine embeddings learned from a Deep Neural Network (DNN) with symbolic relational knowledge. |
 | 2026-12-22 | [Scaling Graph Neural Bandits to Million-Molecule Virtual Screening](https://arxiv.org/abs/2612.37496) | Molecules are naturally represented as graphs, making graph neural networks well suited for virtual screening. |
