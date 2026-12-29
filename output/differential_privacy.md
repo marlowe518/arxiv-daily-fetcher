@@ -5,6 +5,9 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-28 | [The Price of Joint Differential Privacy in Bandits](https://arxiv.org/abs/2612.44592) | In a bandit problem with one new person per round, joint differential privacy (JDP) protects each person's data against all the others, who do not see that person's arm. |
+| 2026-12-27 | [MedMAP: A Medically Grounded Multi-Modal Benchmark for Modality-Asymmetric Privacy](https://arxiv.org/abs/2612.43870) | Multi-modal data is increasingly used in high-stakes domains such as healthcare, where different modalities often exhibit unequal privacy sensitivity. |
+| 2026-12-24 | [Shared DP Noise Inflates Shadow-Model Privacy Audits of Differentially Private LLM Adaptations](https://arxiv.org/abs/2612.41523) | Shadow-model membership inference attacks (MIAs), such as RMIA and the reference attack, are widely used to audit differentially private (DP) training. |
 | 2026-12-23 | [Differential Privacy for Antennas (DPA): A Physical Layer Privacy Metric for Secure Communication](https://arxiv.org/abs/2612.39922) | Physical layer security (PLS) exploits the characteristics of wireless propagation and antennas to provide security at the waveform level. |
 | 2026-12-23 | [Computationally Efficient Optimal Mechanism Design for Locally Private Parametric Estimation](https://arxiv.org/abs/2612.38779) | For scalar parametric estimation under sequentially interactive local differential privacy (LDP), attaining optimal asymptotic precision requires designing privacy mechanisms that maximize private... |
 | 2026-12-22 | [Certified Private Task Adaptation for Trustworthy AI: A Model-Agnostic Framework](https://arxiv.org/abs/2612.36569) | A practical question in trustworthy AI is whether further training can reduce an existing predictor's expected squared prediction error (risk) by a specified amount. |

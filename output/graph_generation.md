@@ -5,6 +5,8 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-26 | [TangentMol: Local Tangent Consistency for Few-Step 3D Molecular Generation](https://arxiv.org/abs/2612.43015) | Diffusion and flow-based models generate 3D molecules by gradually denoising random initial structures over many steps, jointly refining atomic coordinates and chemical structure (atom types, bonds,... |
+| 2026-12-25 | [Hypergraph-guided Complex Structure Enhancement for Accurate 3D Molecule Generation](https://arxiv.org/abs/2612.42142) | Recent advances in generative models have enabled the de novo generation of 3D molecules, offering new opportunities for drug discovery. |
 | 2026-12-22 | [TopTree: Generating 3D Tree Models from Aerial Images](https://arxiv.org/abs/2612.36617) | We present TopTree, a method for the approximate 3D reconstruction of trees from a single top-down RGB image of urban and forest scenes. |
 | 2026-12-18 | [Do 3D Molecular Samplers Need a Neural Network Output at Every Step?](https://arxiv.org/abs/2612.30296) | Sampling from pretrained 3D molecular diffusion and flow-matching models typically requires a fresh neural network output at every sampling step. |
 | 2026-12-17 | [MolToken: Scaling a Molecular Foundation Model with Unified Graph Tokenization across Chemical and Biological Space](https://arxiv.org/abs/2612.28622) | A central goal of molecular foundation modeling is to jointly model chemical and biological space. |
