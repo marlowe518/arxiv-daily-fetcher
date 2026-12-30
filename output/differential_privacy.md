@@ -5,6 +5,10 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-29 | [Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models](https://arxiv.org/abs/2612.47121) | Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or... |
+| 2026-12-29 | [Exact Minimax Risk for Locally Private Unbiased Mean Estimation in the High-Privacy Regime](https://arxiv.org/abs/2612.46025) | We consider unbiased estimation of the empirical mean of bounded scalar data under a local differential privacy (LDP) constraint. |
+| 2026-12-29 | [Meaningful Probabilistic Data Deletion Under Dependencies](https://arxiv.org/abs/2612.46011) | Deleting a sensitive value does not prevent its re-inference from retained data through dependencies. |
+| 2026-12-28 | [Rounding Suffices: Gaussian Noise Discretization and Sampling for Private Federated Learning](https://arxiv.org/abs/2612.45655) | In private federated learning, noisy batch gradients are typically formed by summing individual device updates via secure aggregation, with each party adding an independent share of the noise. |
 | 2026-12-28 | [The Price of Joint Differential Privacy in Bandits](https://arxiv.org/abs/2612.44592) | In a bandit problem with one new person per round, joint differential privacy (JDP) protects each person's data against all the others, who do not see that person's arm. |
 | 2026-12-27 | [MedMAP: A Medically Grounded Multi-Modal Benchmark for Modality-Asymmetric Privacy](https://arxiv.org/abs/2612.43870) | Multi-modal data is increasingly used in high-stakes domains such as healthcare, where different modalities often exhibit unequal privacy sensitivity. |
 | 2026-12-24 | [Shared DP Noise Inflates Shadow-Model Privacy Audits of Differentially Private LLM Adaptations](https://arxiv.org/abs/2612.41523) | Shadow-model membership inference attacks (MIAs), such as RMIA and the reference attack, are widely used to audit differentially private (DP) training. |

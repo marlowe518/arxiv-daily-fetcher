@@ -5,6 +5,8 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-28 | [Connecting Sight and Sound: Benchmarking Audio-Visual Scene Graph Generation](https://arxiv.org/abs/2612.45514) | Videos contain not only entities and audible events, but also relationships that give them meaning. |
+| 2026-12-28 | [Parsimonious Bounded-Spectrum Diffusion for Graph Generation](https://arxiv.org/abs/2612.45481) | Synthesizing realistic graphs powers critical applications across de novo drug discovery, protein design, crystalline material synthesis, physical mesh construction, and relational network modeling,... |
 | 2026-12-26 | [TangentMol: Local Tangent Consistency for Few-Step 3D Molecular Generation](https://arxiv.org/abs/2612.43015) | Diffusion and flow-based models generate 3D molecules by gradually denoising random initial structures over many steps, jointly refining atomic coordinates and chemical structure (atom types, bonds,... |
 | 2026-12-25 | [Hypergraph-guided Complex Structure Enhancement for Accurate 3D Molecule Generation](https://arxiv.org/abs/2612.42142) | Recent advances in generative models have enabled the de novo generation of 3D molecules, offering new opportunities for drug discovery. |
 | 2026-12-22 | [TopTree: Generating 3D Tree Models from Aerial Images](https://arxiv.org/abs/2612.36617) | We present TopTree, a method for the approximate 3D reconstruction of trees from a single top-down RGB image of urban and forest scenes. |

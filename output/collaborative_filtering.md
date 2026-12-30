@@ -5,6 +5,7 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-28 | [Binarization in low-rank approximation and non-negative matrix factorization](https://arxiv.org/abs/2612.45586) | Non-negative matrix factorization (NMF) is a ubiquitous tool for analyzing high-dimensional data. |
 | 2026-12-20 | [Beyond Similarity: Predictive Evidence Borrowing for Topic Modeling of Short Transport Feedback Posts](https://arxiv.org/abs/2612.32761) | Small collections of short transport posts provide few examples of words occurring together. |
 | 2026-12-18 | [Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models](https://arxiv.org/abs/2612.30995) | Post-training compression via low-rank matrix factorizations and tensor networks offers an efficient way to reduce the memory and inference costs of large language models (LLMs) without retraining. |
 | 2026-12-14 | [Resting-State NMF Suppression for Unsupervised Eigenvector-based MI Onset Detection in EEG](https://arxiv.org/abs/2612.22359) | Asynchronous brain-controlled prostheses require continuous detection of motor-intention onset rather than retrospective trial-wise classification. |
