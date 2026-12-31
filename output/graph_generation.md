@@ -5,6 +5,7 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-30 | [Kill Matching: learning to generate structured data with killed Markov chains](https://arxiv.org/abs/2612.48278) | Many structured objects can be built one step at a time, e.g. a molecule by adding atoms and bonds. |
 | 2026-12-28 | [Connecting Sight and Sound: Benchmarking Audio-Visual Scene Graph Generation](https://arxiv.org/abs/2612.45514) | Videos contain not only entities and audible events, but also relationships that give them meaning. |
 | 2026-12-28 | [Parsimonious Bounded-Spectrum Diffusion for Graph Generation](https://arxiv.org/abs/2612.45481) | Synthesizing realistic graphs powers critical applications across de novo drug discovery, protein design, crystalline material synthesis, physical mesh construction, and relational network modeling,... |
 | 2026-12-26 | [TangentMol: Local Tangent Consistency for Few-Step 3D Molecular Generation](https://arxiv.org/abs/2612.43015) | Diffusion and flow-based models generate 3D molecules by gradually denoising random initial structures over many steps, jointly refining atomic coordinates and chemical structure (atom types, bonds,... |

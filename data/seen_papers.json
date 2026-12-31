@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-30T15:38:24.269196",
+  "last_updated": "2026-12-31T15:48:54.747571",
   "papers": {
     "2603.05343": {
       "arxiv_id": "2603.05343",
@@ -99718,6 +99718,392 @@
       "topic": "Collaborative Filtering",
       "categories": [
         "cs.LG"
+      ]
+    },
+    "2612.49119": {
+      "arxiv_id": "2612.49119",
+      "title": "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction",
+      "authors": [
+        "Zongyao Yi",
+        "Joachim Hertzberg",
+        "Martin Atzmueller"
+      ],
+      "published": "2026-12-30T18:51:43+00:00",
+      "first_seen": "2026-12-31T15:48:30.647469",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    "2612.48082": {
+      "arxiv_id": "2612.48082",
+      "title": "DAGC: Efficient Decision-Aware Graph Condensation via Target-Masked Prototype Generation",
+      "authors": [
+        "Junjie Li"
+      ],
+      "published": "2026-12-30T09:27:07+00:00",
+      "first_seen": "2026-12-31T15:48:30.647479",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.47387": {
+      "arxiv_id": "2612.47387",
+      "title": "GeoModRank: A Controlled Study of Self-Supervised Spatial Embeddings for Multimodal Geospatial Interpolation",
+      "authors": [
+        "Ocheme Anthony Ekle"
+      ],
+      "published": "2026-12-29T21:34:01+00:00",
+      "first_seen": "2026-12-31T15:48:30.647485",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.47904": {
+      "arxiv_id": "2612.47904",
+      "title": "RL-SPAI: Algebraically Guided Reinforcement Learning for Sparse Approximate Inverse Preconditioning",
+      "authors": [
+        "Xiaofeng Guo",
+        "Meiyue Shao",
+        "Muzhi Song"
+      ],
+      "published": "2026-12-29T15:55:19+00:00",
+      "first_seen": "2026-12-31T15:48:30.647490",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "math.NA"
+      ]
+    },
+    "2612.47896": {
+      "arxiv_id": "2612.47896",
+      "title": "Augmented Graph Neural Networks for chemical classification",
+      "authors": [
+        "Aditya Ganesh Khedekar",
+        "Simon Flügel",
+        "Fabian Neuhaus",
+        "Till Mossakowski"
+      ],
+      "published": "2026-12-29T09:39:54+00:00",
+      "first_seen": "2026-12-31T15:48:30.647495",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    "2612.48278": {
+      "arxiv_id": "2612.48278",
+      "title": "Kill Matching: learning to generate structured data with killed Markov chains",
+      "authors": [
+        "Kacper Wyrwal",
+        "İsmail İlkan Ceylan",
+        "Krzysztof Choromanski"
+      ],
+      "published": "2026-12-30T11:36:28+00:00",
+      "first_seen": "2026-12-31T15:48:33.587417",
+      "topic": "Graph Generation",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.48084": {
+      "arxiv_id": "2612.48084",
+      "title": "SAGE: Schema-Aware Generation of Differentially Private Synthetic Tabular Data with Small Language Models",
+      "authors": [
+        "Antonio Pelusi",
+        "Stefano Braghin",
+        "Alberto Trombetta"
+      ],
+      "published": "2026-12-30T09:27:15+00:00",
+      "first_seen": "2026-12-31T15:48:39.598008",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.CR",
+        "cs.LG"
+      ]
+    },
+    "2612.47826": {
+      "arxiv_id": "2612.47826",
+      "title": "TrapFL: Targeted Backdoor Attack against NLP-based Differentially Private Federated Learning",
+      "authors": [
+        "Mujtaba Nazari",
+        "Arslan Bisharat",
+        "Sunayana Jain",
+        "Shoaib Hussain Mohammed",
+        "Tamer Abuhmed",
+        "Yasin N. Silva",
+        "Mohammed Abuhamad"
+      ],
+      "published": "2026-12-30T06:01:26+00:00",
+      "first_seen": "2026-12-31T15:48:39.598019",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.CR",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2612.48697": {
+      "arxiv_id": "2612.48697",
+      "title": "Hierarchies for Free: Optimal Pure-DP Heavy Hitters on Trees",
+      "authors": [
+        "Christian Janos Lebeda",
+        "Hao Wu"
+      ],
+      "published": "2026-12-29T01:34:47+00:00",
+      "first_seen": "2026-12-31T15:48:39.598025",
+      "topic": "Differential Privacy",
+      "categories": [
+        "cs.DS",
+        "cs.CR"
+      ]
+    },
+    "2612.49103": {
+      "arxiv_id": "2612.49103",
+      "title": "Multiscale Label Manifolds for Label Distribution Learning",
+      "authors": [
+        "Chuyi Dai",
+        "Suping Xu",
+        "Minglei Yuan",
+        "Ding Liu"
+      ],
+      "published": "2026-12-30T18:47:21+00:00",
+      "first_seen": "2026-12-31T15:48:45.824327",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.48257": {
+      "arxiv_id": "2612.48257",
+      "title": "RADAR: Bounded-Leakage Robust Aggregation for Federated Learning via Post-Submission Projection Sampling",
+      "authors": [
+        "Jiaping Gui",
+        "Yezhan Pang",
+        "Jingwen Leng",
+        "Cunqing Hua",
+        "Yue Wu"
+      ],
+      "published": "2026-12-30T11:21:04+00:00",
+      "first_seen": "2026-12-31T15:48:45.824336",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2612.48205": {
+      "arxiv_id": "2612.48205",
+      "title": "Uncertainty-Aware Risk Control for AI Agents",
+      "authors": [
+        "Michail Spitieris",
+        "Massimiliano Ruocco",
+        "Per Gunnar Auran"
+      ],
+      "published": "2026-12-30T10:51:01+00:00",
+      "first_seen": "2026-12-31T15:48:45.824342",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2612.47906": {
+      "arxiv_id": "2612.47906",
+      "title": "One Inference, Two Uses: When LLM-Based Bias Repair in Federated Learning Leaks Client Label Distributions",
+      "authors": [
+        "Zhuotao Lian",
+        "Qingkui Zeng",
+        "Chunhua Su"
+      ],
+      "published": "2026-12-30T07:20:04+00:00",
+      "first_seen": "2026-12-31T15:48:45.824346",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.CR"
+      ]
+    },
+    "2612.49042": {
+      "arxiv_id": "2612.49042",
+      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+      "authors": [
+        "Zihan Chen",
+        "Di Zhu",
+        "Zixuan Li",
+        "Lei Nico Zheng"
+      ],
+      "published": "2026-12-30T18:24:34+00:00",
+      "first_seen": "2026-12-31T15:48:48.535469",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.HC",
+        "cs.SE"
+      ]
+    },
+    "2612.49032": {
+      "arxiv_id": "2612.49032",
+      "title": "Doubt Where Doubt Is Due: Metacognitive AI and the Use of Peer Information in Collective Decisions",
+      "authors": [
+        "Xiang Cheng",
+        "Eaman Jahani",
+        "Siva Viswanathan"
+      ],
+      "published": "2026-12-30T18:21:00+00:00",
+      "first_seen": "2026-12-31T15:48:48.535478",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    "2612.48888": {
+      "arxiv_id": "2612.48888",
+      "title": "Reproducing Three Knowledge Tracing Models",
+      "authors": [
+        "Haiwei Yu"
+      ],
+      "published": "2026-12-30T17:10:46+00:00",
+      "first_seen": "2026-12-31T15:48:48.535484",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG",
+        "cs.CY",
+        "cs.IR"
+      ]
+    },
+    "2612.48404": {
+      "arxiv_id": "2612.48404",
+      "title": "From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency",
+      "authors": [
+        "Zida Liang",
+        "Shuhang Chen",
+        "Wencai Ye",
+        "Chaoyi Wang",
+        "Wenbin Luo",
+        "Wenjin Wu",
+        "Peng Jiang"
+      ],
+      "published": "2026-12-30T13:07:31+00:00",
+      "first_seen": "2026-12-31T15:48:48.535488",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "2612.48366": {
+      "arxiv_id": "2612.48366",
+      "title": "CMR: Content-Anchored Selective Memory Retrieval for Long-Sequence Recommendation",
+      "authors": [
+        "Pinbo Wang",
+        "Zhijie Lai",
+        "Yimei Zhang",
+        "Ruiji Xu",
+        "Linan Zhu",
+        "Zhi Liu",
+        "Guojiang Shen",
+        "Xiangjie Kong",
+        "Xiao Han"
+      ],
+      "published": "2026-12-30T12:35:27+00:00",
+      "first_seen": "2026-12-31T15:48:48.535493",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.48268": {
+      "arxiv_id": "2612.48268",
+      "title": "Replacing Serial Denoising with Parallel Mixtures for Generative Recommendation",
+      "authors": [
+        "Siran Chen",
+        "Songming Zhang",
+        "Yunqi Mi",
+        "Yuxiao Luo",
+        "Beibei Kong",
+        "Lei Cheng",
+        "Chengxiang Zhuo",
+        "Zang Li"
+      ],
+      "published": "2026-12-30T11:28:02+00:00",
+      "first_seen": "2026-12-31T15:48:48.535497",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.48056": {
+      "arxiv_id": "2612.48056",
+      "title": "Discrete Optimization, Continuous Proxies and Machine Learning Best Practice for RLHF and Fast Indexes",
+      "authors": [
+        "David Rohde"
+      ],
+      "published": "2026-12-30T09:12:40+00:00",
+      "first_seen": "2026-12-31T15:48:48.535502",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.47585": {
+      "arxiv_id": "2612.47585",
+      "title": "Recovering Pruned MoEs by Adapting Expert Outputs",
+      "authors": [
+        "Fufang Wen",
+        "Xiaoyu Dong",
+        "Yujie Chen",
+        "Zheng Fang",
+        "Guanlin Li",
+        "Chenbo Zeng",
+        "Haotong Qin"
+      ],
+      "published": "2026-12-30T02:07:16+00:00",
+      "first_seen": "2026-12-31T15:48:48.535506",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    "2612.47553": {
+      "arxiv_id": "2612.47553",
+      "title": "What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry",
+      "authors": [
+        "Kunal Chavan"
+      ],
+      "published": "2026-12-30T01:29:23+00:00",
+      "first_seen": "2026-12-31T15:48:48.535510",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "2612.47352": {
+      "arxiv_id": "2612.47352",
+      "title": "Finishing Is Not Learning: Massive Personalized Learning as a Loop Between Learner, Teacher, and AI",
+      "authors": [
+        "Xianjun Sam Zheng",
+        "Wen Li",
+        "Hong Li",
+        "Ailing Xing",
+        "Hua Shu"
+      ],
+      "published": "2026-12-29T20:51:08+00:00",
+      "first_seen": "2026-12-31T15:48:48.535514",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CY"
       ]
     }
   }

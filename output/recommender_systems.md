@@ -5,6 +5,16 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-30 | [Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions](https://arxiv.org/abs/2612.49042) | AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. |
+| 2026-12-30 | [Doubt Where Doubt Is Due: Metacognitive AI and the Use of Peer Information in Collective Decisions](https://arxiv.org/abs/2612.49032) | Organizations often make their consequential decisions collectively. |
+| 2026-12-30 | [Reproducing Three Knowledge Tracing Models](https://arxiv.org/abs/2612.48888) | Offline AUC is informative only if a model cannot see the answer that it is asked to predict. |
+| 2026-12-30 | [From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency](https://arxiv.org/abs/2612.48404) | Pretrained large language models (LLMs) offer new opportunities for industrial generative retrieval by generating semantic identifiers (SIDs) directly from user context. |
+| 2026-12-30 | [CMR: Content-Anchored Selective Memory Retrieval for Long-Sequence Recommendation](https://arxiv.org/abs/2612.48366) | Long interaction histories are cheap to store and expensive to read. |
+| 2026-12-30 | [Replacing Serial Denoising with Parallel Mixtures for Generative Recommendation](https://arxiv.org/abs/2612.48268) | The dominant generative recommenders rely on serial decoding. |
+| 2026-12-30 | [Discrete Optimization, Continuous Proxies and Machine Learning Best Practice for RLHF and Fast Indexes](https://arxiv.org/abs/2612.48056) | Improving many deployed machine learning systems can be viewed as discrete combinatorial optimization. |
+| 2026-12-30 | [Recovering Pruned MoEs by Adapting Expert Outputs](https://arxiv.org/abs/2612.47585) | Pruning experts reduces the memory footprint of mixture-of-experts language models but can sharply reduce arithmetic accuracy. |
+| 2026-12-30 | [What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry](https://arxiv.org/abs/2612.47553) | Few view novel view synthesis is almost always evaluated with camera poses that COLMAP estimates from all images of a scene, including the held out test views. |
+| 2026-12-29 | [Finishing Is Not Learning: Massive Personalized Learning as a Loop Between Learner, Teacher, and AI](https://arxiv.org/abs/2612.47352) | Online courses, recommendation feeds, and AI chatbots can each reach millions of learners. |
 | 2026-12-29 | [A Comparative Study of Recommendation Algorithms for E-commerce Under Data Sparsity](https://arxiv.org/abs/2612.46741) | Data sparsity is a major challenge for e-commerce recommender systems, particularly for users with short interaction histories and for long-tail items. |
 | 2026-12-29 | [Task-Aware Embedding Sanitization for Utility Preservation and Reduced Record Linkage](https://arxiv.org/abs/2612.46544) | Sharing embeddings can support downstream analysis while exposing the records from which the embeddings were derived. |
 | 2026-12-29 | [ColdCast: Building and Operating a Generative Audience Index for Cold-Start Commerce Videos](https://arxiv.org/abs/2612.46318) | A new commerce video needs an audience before it can collect feedback. |

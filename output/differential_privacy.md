@@ -5,6 +5,9 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-30 | [SAGE: Schema-Aware Generation of Differentially Private Synthetic Tabular Data with Small Language Models](https://arxiv.org/abs/2612.48084) | Sensitive tabular records, such as clinical, financial, or census data, are valuable for research but often cannot be shared. |
+| 2026-12-30 | [TrapFL: Targeted Backdoor Attack against NLP-based Differentially Private Federated Learning](https://arxiv.org/abs/2612.47826) | Federated learning (FL) enables clients to train a shared model without sharing their data: clients send their local updates to a server, which aggregates them into a global update. |
+| 2026-12-29 | [Hierarchies for Free: Optimal Pure-DP Heavy Hitters on Trees](https://arxiv.org/abs/2612.48697) | Finding heavy hitters among $n$ records over a large domain of size $d$ under $ε$-differential privacy is a classical problem whose optimal additive error is $Θ(\tfrac{1}ε(\ell + \ln\tfrac{1}β))$... |
 | 2026-12-29 | [Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models](https://arxiv.org/abs/2612.47121) | Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or... |
 | 2026-12-29 | [Exact Minimax Risk for Locally Private Unbiased Mean Estimation in the High-Privacy Regime](https://arxiv.org/abs/2612.46025) | We consider unbiased estimation of the empirical mean of bounded scalar data under a local differential privacy (LDP) constraint. |
 | 2026-12-29 | [Meaningful Probabilistic Data Deletion Under Dependencies](https://arxiv.org/abs/2612.46011) | Deleting a sensitive value does not prevent its re-inference from retained data through dependencies. |
