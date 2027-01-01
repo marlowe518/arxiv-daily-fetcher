@@ -5,6 +5,7 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-31 | [ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks](https://arxiv.org/abs/2612.51060) | The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. |
 | 2026-12-30 | [Multiscale Label Manifolds for Label Distribution Learning](https://arxiv.org/abs/2612.49103) | Label correlations are widely exploited in label distribution learning (LDL), yet the relationship between two labels can shift or even invert between broad sample groups and finer subgroups. |
 | 2026-12-30 | [RADAR: Bounded-Leakage Robust Aggregation for Federated Learning via Post-Submission Projection Sampling](https://arxiv.org/abs/2612.48257) | Federated learning faces a tension among client-update confidentiality, Byzantine robustness, and per-round efficiency: cryptographic aggregation conceals the signal that robust filtering requires,... |
 | 2026-12-30 | [Uncertainty-Aware Risk Control for AI Agents](https://arxiv.org/abs/2612.48205) | In multi-step AI agents, errors introduced at an early stage can propagate through subse- quent decisions and lead to an incorrect final answer, even when the remaining steps are locally correct. |

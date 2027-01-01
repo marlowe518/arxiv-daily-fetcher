@@ -5,6 +5,8 @@ Newest entries appear at the top.
 
 | Date | Title | One-line Summary |
 |------|-------|------------------|
+| 2026-12-30 | [Weisfeiler-Leman for embedded graphs: Topological message passing on surfaces](https://arxiv.org/abs/2612.49433) | We study message passing algorithms for graphs embedded on surfaces. |
+| 2026-12-30 | [GNNs: Interpolation at depth](https://arxiv.org/abs/2612.49365) | A surprising discovery of deep learning is that models can generalize better when they are overparameterized beyond the interpolation threshold, where they perfectly fit their training data. |
 | 2026-12-30 | [GraphSim: A Library for GNN-based Rigid-Body Physics Prediction](https://arxiv.org/abs/2612.49119) | Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. |
 | 2026-12-30 | [DAGC: Efficient Decision-Aware Graph Condensation via Target-Masked Prototype Generation](https://arxiv.org/abs/2612.48082) | Graph condensation aims to generate a compact synthetic graph from a large-scale original graph, thereby reducing the computational and storage costs of training graph neural networks. |
 | 2026-12-29 | [GeoModRank: A Controlled Study of Self-Supervised Spatial Embeddings for Multimodal Geospatial Interpolation](https://arxiv.org/abs/2612.47387) | Self-supervised embeddings of geographic regions are increasingly used as general-purpose inputs for environmental and health prediction, but it is often unclear how much of their benefit comes from... |

@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-31T15:48:54.747571",
+  "last_updated": "2027-01-01T16:09:14.992764",
   "papers": {
     "2603.05343": {
       "arxiv_id": "2603.05343",
@@ -100104,6 +100104,299 @@
         "cs.HC",
         "cs.AI",
         "cs.CY"
+      ]
+    },
+    "2612.49433": {
+      "arxiv_id": "2612.49433",
+      "title": "Weisfeiler-Leman for embedded graphs: Topological message passing on surfaces",
+      "authors": [
+        "Francesco Flaviano De Santis",
+        "Sebastian Lüderssen",
+        "Patrick Indri",
+        "Nils Morten Kriege",
+        "Thomas Gärtner",
+        "Tamara Drucks"
+      ],
+      "published": "2026-12-30T22:38:37+00:00",
+      "first_seen": "2027-01-01T16:08:50.970289",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.49365": {
+      "arxiv_id": "2612.49365",
+      "title": "GNNs: Interpolation at depth",
+      "authors": [
+        "Gabriel Ruge",
+        "Mikkel Romvig Grøngård",
+        "Martin Christoffersen",
+        "Morten Mørup"
+      ],
+      "published": "2026-12-30T21:20:51+00:00",
+      "first_seen": "2027-01-01T16:08:50.970297",
+      "topic": "Graph Neural Networks",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    "2612.51060": {
+      "arxiv_id": "2612.51060",
+      "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+      "authors": [
+        "Eyüpcan Çelik",
+        "Mehmet Kemal Güllü"
+      ],
+      "published": "2026-12-31T18:17:09+00:00",
+      "first_seen": "2027-01-01T16:09:06.127236",
+      "topic": "Federated Learning",
+      "categories": [
+        "cs.LG",
+        "cs.CR"
+      ]
+    },
+    "2612.51038": {
+      "arxiv_id": "2612.51038",
+      "title": "Performant and transportable risk models for coronary heart disease from EHR data",
+      "authors": [
+        "Aahlad Puli",
+        "Shreyas Bhave",
+        "Mark Goldstein",
+        "Mert Ketenci",
+        "Pierre Elias",
+        "Sumit Chopra",
+        "Glenn Fishman",
+        "Stuart Katz",
+        "John Dodson",
+        "Yindalon Aphinyanaphongs",
+        "Hao Zhang",
+        "Carmel Pe'er",
+        "Shalmali Joshi",
+        "Noémie Elhadad",
+        "Adler Perotte",
+        "Rajesh Ranganath"
+      ],
+      "published": "2026-12-31T18:08:00+00:00",
+      "first_seen": "2027-01-01T16:09:09.228620",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG",
+        "stat.AP"
+      ]
+    },
+    "2612.51004": {
+      "arxiv_id": "2612.51004",
+      "title": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
+      "authors": [
+        "Tusher Bhomik",
+        "Soumik Bhattacharjee"
+      ],
+      "published": "2026-12-31T17:53:49+00:00",
+      "first_seen": "2027-01-01T16:09:09.228630",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    "2612.50459": {
+      "arxiv_id": "2612.50459",
+      "title": "WSP4Rec: Towards Controllable Weight-Space Programming for Recommender Systems",
+      "authors": [
+        "Hongxu Ma",
+        "Hanchen Yang",
+        "Chenghou Jin",
+        "Jiaqi Wang",
+        "Wenqi Rao",
+        "Han Zhou",
+        "Bingzhe Yu",
+        "Renliang Qian",
+        "Jihong Guan",
+        "Peng Jiang",
+        "Qingpeng Cai",
+        "Shuigeng Zhou"
+      ],
+      "published": "2026-12-31T13:21:55+00:00",
+      "first_seen": "2027-01-01T16:09:09.228634",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.50101": {
+      "arxiv_id": "2612.50101",
+      "title": "LaMR: Latent Memory for Long-Horizon Recommendation Agents",
+      "authors": [
+        "Chengliang Liu",
+        "Haohao Qu",
+        "Wenqi Fan",
+        "Qing Li"
+      ],
+      "published": "2026-12-31T09:08:58+00:00",
+      "first_seen": "2027-01-01T16:09:09.228638",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.50085": {
+      "arxiv_id": "2612.50085",
+      "title": "Auditing Human-AI Agreement in E-Commerce Evaluation",
+      "authors": [
+        "Chang Xu",
+        "Eunsun Kim"
+      ],
+      "published": "2026-12-31T08:57:13+00:00",
+      "first_seen": "2027-01-01T16:09:09.228645",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.49978": {
+      "arxiv_id": "2612.49978",
+      "title": "Semi-Supervised Policy Learning with Surrogate Outcomes",
+      "authors": [
+        "Yiyan Huang",
+        "Yile Jiang",
+        "Xing Yan"
+      ],
+      "published": "2026-12-31T07:32:11+00:00",
+      "first_seen": "2027-01-01T16:09:09.228650",
+      "topic": "Recommender Systems",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "stat.ME"
+      ]
+    },
+    "2612.49767": {
+      "arxiv_id": "2612.49767",
+      "title": "Choosing an AI Safeguard for Many Languages: How Small Score Changes Can Change the Choice",
+      "authors": [
+        "Stanley Nwakamma",
+        "Chidera Odumegwu"
+      ],
+      "published": "2026-12-31T04:29:07+00:00",
+      "first_seen": "2027-01-01T16:09:09.228654",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2612.49730": {
+      "arxiv_id": "2612.49730",
+      "title": "SURF: Expressive Structural Adaptation for Billion-Scale Link Prediction with Graph Foundation Models",
+      "authors": [
+        "João Pedro Rodrigues Mattos",
+        "Donald Loveland",
+        "Shubham Vij",
+        "Kyle Montemayor",
+        "Matthew Kolodner",
+        "Arlei Silva",
+        "Neil Shah",
+        "Yozen Liu"
+      ],
+      "published": "2026-12-31T04:03:22+00:00",
+      "first_seen": "2027-01-01T16:09:09.228658",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ]
+    },
+    "2612.49707": {
+      "arxiv_id": "2612.49707",
+      "title": "Eliciting User Intent through Adaptive Multiple-Choice Questions for Interactive Recommendation",
+      "authors": [
+        "Jujia Zhao",
+        "Ruihao Yu",
+        "Xin Xin",
+        "Zhumin Chen",
+        "Suzan Verberne",
+        "Zhaochun Ren"
+      ],
+      "published": "2026-12-31T03:48:07+00:00",
+      "first_seen": "2027-01-01T16:09:09.228675",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.49494": {
+      "arxiv_id": "2612.49494",
+      "title": "From Brand Preference to Position Bias: How Marketing Claims Reshape LLM Product Recommendations",
+      "authors": [
+        "Xi Chu"
+      ],
+      "published": "2026-12-30T23:45:39+00:00",
+      "first_seen": "2027-01-01T16:09:09.228680",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR"
+      ]
+    },
+    "2612.49463": {
+      "arxiv_id": "2612.49463",
+      "title": "AI Agents for Chemical Process Safety: Incident and Enforcement Analysis",
+      "authors": [
+        "Yichen Wang"
+      ],
+      "published": "2026-12-30T23:07:31+00:00",
+      "first_seen": "2027-01-01T16:09:09.228684",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.IR",
+        "cs.MA"
+      ]
+    },
+    "2612.49359": {
+      "arxiv_id": "2612.49359",
+      "title": "When RLVR Sharpens and SFT Expands: Reliability, Coverage, and Boundaries in Small Math Models",
+      "authors": [
+        "Tusher Bhomik",
+        "Soumik Bhattacharjee"
+      ],
+      "published": "2026-12-30T21:09:23+00:00",
+      "first_seen": "2027-01-01T16:09:09.228689",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    "2612.49352": {
+      "arxiv_id": "2612.49352",
+      "title": "Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models",
+      "authors": [
+        "Tusher Bhomik",
+        "Soumik Bhattacharjee"
+      ],
+      "published": "2026-12-30T21:03:41+00:00",
+      "first_seen": "2027-01-01T16:09:09.228695",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    "2612.49111": {
+      "arxiv_id": "2612.49111",
+      "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+      "authors": [
+        "Tongyao Zhu",
+        "Wai Hong Teh",
+        "Timothy Baldwin",
+        "Min-Yen Kan"
+      ],
+      "published": "2026-12-30T18:50:05+00:00",
+      "first_seen": "2027-01-01T16:09:09.228699",
+      "topic": "Recommender Systems",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
       ]
     }
   }
